@@ -2,14 +2,14 @@
   "meta": {
     "initial_deposit": 100000.0,
     "start_date": "2026-05-19",
-    "last_date": "2026-12-02",
+    "last_date": "2026-12-03",
     "mode": "forward",
     "strategy": "Slipstream \u00b7 momentum ETF rotation",
-    "total_value": 93747.38,
+    "total_value": 93539.99,
     "cash": 0.0,
-    "total_return": -0.0625,
-    "benchmark_return": 0.007,
-    "alpha": -0.0695,
+    "total_return": -0.0646,
+    "benchmark_return": 0.0076,
+    "alpha": -0.0722,
     "num_trades": 90,
     "benchmark_label": "S&P 500",
     "risk": "Medium",
@@ -1111,6 +1111,14 @@
       "benchmark": 100699.17,
       "benchmark_ret": 0.007,
       "cash": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "value": 93540.0,
+      "ret": -0.0646,
+      "benchmark": 100755.05,
+      "benchmark_ret": 0.0076,
+      "cash": 0.0
     }
   ],
   "positions": [
@@ -1120,12 +1128,12 @@
       "conviction": "core",
       "shares": 85.852,
       "avg_entry": 101.92,
-      "price": 101.86,
-      "value": 8744.85,
-      "drawdown": 0.0006,
-      "ret": -0.0006,
+      "price": 102.0,
+      "value": 8756.87,
+      "drawdown": 0,
+      "ret": 0.0008,
       "thesis": "Developed Intl \u2014 core anchor.",
-      "weight": 0.0933
+      "weight": 0.0936
     },
     {
       "ticker": "IEFA",
@@ -1133,12 +1141,12 @@
       "conviction": "core",
       "shares": 91.748,
       "avg_entry": 95.37,
-      "price": 94.88,
-      "value": 8705.04,
-      "drawdown": 0.0051,
-      "ret": -0.0051,
+      "price": 94.93,
+      "value": 8709.63,
+      "drawdown": 0.0046,
+      "ret": -0.0046,
       "thesis": "Developed Intl \u2014 core anchor.",
-      "weight": 0.0929
+      "weight": 0.0931
     },
     {
       "ticker": "VEA",
@@ -1146,12 +1154,12 @@
       "conviction": "core",
       "shares": 126.83,
       "avg_entry": 68.99,
-      "price": 68.19,
-      "value": 8648.54,
-      "drawdown": 0.0116,
-      "ret": -0.0116,
+      "price": 68.46,
+      "value": 8682.78,
+      "drawdown": 0.0077,
+      "ret": -0.0077,
       "thesis": "Developed Intl \u2014 core anchor.",
-      "weight": 0.0923
+      "weight": 0.0928
     },
     {
       "ticker": "VXUS",
@@ -1159,12 +1167,12 @@
       "conviction": "core",
       "shares": 105.676,
       "avg_entry": 82.8,
-      "price": 81.06,
-      "value": 8566.12,
-      "drawdown": 0.021,
-      "ret": -0.021,
+      "price": 81.29,
+      "value": 8590.43,
+      "drawdown": 0.0182,
+      "ret": -0.0182,
       "thesis": "Total Intl \u2014 core anchor.",
-      "weight": 0.0914
+      "weight": 0.0918
     },
     {
       "ticker": "KIE",
@@ -1172,12 +1180,12 @@
       "conviction": "rotation",
       "shares": 103.601,
       "avg_entry": 65.67,
-      "price": 65.06,
-      "value": 6740.31,
-      "drawdown": 0.0092,
-      "ret": -0.0092,
+      "price": 64.23,
+      "value": 6654.32,
+      "drawdown": 0.0219,
+      "ret": -0.0219,
       "thesis": "Insurance \u2014 momentum rotation.",
-      "weight": 0.0719
+      "weight": 0.0711
     },
     {
       "ticker": "UAE",
@@ -1185,12 +1193,12 @@
       "conviction": "rotation",
       "shares": 277.291,
       "avg_entry": 20.92,
-      "price": 22.88,
-      "value": 6344.42,
+      "price": 22.99,
+      "value": 6374.92,
       "drawdown": 0,
-      "ret": 0.0935,
+      "ret": 0.0988,
       "thesis": "UAE \u2014 momentum rotation.",
-      "weight": 0.0677
+      "weight": 0.0682
     },
     {
       "ticker": "XLV",
@@ -1198,12 +1206,12 @@
       "conviction": "rotation",
       "shares": 32.75,
       "avg_entry": 176.89,
-      "price": 183.84,
-      "value": 6020.68,
+      "price": 182.5,
+      "value": 5976.79,
       "drawdown": 0,
-      "ret": 0.0393,
+      "ret": 0.0317,
       "thesis": "Health Care \u2014 momentum rotation.",
-      "weight": 0.0642
+      "weight": 0.0639
     },
     {
       "ticker": "INDA",
@@ -1211,12 +1219,12 @@
       "conviction": "rotation",
       "shares": 113.315,
       "avg_entry": 51.62,
-      "price": 52.8,
-      "value": 5983.03,
+      "price": 52.49,
+      "value": 5947.9,
       "drawdown": 0,
-      "ret": 0.0229,
+      "ret": 0.0169,
       "thesis": "India \u2014 momentum rotation.",
-      "weight": 0.0638
+      "weight": 0.0636
     },
     {
       "ticker": "GREK",
@@ -1224,12 +1232,12 @@
       "conviction": "rotation",
       "shares": 70.291,
       "avg_entry": 77.62,
-      "price": 79.46,
-      "value": 5585.36,
+      "price": 78.8,
+      "value": 5538.97,
       "drawdown": 0,
-      "ret": 0.0237,
+      "ret": 0.0152,
       "thesis": "Greece \u2014 momentum rotation.",
-      "weight": 0.0596
+      "weight": 0.0592
     },
     {
       "ticker": "IBB",
@@ -1237,12 +1245,12 @@
       "conviction": "rotation",
       "shares": 24.339,
       "avg_entry": 203.56,
-      "price": 226.34,
-      "value": 5508.96,
+      "price": 226.84,
+      "value": 5521.13,
       "drawdown": 0,
-      "ret": 0.1119,
+      "ret": 0.1144,
       "thesis": "Biotech \u2014 momentum rotation.",
-      "weight": 0.0588
+      "weight": 0.059
     },
     {
       "ticker": "XLP",
@@ -1250,12 +1258,12 @@
       "conviction": "rotation",
       "shares": 55.983,
       "avg_entry": 89.41,
-      "price": 91.67,
-      "value": 5131.97,
+      "price": 91.68,
+      "value": 5132.53,
       "drawdown": 0,
-      "ret": 0.0252,
+      "ret": 0.0254,
       "thesis": "Staples \u2014 momentum rotation.",
-      "weight": 0.0547
+      "weight": 0.0549
     },
     {
       "ticker": "EWL",
@@ -1263,25 +1271,12 @@
       "conviction": "rotation",
       "shares": 72.956,
       "avg_entry": 64.4,
-      "price": 63.94,
-      "value": 4664.82,
-      "drawdown": 0.0071,
-      "ret": -0.0071,
+      "price": 63.67,
+      "value": 4644.75,
+      "drawdown": 0.0114,
+      "ret": -0.0114,
       "thesis": "Switzerland \u2014 momentum rotation.",
-      "weight": 0.0498
-    },
-    {
-      "ticker": "XRT",
-      "theme": "Retail",
-      "conviction": "rotation",
-      "shares": 52.187,
-      "avg_entry": 93.72,
-      "price": 88.02,
-      "value": 4593.5,
-      "drawdown": 0.0608,
-      "ret": -0.0608,
-      "thesis": "Retail \u2014 momentum rotation.",
-      "weight": 0.049
+      "weight": 0.0497
     },
     {
       "ticker": "XLU",
@@ -1289,12 +1284,25 @@
       "conviction": "rotation",
       "shares": 103.101,
       "avg_entry": 43.06,
-      "price": 44.5,
-      "value": 4588.0,
+      "price": 44.64,
+      "value": 4602.43,
       "drawdown": 0,
-      "ret": 0.0334,
+      "ret": 0.0367,
       "thesis": "Utilities \u2014 momentum rotation.",
-      "weight": 0.0489
+      "weight": 0.0492
+    },
+    {
+      "ticker": "XRT",
+      "theme": "Retail",
+      "conviction": "rotation",
+      "shares": 52.187,
+      "avg_entry": 93.72,
+      "price": 87.1,
+      "value": 4545.23,
+      "drawdown": 0.0707,
+      "ret": -0.0707,
+      "thesis": "Retail \u2014 momentum rotation.",
+      "weight": 0.0486
     },
     {
       "ticker": "EPOL",
@@ -1302,66 +1310,66 @@
       "conviction": "rotation",
       "shares": 93.021,
       "avg_entry": 44.66,
-      "price": 42.16,
-      "value": 3921.78,
-      "drawdown": 0.056,
-      "ret": -0.056,
+      "price": 41.51,
+      "value": 3861.31,
+      "drawdown": 0.0705,
+      "ret": -0.0705,
       "thesis": "Poland \u2014 momentum rotation.",
-      "weight": 0.0418
+      "weight": 0.0413
     }
   ],
   "themes": [
     {
       "theme": "Developed Intl",
-      "weight": 0.2784
+      "weight": 0.2796
     },
     {
       "theme": "Total Intl",
-      "weight": 0.0914
+      "weight": 0.0918
     },
     {
       "theme": "Insurance",
-      "weight": 0.0719
+      "weight": 0.0711
     },
     {
       "theme": "UAE",
-      "weight": 0.0677
+      "weight": 0.0682
     },
     {
       "theme": "Health Care",
-      "weight": 0.0642
+      "weight": 0.0639
     },
     {
       "theme": "India",
-      "weight": 0.0638
+      "weight": 0.0636
     },
     {
       "theme": "Greece",
-      "weight": 0.0596
+      "weight": 0.0592
     },
     {
       "theme": "Biotech",
-      "weight": 0.0588
+      "weight": 0.059
     },
     {
       "theme": "Staples",
-      "weight": 0.0547
+      "weight": 0.0549
     },
     {
       "theme": "Switzerland",
-      "weight": 0.0498
-    },
-    {
-      "theme": "Retail",
-      "weight": 0.049
+      "weight": 0.0497
     },
     {
       "theme": "Utilities",
-      "weight": 0.0489
+      "weight": 0.0492
+    },
+    {
+      "theme": "Retail",
+      "weight": 0.0486
     },
     {
       "theme": "Poland",
-      "weight": 0.0418
+      "weight": 0.0413
     }
   ],
   "moves": [
@@ -9791,58 +9799,158 @@
     },
     {
       "t": "2026-12-02 16:00",
-      "value": 93752.61,
+      "value": 93739.83,
       "benchmark": 100611.94
     },
     {
       "t": "2026-12-02 16:30",
-      "value": 93744.81,
+      "value": 93732.03,
       "benchmark": 100586.05
     },
     {
       "t": "2026-12-02 17:00",
-      "value": 93758.87,
+      "value": 93746.09,
       "benchmark": 100560.47
     },
     {
       "t": "2026-12-02 17:30",
-      "value": 93753.37,
+      "value": 93740.59,
       "benchmark": 100566.22
     },
     {
       "t": "2026-12-02 18:00",
-      "value": 93730.7,
+      "value": 93717.93,
       "benchmark": 100375.13
     },
     {
       "t": "2026-12-02 18:30",
-      "value": 93662.71,
+      "value": 93649.94,
       "benchmark": 100178.54
     },
     {
-      "t": "2026-12-02 19:00",
-      "value": 93611.18,
-      "benchmark": 100377.53
-    },
-    {
-      "t": "2026-12-02 19:30",
-      "value": 93602.49,
-      "benchmark": 100357.08
-    },
-    {
       "t": "2026-12-03 04:00",
-      "value": 93495.45,
+      "value": 93530.75,
       "benchmark": 100373.44
     },
     {
       "t": "2026-12-03 04:30",
-      "value": 93493.38,
-      "benchmark": 100010.81
+      "value": 93528.68,
+      "benchmark": 100008.18
     },
     {
       "t": "2026-12-03 05:00",
-      "value": 93487.3,
-      "benchmark": 100097.98
+      "value": 93514.24,
+      "benchmark": 100201.71
+    },
+    {
+      "t": "2026-12-03 05:30",
+      "value": 93568.92,
+      "benchmark": 100023.17
+    },
+    {
+      "t": "2026-12-03 06:00",
+      "value": 93518.92,
+      "benchmark": 99995.91
+    },
+    {
+      "t": "2026-12-03 06:30",
+      "value": 93515.69,
+      "benchmark": 99773.76
+    },
+    {
+      "t": "2026-12-03 07:00",
+      "value": 93396.39,
+      "benchmark": 99471.2
+    },
+    {
+      "t": "2026-12-03 07:30",
+      "value": 93403.73,
+      "benchmark": 99510.71
+    },
+    {
+      "t": "2026-12-03 08:00",
+      "value": 93376.07,
+      "benchmark": 99753.32
+    },
+    {
+      "t": "2026-12-03 08:30",
+      "value": 93439.75,
+      "benchmark": 99986.37
+    },
+    {
+      "t": "2026-12-03 09:00",
+      "value": 93342.3,
+      "benchmark": 100029.85
+    },
+    {
+      "t": "2026-12-03 09:30",
+      "value": 93145.9,
+      "benchmark": 100272.58
+    },
+    {
+      "t": "2026-12-03 10:00",
+      "value": 93311.01,
+      "benchmark": 100343.45
+    },
+    {
+      "t": "2026-12-03 10:30",
+      "value": 93142.05,
+      "benchmark": 100418.41
+    },
+    {
+      "t": "2026-12-03 11:00",
+      "value": 93255.61,
+      "benchmark": 100654.2
+    },
+    {
+      "t": "2026-12-03 11:30",
+      "value": 93213.02,
+      "benchmark": 100736.24
+    },
+    {
+      "t": "2026-12-03 12:00",
+      "value": 93255.02,
+      "benchmark": 100798.65
+    },
+    {
+      "t": "2026-12-03 12:30",
+      "value": 93272.43,
+      "benchmark": 100804.11
+    },
+    {
+      "t": "2026-12-03 13:00",
+      "value": 93318.3,
+      "benchmark": 100640.56
+    },
+    {
+      "t": "2026-12-03 13:30",
+      "value": 93352.54,
+      "benchmark": 100573.78
+    },
+    {
+      "t": "2026-12-03 14:00",
+      "value": 93404.41,
+      "benchmark": 100551.98
+    },
+    {
+      "t": "2026-12-03 14:30",
+      "value": 93394.62,
+      "benchmark": 100515.18
+    },
+    {
+      "t": "2026-12-03 15:00",
+      "value": 93451.47,
+      "benchmark": 100640.56
+    },
+    {
+      "t": "2026-12-03 15:30",
+      "value": 93540.15,
+      "benchmark": 100723.7
+    },
+    {
+      "t": "2026-12-03 16:00",
+      "value": 93521.84,
+      "benchmark": 100750.96
     }
   ],
   "dividends": {
