@@ -2,14 +2,14 @@
   "meta": {
     "initial_deposit": 100000.0,
     "start_date": "2026-05-22",
-    "last_date": "2026-12-09",
+    "last_date": "2026-12-10",
     "mode": "forward",
     "strategy": "Sweet Spot \u00b7 Nasdaq-100 leadership, balanced-weight & rebalanced",
-    "total_value": 88046.7,
+    "total_value": 84803.79,
     "cash": 0,
-    "total_return": -0.1195,
-    "benchmark_return": -0.028,
-    "alpha": -0.0915,
+    "total_return": -0.152,
+    "benchmark_return": -0.0565,
+    "alpha": -0.0955,
     "num_trades": 7,
     "benchmark_label": "S&P 500",
     "risk": "Medium",
@@ -1127,6 +1127,14 @@
       "benchmark": 97198.38,
       "benchmark_ret": -0.028,
       "cash": 0
+    },
+    {
+      "date": "2026-12-10",
+      "value": 84803.79,
+      "ret": -0.152,
+      "benchmark": 94348.48,
+      "benchmark_ret": -0.0565,
+      "cash": 0
     }
   ],
   "positions": [
@@ -1136,25 +1144,12 @@
       "conviction": "core",
       "shares": 10.062,
       "avg_entry": 260.58,
-      "price": 455.87,
-      "value": 4586.79,
+      "price": 439.12,
+      "value": 4418.26,
       "drawdown": 0,
-      "ret": 0.7494,
+      "ret": 0.6852,
       "thesis": "Nasdaq-100 leader \u00b7 Software.",
       "weight": 0.0521
-    },
-    {
-      "ticker": "PLTR",
-      "theme": "Software",
-      "conviction": "core",
-      "shares": 21.487,
-      "avg_entry": 136.88,
-      "price": 188.41,
-      "value": 4048.42,
-      "drawdown": 0,
-      "ret": 0.3765,
-      "thesis": "Nasdaq-100 leader \u00b7 Software.",
-      "weight": 0.046
     },
     {
       "ticker": "AMGN",
@@ -1162,12 +1157,25 @@
       "conviction": "core",
       "shares": 8.347,
       "avg_entry": 339.3,
-      "price": 481.92,
-      "value": 4022.58,
+      "price": 471.67,
+      "value": 3937.02,
       "drawdown": 0,
-      "ret": 0.4203,
+      "ret": 0.3901,
       "thesis": "Nasdaq-100 leader \u00b7 Healthcare.",
-      "weight": 0.0457
+      "weight": 0.0464
+    },
+    {
+      "ticker": "PLTR",
+      "theme": "Software",
+      "conviction": "core",
+      "shares": 21.487,
+      "avg_entry": 136.88,
+      "price": 180.87,
+      "value": 3886.4,
+      "drawdown": 0,
+      "ret": 0.3214,
+      "thesis": "Nasdaq-100 leader \u00b7 Software.",
+      "weight": 0.0458
     },
     {
       "ticker": "AAPL",
@@ -1175,25 +1183,12 @@
       "conviction": "core",
       "shares": 9.524,
       "avg_entry": 308.82,
-      "price": 352.27,
-      "value": 3354.99,
+      "price": 341.43,
+      "value": 3251.75,
       "drawdown": 0,
-      "ret": 0.1407,
+      "ret": 0.1056,
       "thesis": "Nasdaq-100 leader \u00b7 Hardware.",
-      "weight": 0.0381
-    },
-    {
-      "ticker": "MSFT",
-      "theme": "Software",
-      "conviction": "core",
-      "shares": 7.027,
-      "avg_entry": 418.57,
-      "price": 457.89,
-      "value": 3217.47,
-      "drawdown": 0,
-      "ret": 0.0939,
-      "thesis": "Nasdaq-100 leader \u00b7 Software.",
-      "weight": 0.0365
+      "weight": 0.0383
     },
     {
       "ticker": "META",
@@ -1201,12 +1196,25 @@
       "conviction": "core",
       "shares": 4.82,
       "avg_entry": 610.26,
-      "price": 651.17,
-      "value": 3138.34,
+      "price": 649.34,
+      "value": 3129.52,
       "drawdown": 0,
-      "ret": 0.067,
+      "ret": 0.064,
       "thesis": "Nasdaq-100 leader \u00b7 Communications.",
-      "weight": 0.0356
+      "weight": 0.0369
+    },
+    {
+      "ticker": "MSFT",
+      "theme": "Software",
+      "conviction": "core",
+      "shares": 7.027,
+      "avg_entry": 418.57,
+      "price": 441.6,
+      "value": 3103.0,
+      "drawdown": 0,
+      "ret": 0.055,
+      "thesis": "Nasdaq-100 leader \u00b7 Software.",
+      "weight": 0.0366
     },
     {
       "ticker": "COST",
@@ -1214,12 +1222,12 @@
       "conviction": "core",
       "shares": 2.86,
       "avg_entry": 1028.24,
-      "price": 1081.25,
-      "value": 3092.81,
+      "price": 1066.32,
+      "value": 3050.1,
       "drawdown": 0,
-      "ret": 0.0516,
+      "ret": 0.037,
       "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
-      "weight": 0.0351
+      "weight": 0.036
     },
     {
       "ticker": "WMT",
@@ -1227,12 +1235,12 @@
       "conviction": "core",
       "shares": 24.455,
       "avg_entry": 120.27,
-      "price": 126.22,
-      "value": 3086.68,
+      "price": 124.62,
+      "value": 3047.55,
       "drawdown": 0,
-      "ret": 0.0495,
+      "ret": 0.0362,
       "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
-      "weight": 0.0351
+      "weight": 0.0359
     },
     {
       "ticker": "LIN",
@@ -1240,12 +1248,12 @@
       "conviction": "core",
       "shares": 5.683,
       "avg_entry": 517.58,
-      "price": 519.96,
-      "value": 2954.7,
-      "drawdown": 0,
-      "ret": 0.0046,
+      "price": 507.98,
+      "value": 2886.62,
+      "drawdown": 0.0185,
+      "ret": -0.0185,
       "thesis": "Nasdaq-100 leader \u00b7 Materials.",
-      "weight": 0.0336
+      "weight": 0.034
     },
     {
       "ticker": "CSCO",
@@ -1253,10 +1261,10 @@
       "conviction": "core",
       "shares": 24.426,
       "avg_entry": 120.41,
-      "price": 120.57,
-      "value": 2945.08,
-      "drawdown": 0,
-      "ret": 0.0013,
+      "price": 116.08,
+      "value": 2835.41,
+      "drawdown": 0.036,
+      "ret": -0.036,
       "thesis": "Nasdaq-100 leader \u00b7 Hardware.",
       "weight": 0.0334
     },
@@ -1266,51 +1274,12 @@
       "conviction": "core",
       "shares": 11.044,
       "avg_entry": 266.32,
-      "price": 257.55,
-      "value": 2844.32,
-      "drawdown": 0.0329,
-      "ret": -0.0329,
+      "price": 249.89,
+      "value": 2759.73,
+      "drawdown": 0.0617,
+      "ret": -0.0617,
       "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
-      "weight": 0.0323
-    },
-    {
-      "ticker": "AMD",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 6.291,
-      "avg_entry": 467.51,
-      "price": 437.85,
-      "value": 2754.58,
-      "drawdown": 0.0634,
-      "ret": -0.0634,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0313
-    },
-    {
-      "ticker": "TXN",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 9.512,
-      "avg_entry": 309.21,
-      "price": 284.52,
-      "value": 2706.33,
-      "drawdown": 0.0798,
-      "ret": -0.0798,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0307
-    },
-    {
-      "ticker": "MU",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 3.635,
-      "avg_entry": 751.0,
-      "price": 739.08,
-      "value": 2686.41,
-      "drawdown": 0.0159,
-      "ret": -0.0159,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0305
+      "weight": 0.0325
     },
     {
       "ticker": "PEP",
@@ -1318,25 +1287,51 @@
       "conviction": "core",
       "shares": 19.534,
       "avg_entry": 150.57,
-      "price": 136.46,
-      "value": 2665.56,
-      "drawdown": 0.0937,
-      "ret": -0.0937,
+      "price": 134.17,
+      "value": 2620.83,
+      "drawdown": 0.1089,
+      "ret": -0.1089,
       "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
+      "weight": 0.0309
+    },
+    {
+      "ticker": "MU",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 3.635,
+      "avg_entry": 751.0,
+      "price": 709.77,
+      "value": 2579.87,
+      "drawdown": 0.0549,
+      "ret": -0.0549,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0304
+    },
+    {
+      "ticker": "TXN",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 9.512,
+      "avg_entry": 309.21,
+      "price": 269.79,
+      "value": 2566.22,
+      "drawdown": 0.1275,
+      "ret": -0.1275,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
       "weight": 0.0303
     },
     {
-      "ticker": "ADI",
+      "ticker": "AMD",
       "theme": "Semiconductors",
       "conviction": "core",
-      "shares": 7.407,
-      "avg_entry": 397.07,
-      "price": 345.51,
-      "value": 2559.26,
-      "drawdown": 0.1299,
-      "ret": -0.1299,
+      "shares": 6.291,
+      "avg_entry": 467.51,
+      "price": 407.45,
+      "value": 2563.33,
+      "drawdown": 0.1285,
+      "ret": -0.1285,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0291
+      "weight": 0.0302
     },
     {
       "ticker": "TMUS",
@@ -1344,12 +1339,25 @@
       "conviction": "core",
       "shares": 15.361,
       "avg_entry": 191.47,
-      "price": 163.15,
-      "value": 2506.15,
-      "drawdown": 0.1479,
-      "ret": -0.1479,
+      "price": 161.43,
+      "value": 2479.73,
+      "drawdown": 0.1569,
+      "ret": -0.1569,
       "thesis": "Nasdaq-100 leader \u00b7 Communications.",
-      "weight": 0.0285
+      "weight": 0.0292
+    },
+    {
+      "ticker": "ADI",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 7.407,
+      "avg_entry": 397.07,
+      "price": 327.89,
+      "value": 2428.75,
+      "drawdown": 0.1742,
+      "ret": -0.1742,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0286
     },
     {
       "ticker": "TSLA",
@@ -1357,51 +1365,12 @@
       "conviction": "core",
       "shares": 6.904,
       "avg_entry": 426.01,
-      "price": 349.02,
-      "value": 2409.64,
-      "drawdown": 0.1807,
-      "ret": -0.1807,
+      "price": 347.87,
+      "value": 2401.7,
+      "drawdown": 0.1834,
+      "ret": -0.1834,
       "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
-      "weight": 0.0274
-    },
-    {
-      "ticker": "ASML",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 1.801,
-      "avg_entry": 1632.9,
-      "price": 1309.24,
-      "value": 2358.2,
-      "drawdown": 0.1982,
-      "ret": -0.1982,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0268
-    },
-    {
-      "ticker": "MRVL",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 14.981,
-      "avg_entry": 196.33,
-      "price": 153.88,
-      "value": 2305.24,
-      "drawdown": 0.2162,
-      "ret": -0.2162,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0262
-    },
-    {
-      "ticker": "QCOM",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 14.164,
-      "avg_entry": 238.16,
-      "price": 160.97,
-      "value": 2279.94,
-      "drawdown": 0.3241,
-      "ret": -0.3241,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0259
+      "weight": 0.0283
     },
     {
       "ticker": "AVGO",
@@ -1409,12 +1378,64 @@
       "conviction": "core",
       "shares": 7.102,
       "avg_entry": 414.14,
-      "price": 316.37,
-      "value": 2246.82,
-      "drawdown": 0.2361,
-      "ret": -0.2361,
+      "price": 322.66,
+      "value": 2291.5,
+      "drawdown": 0.2209,
+      "ret": -0.2209,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0255
+      "weight": 0.027
+    },
+    {
+      "ticker": "ASML",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 1.801,
+      "avg_entry": 1632.9,
+      "price": 1247.01,
+      "value": 2246.11,
+      "drawdown": 0.2363,
+      "ret": -0.2363,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0265
+    },
+    {
+      "ticker": "MRVL",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 14.981,
+      "avg_entry": 196.33,
+      "price": 145.17,
+      "value": 2174.76,
+      "drawdown": 0.2606,
+      "ret": -0.2606,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0256
+    },
+    {
+      "ticker": "QCOM",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 14.164,
+      "avg_entry": 238.16,
+      "price": 151.96,
+      "value": 2152.33,
+      "drawdown": 0.3619,
+      "ret": -0.3619,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0254
+    },
+    {
+      "ticker": "NFLX",
+      "theme": "Communications",
+      "conviction": "core",
+      "shares": 35.407,
+      "avg_entry": 88.6,
+      "price": 59.99,
+      "value": 2124.06,
+      "drawdown": 0.3229,
+      "ret": -0.3229,
+      "thesis": "Nasdaq-100 leader \u00b7 Communications.",
+      "weight": 0.025
     },
     {
       "ticker": "KLAC",
@@ -1422,12 +1443,12 @@
       "conviction": "core",
       "shares": 15.575,
       "avg_entry": 188.84,
-      "price": 143.6,
-      "value": 2236.59,
-      "drawdown": 0.2396,
-      "ret": -0.2396,
+      "price": 136.25,
+      "value": 2122.11,
+      "drawdown": 0.2785,
+      "ret": -0.2785,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0254
+      "weight": 0.025
     },
     {
       "ticker": "GOOGL",
@@ -1435,10 +1456,10 @@
       "conviction": "core",
       "shares": 7.68,
       "avg_entry": 382.97,
-      "price": 282.54,
-      "value": 2169.88,
-      "drawdown": 0.2622,
-      "ret": -0.2622,
+      "price": 271.98,
+      "value": 2088.78,
+      "drawdown": 0.2898,
+      "ret": -0.2898,
       "thesis": "Nasdaq-100 leader \u00b7 Communications.",
       "weight": 0.0246
     },
@@ -1448,10 +1469,10 @@
       "conviction": "core",
       "shares": 7.753,
       "avg_entry": 379.38,
-      "price": 278.59,
-      "value": 2159.79,
-      "drawdown": 0.2657,
-      "ret": -0.2657,
+      "price": 268.34,
+      "value": 2080.33,
+      "drawdown": 0.2927,
+      "ret": -0.2927,
       "thesis": "Nasdaq-100 leader \u00b7 Communications.",
       "weight": 0.0245
     },
@@ -1461,25 +1482,12 @@
       "conviction": "core",
       "shares": 6.575,
       "avg_entry": 432.16,
-      "price": 325.98,
-      "value": 2143.42,
-      "drawdown": 0.2457,
-      "ret": -0.2457,
+      "price": 296.9,
+      "value": 1952.21,
+      "drawdown": 0.313,
+      "ret": -0.313,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0243
-    },
-    {
-      "ticker": "NFLX",
-      "theme": "Communications",
-      "conviction": "core",
-      "shares": 35.407,
-      "avg_entry": 88.6,
-      "price": 59.94,
-      "value": 2122.29,
-      "drawdown": 0.3235,
-      "ret": -0.3235,
-      "thesis": "Nasdaq-100 leader \u00b7 Communications.",
-      "weight": 0.0241
+      "weight": 0.023
     },
     {
       "ticker": "STX",
@@ -1487,12 +1495,12 @@
       "conviction": "core",
       "shares": 3.619,
       "avg_entry": 812.73,
-      "price": 537.92,
-      "value": 1946.67,
-      "drawdown": 0.3381,
-      "ret": -0.3381,
+      "price": 504.57,
+      "value": 1825.98,
+      "drawdown": 0.3792,
+      "ret": -0.3792,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0221
+      "weight": 0.0215
     },
     {
       "ticker": "WDC",
@@ -1500,25 +1508,12 @@
       "conviction": "core",
       "shares": 6.073,
       "avg_entry": 484.28,
-      "price": 315.12,
-      "value": 1913.82,
-      "drawdown": 0.3493,
-      "ret": -0.3493,
+      "price": 296.74,
+      "value": 1802.19,
+      "drawdown": 0.3873,
+      "ret": -0.3873,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0217
-    },
-    {
-      "ticker": "LRCX",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 9.632,
-      "avg_entry": 305.35,
-      "price": 191.72,
-      "value": 1846.68,
-      "drawdown": 0.3721,
-      "ret": -0.3721,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.021
+      "weight": 0.0213
     },
     {
       "ticker": "NVDA",
@@ -1526,12 +1521,25 @@
       "conviction": "core",
       "shares": 13.659,
       "avg_entry": 215.33,
-      "price": 132.82,
-      "value": 1814.18,
-      "drawdown": 0.3832,
-      "ret": -0.3832,
+      "price": 125.57,
+      "value": 1715.15,
+      "drawdown": 0.4168,
+      "ret": -0.4168,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0206
+      "weight": 0.0202
+    },
+    {
+      "ticker": "LRCX",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 9.632,
+      "avg_entry": 305.35,
+      "price": 177.87,
+      "value": 1713.27,
+      "drawdown": 0.4175,
+      "ret": -0.4175,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0202
     },
     {
       "ticker": "ARM",
@@ -1539,25 +1547,12 @@
       "conviction": "core",
       "shares": 10.234,
       "avg_entry": 306.51,
-      "price": 161.14,
-      "value": 1649.18,
-      "drawdown": 0.4743,
-      "ret": -0.4743,
+      "price": 152.12,
+      "value": 1556.87,
+      "drawdown": 0.5037,
+      "ret": -0.5037,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0187
-    },
-    {
-      "ticker": "SNDK",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 17.591,
-      "avg_entry": 184.84,
-      "price": 93.42,
-      "value": 1643.34,
-      "drawdown": 0.4946,
-      "ret": -0.4946,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0187
+      "weight": 0.0184
     },
     {
       "ticker": "INTC",
@@ -1565,42 +1560,55 @@
       "conviction": "core",
       "shares": 28.333,
       "avg_entry": 119.84,
-      "price": 57.55,
-      "value": 1630.54,
-      "drawdown": 0.5198,
-      "ret": -0.5198,
+      "price": 53.28,
+      "value": 1509.56,
+      "drawdown": 0.5554,
+      "ret": -0.5554,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0185
+      "weight": 0.0178
+    },
+    {
+      "ticker": "SNDK",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 17.591,
+      "avg_entry": 184.84,
+      "price": 85.43,
+      "value": 1502.79,
+      "drawdown": 0.5378,
+      "ret": -0.5378,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0177
     }
   ],
   "themes": [
     {
       "theme": "Semiconductors",
-      "weight": 0.4171
+      "weight": 0.4092
     },
     {
       "theme": "Consumer",
-      "weight": 0.1601
+      "weight": 0.1637
     },
     {
       "theme": "Communications",
-      "weight": 0.1374
+      "weight": 0.1404
     },
     {
       "theme": "Software",
-      "weight": 0.1346
+      "weight": 0.1345
     },
     {
       "theme": "Hardware",
-      "weight": 0.0716
+      "weight": 0.0718
     },
     {
       "theme": "Healthcare",
-      "weight": 0.0457
+      "weight": 0.0464
     },
     {
       "theme": "Materials",
-      "weight": 0.0336
+      "weight": 0.034
     }
   ],
   "moves": [
@@ -6331,27 +6339,27 @@
     },
     {
       "t": "2026-12-09 19:00",
-      "value": 88345.1,
-      "benchmark": 95624.59
+      "value": 88554.56,
+      "benchmark": 95797.03
     },
     {
       "t": "2026-12-09 19:30",
-      "value": 87997.87,
-      "benchmark": 95267.13
+      "value": 88546.24,
+      "benchmark": 95797.03
     },
     {
       "t": "2026-12-10 04:00",
-      "value": 86885.0,
+      "value": 86897.41,
       "benchmark": 94716.34
     },
     {
       "t": "2026-12-10 04:30",
-      "value": 86835.22,
+      "value": 86836.93,
       "benchmark": 94683.43
     },
     {
       "t": "2026-12-10 05:00",
-      "value": 87023.31,
+      "value": 87025.02,
       "benchmark": 94774.25
     },
     {
@@ -6391,8 +6399,113 @@
     },
     {
       "t": "2026-12-10 09:00",
-      "value": 86698.77,
-      "benchmark": 94316.18
+      "value": 86797.58,
+      "benchmark": 94422.8
+    },
+    {
+      "t": "2026-12-10 09:30",
+      "value": 88168.7,
+      "benchmark": 95036.2
+    },
+    {
+      "t": "2026-12-10 10:00",
+      "value": 86699.5,
+      "benchmark": 94059.5
+    },
+    {
+      "t": "2026-12-10 10:30",
+      "value": 86158.81,
+      "benchmark": 93672.5
+    },
+    {
+      "t": "2026-12-10 11:00",
+      "value": 86351.23,
+      "benchmark": 93701.46
+    },
+    {
+      "t": "2026-12-10 11:30",
+      "value": 86034.95,
+      "benchmark": 93544.82
+    },
+    {
+      "t": "2026-12-10 12:00",
+      "value": 85980.33,
+      "benchmark": 93353.96
+    },
+    {
+      "t": "2026-12-10 12:30",
+      "value": 85660.81,
+      "benchmark": 93107.46
+    },
+    {
+      "t": "2026-12-10 13:00",
+      "value": 85300.08,
+      "benchmark": 92903.77
+    },
+    {
+      "t": "2026-12-10 13:30",
+      "value": 85292.8,
+      "benchmark": 92965.65
+    },
+    {
+      "t": "2026-12-10 14:00",
+      "value": 85368.5,
+      "benchmark": 93022.25
+    },
+    {
+      "t": "2026-12-10 14:30",
+      "value": 85242.58,
+      "benchmark": 92849.81
+    },
+    {
+      "t": "2026-12-10 15:00",
+      "value": 85227.61,
+      "benchmark": 92753.72
+    },
+    {
+      "t": "2026-12-10 15:30",
+      "value": 84782.86,
+      "benchmark": 92591.81
+    },
+    {
+      "t": "2026-12-10 16:00",
+      "value": 84675.77,
+      "benchmark": 92497.04
+    },
+    {
+      "t": "2026-12-10 16:30",
+      "value": 84603.59,
+      "benchmark": 92470.71
+    },
+    {
+      "t": "2026-12-10 17:00",
+      "value": 84690.0,
+      "benchmark": 92586.55
+    },
+    {
+      "t": "2026-12-10 17:30",
+      "value": 84485.57,
+      "benchmark": 92399.63
+    },
+    {
+      "t": "2026-12-10 18:00",
+      "value": 84541.8,
+      "benchmark": 92457.55
+    },
+    {
+      "t": "2026-12-10 18:30",
+      "value": 84294.54,
+      "benchmark": 92354.89
+    },
+    {
+      "t": "2026-12-10 19:00",
+      "value": 84257.11,
+      "benchmark": 92404.9
+    },
+    {
+      "t": "2026-12-10 19:30",
+      "value": 84429.96,
+      "benchmark": 92512.83
     }
   ],
   "dividends": {

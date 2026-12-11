@@ -2,14 +2,14 @@
   "meta": {
     "initial_deposit": 100000.0,
     "start_date": "2026-05-22",
-    "last_date": "2026-12-09",
+    "last_date": "2026-12-10",
     "mode": "forward",
     "strategy": "Bedrock \u00b7 defensive, actively managed",
-    "total_value": 106242.1,
+    "total_value": 104375.25,
     "cash": 1779.03,
-    "total_return": 0.0624,
-    "benchmark_return": -0.028,
-    "alpha": 0.0904,
+    "total_return": 0.0438,
+    "benchmark_return": -0.0565,
+    "alpha": 0.1003,
     "num_trades": 9,
     "benchmark_label": "S&P 500",
     "risk": "Low",
@@ -1127,6 +1127,14 @@
       "benchmark": 97198.38,
       "benchmark_ret": -0.028,
       "cash": 1779.03
+    },
+    {
+      "date": "2026-12-10",
+      "value": 104375.25,
+      "ret": 0.0438,
+      "benchmark": 94348.48,
+      "benchmark_ret": -0.0565,
+      "cash": 1779.03
     }
   ],
   "positions": [
@@ -1136,12 +1144,12 @@
       "conviction": "core",
       "shares": 31.469,
       "avg_entry": 144.44,
-      "price": 176.53,
-      "value": 5555.31,
+      "price": 173.73,
+      "value": 5467.2,
       "drawdown": 0,
-      "ret": 0.2222,
+      "ret": 0.2028,
       "thesis": "Defensive holding (Staples).",
-      "weight": 0.0523
+      "weight": 0.0524
     },
     {
       "ticker": "RSG",
@@ -1149,12 +1157,12 @@
       "conviction": "core",
       "shares": 21.756,
       "avg_entry": 208.93,
-      "price": 249.45,
-      "value": 5427.0,
+      "price": 246.58,
+      "value": 5364.56,
       "drawdown": 0,
-      "ret": 0.1939,
+      "ret": 0.1802,
       "thesis": "Defensive holding (Waste).",
-      "weight": 0.0511
+      "weight": 0.0514
     },
     {
       "ticker": "KO",
@@ -1162,12 +1170,12 @@
       "conviction": "core",
       "shares": 55.786,
       "avg_entry": 81.48,
-      "price": 96.08,
-      "value": 5359.93,
+      "price": 95.18,
+      "value": 5309.72,
       "drawdown": 0,
-      "ret": 0.1792,
+      "ret": 0.1681,
       "thesis": "Defensive holding (Staples).",
-      "weight": 0.0505
+      "weight": 0.0509
     },
     {
       "ticker": "AMGN",
@@ -1175,38 +1183,12 @@
       "conviction": "core",
       "shares": 11.045,
       "avg_entry": 339.3,
-      "price": 481.92,
-      "value": 5322.92,
+      "price": 471.67,
+      "value": 5209.7,
       "drawdown": 0,
-      "ret": 0.4203,
+      "ret": 0.3901,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0501
-    },
-    {
-      "ticker": "JNJ",
-      "theme": "Healthcare",
-      "conviction": "core",
-      "shares": 19.397,
-      "avg_entry": 234.34,
-      "price": 266.58,
-      "value": 5170.81,
-      "drawdown": 0,
-      "ret": 0.1376,
-      "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0487
-    },
-    {
-      "ticker": "WM",
-      "theme": "Waste",
-      "conviction": "core",
-      "shares": 20.86,
-      "avg_entry": 217.9,
-      "price": 244.16,
-      "value": 5093.25,
-      "drawdown": 0,
-      "ret": 0.1205,
-      "thesis": "Defensive holding (Waste).",
-      "weight": 0.0479
+      "weight": 0.0499
     },
     {
       "ticker": "ABBV",
@@ -1214,12 +1196,38 @@
       "conviction": "core",
       "shares": 17.281,
       "avg_entry": 215.7,
-      "price": 291.54,
-      "value": 5038.16,
+      "price": 293.04,
+      "value": 5064.08,
       "drawdown": 0,
-      "ret": 0.3516,
+      "ret": 0.3586,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0474
+      "weight": 0.0485
+    },
+    {
+      "ticker": "WM",
+      "theme": "Waste",
+      "conviction": "core",
+      "shares": 20.86,
+      "avg_entry": 217.9,
+      "price": 242.45,
+      "value": 5057.57,
+      "drawdown": 0,
+      "ret": 0.1127,
+      "thesis": "Defensive holding (Waste).",
+      "weight": 0.0485
+    },
+    {
+      "ticker": "JNJ",
+      "theme": "Healthcare",
+      "conviction": "core",
+      "shares": 19.397,
+      "avg_entry": 234.34,
+      "price": 257.19,
+      "value": 4988.67,
+      "drawdown": 0,
+      "ret": 0.0975,
+      "thesis": "Defensive holding (Healthcare).",
+      "weight": 0.0478
     },
     {
       "ticker": "CL",
@@ -1227,25 +1235,12 @@
       "conviction": "core",
       "shares": 50.165,
       "avg_entry": 90.61,
-      "price": 99.47,
-      "value": 4989.92,
+      "price": 98.18,
+      "value": 4925.2,
       "drawdown": 0,
-      "ret": 0.0978,
+      "ret": 0.0835,
       "thesis": "Defensive holding (Staples).",
-      "weight": 0.047
-    },
-    {
-      "ticker": "GLD",
-      "theme": "Gold",
-      "conviction": "core",
-      "shares": 14.129,
-      "avg_entry": 413.82,
-      "price": 352.71,
-      "value": 4983.61,
-      "drawdown": 0.1477,
-      "ret": -0.1477,
-      "thesis": "Defensive holding (Gold).",
-      "weight": 0.0469
+      "weight": 0.0472
     },
     {
       "ticker": "MDLZ",
@@ -1253,12 +1248,25 @@
       "conviction": "core",
       "shares": 73.599,
       "avg_entry": 61.76,
-      "price": 66.5,
-      "value": 4894.31,
+      "price": 65.34,
+      "value": 4808.94,
       "drawdown": 0,
-      "ret": 0.0767,
+      "ret": 0.058,
       "thesis": "Defensive holding (Staples).",
       "weight": 0.0461
+    },
+    {
+      "ticker": "GLD",
+      "theme": "Gold",
+      "conviction": "core",
+      "shares": 14.129,
+      "avg_entry": 413.82,
+      "price": 338.14,
+      "value": 4777.75,
+      "drawdown": 0.1829,
+      "ret": -0.1829,
+      "thesis": "Defensive holding (Gold).",
+      "weight": 0.0458
     },
     {
       "ticker": "LLY",
@@ -1266,12 +1274,12 @@
       "conviction": "core",
       "shares": 3.458,
       "avg_entry": 1065.0,
-      "price": 1407.69,
-      "value": 4868.07,
+      "price": 1369.98,
+      "value": 4737.66,
       "drawdown": 0,
-      "ret": 0.3218,
+      "ret": 0.2864,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0458
+      "weight": 0.0454
     },
     {
       "ticker": "COST",
@@ -1279,12 +1287,12 @@
       "conviction": "core",
       "shares": 4.421,
       "avg_entry": 1028.24,
-      "price": 1081.25,
-      "value": 4779.79,
+      "price": 1066.32,
+      "value": 4713.79,
       "drawdown": 0,
-      "ret": 0.0516,
+      "ret": 0.037,
       "thesis": "Defensive holding (Staples).",
-      "weight": 0.045
+      "weight": 0.0452
     },
     {
       "ticker": "WMT",
@@ -1292,12 +1300,12 @@
       "conviction": "core",
       "shares": 37.794,
       "avg_entry": 120.27,
-      "price": 126.22,
-      "value": 4770.33,
+      "price": 124.62,
+      "value": 4709.86,
       "drawdown": 0,
-      "ret": 0.0495,
+      "ret": 0.0362,
       "thesis": "Defensive holding (Staples).",
-      "weight": 0.0449
+      "weight": 0.0451
     },
     {
       "ticker": "DUK",
@@ -1305,12 +1313,12 @@
       "conviction": "core",
       "shares": 36.17,
       "avg_entry": 125.67,
-      "price": 129.78,
-      "value": 4694.11,
+      "price": 129.09,
+      "value": 4669.16,
       "drawdown": 0,
-      "ret": 0.0327,
+      "ret": 0.0272,
       "thesis": "Defensive holding (Utilities).",
-      "weight": 0.0442
+      "weight": 0.0447
     },
     {
       "ticker": "ORLY",
@@ -1318,12 +1326,12 @@
       "conviction": "core",
       "shares": 49.547,
       "avg_entry": 91.74,
-      "price": 91.14,
-      "value": 4515.73,
-      "drawdown": 0.0065,
-      "ret": -0.0065,
+      "price": 90.95,
+      "value": 4506.31,
+      "drawdown": 0.0086,
+      "ret": -0.0086,
       "thesis": "Defensive holding (Auto Parts).",
-      "weight": 0.0425
+      "weight": 0.0432
     },
     {
       "ticker": "MRK",
@@ -1331,25 +1339,12 @@
       "conviction": "core",
       "shares": 30.876,
       "avg_entry": 122.41,
-      "price": 141.91,
-      "value": 4381.63,
+      "price": 139.48,
+      "value": 4306.6,
       "drawdown": 0,
-      "ret": 0.1593,
+      "ret": 0.1394,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0412
-    },
-    {
-      "ticker": "NEE",
-      "theme": "Utilities",
-      "conviction": "core",
-      "shares": 51.332,
-      "avg_entry": 88.55,
-      "price": 84.91,
-      "value": 4358.61,
-      "drawdown": 0.0411,
-      "ret": -0.0411,
-      "thesis": "Defensive holding (Utilities).",
-      "weight": 0.041
+      "weight": 0.0413
     },
     {
       "ticker": "GILD",
@@ -1357,25 +1352,25 @@
       "conviction": "core",
       "shares": 25.001,
       "avg_entry": 174.86,
-      "price": 171.57,
-      "value": 4289.48,
-      "drawdown": 0.0188,
-      "ret": -0.0188,
+      "price": 169.39,
+      "value": 4234.97,
+      "drawdown": 0.0313,
+      "ret": -0.0313,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0404
+      "weight": 0.0406
     },
     {
-      "ticker": "UNH",
-      "theme": "Healthcare",
+      "ticker": "NEE",
+      "theme": "Utilities",
       "conviction": "core",
-      "shares": 11.701,
-      "avg_entry": 388.47,
-      "price": 359.68,
-      "value": 4208.59,
-      "drawdown": 0.0741,
-      "ret": -0.0741,
-      "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0396
+      "shares": 51.332,
+      "avg_entry": 88.55,
+      "price": 82.43,
+      "value": 4231.3,
+      "drawdown": 0.0691,
+      "ret": -0.0691,
+      "thesis": "Defensive holding (Utilities).",
+      "weight": 0.0405
     },
     {
       "ticker": "PEP",
@@ -1383,11 +1378,24 @@
       "conviction": "core",
       "shares": 30.188,
       "avg_entry": 150.57,
-      "price": 136.46,
-      "value": 4119.5,
-      "drawdown": 0.0937,
-      "ret": -0.0937,
+      "price": 134.17,
+      "value": 4050.37,
+      "drawdown": 0.1089,
+      "ret": -0.1089,
       "thesis": "Defensive holding (Staples).",
+      "weight": 0.0388
+    },
+    {
+      "ticker": "UNH",
+      "theme": "Healthcare",
+      "conviction": "core",
+      "shares": 11.701,
+      "avg_entry": 388.47,
+      "price": 346.02,
+      "value": 4048.75,
+      "drawdown": 0.1093,
+      "ret": -0.1093,
+      "thesis": "Defensive holding (Healthcare).",
       "weight": 0.0388
     },
     {
@@ -1396,12 +1404,12 @@
       "conviction": "core",
       "shares": 41.585,
       "avg_entry": 92.04,
-      "price": 93.0,
-      "value": 3867.39,
-      "drawdown": 0,
-      "ret": 0.0104,
+      "price": 89.86,
+      "value": 3736.81,
+      "drawdown": 0.0237,
+      "ret": -0.0237,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0364
+      "weight": 0.0358
     },
     {
       "ticker": "ROST",
@@ -1409,42 +1417,42 @@
       "conviction": "core",
       "shares": 19.358,
       "avg_entry": 234.81,
-      "price": 194.99,
-      "value": 3774.62,
-      "drawdown": 0.1696,
-      "ret": -0.1696,
+      "price": 189.96,
+      "value": 3677.25,
+      "drawdown": 0.191,
+      "ret": -0.191,
       "thesis": "Defensive holding (Discount Retail).",
-      "weight": 0.0355
+      "weight": 0.0352
     }
   ],
   "themes": [
     {
       "theme": "Healthcare",
-      "weight": 0.3496
+      "weight": 0.348
     },
     {
       "theme": "Staples",
-      "weight": 0.3244
+      "weight": 0.3256
     },
     {
       "theme": "Waste",
-      "weight": 0.099
+      "weight": 0.0999
     },
     {
       "theme": "Utilities",
-      "weight": 0.0852
+      "weight": 0.0853
     },
     {
       "theme": "Gold",
-      "weight": 0.0469
+      "weight": 0.0458
     },
     {
       "theme": "Auto Parts",
-      "weight": 0.0425
+      "weight": 0.0432
     },
     {
       "theme": "Discount Retail",
-      "weight": 0.0355
+      "weight": 0.0352
     }
   ],
   "moves": [
@@ -2312,144 +2320,9 @@
       "benchmark": 104353.3
     },
     {
-      "t": "2026-10-13 09:30",
-      "value": 100299.19,
-      "benchmark": 104351.97
-    },
-    {
-      "t": "2026-10-13 10:00",
-      "value": 100300.58,
-      "benchmark": 104276.86
-    },
-    {
-      "t": "2026-10-13 10:30",
-      "value": 100322.59,
-      "benchmark": 104191.03
-    },
-    {
-      "t": "2026-10-13 11:00",
-      "value": 100372.59,
-      "benchmark": 104094.46
-    },
-    {
-      "t": "2026-10-13 11:30",
-      "value": 100449.61,
-      "benchmark": 104161.52
-    },
-    {
-      "t": "2026-10-13 12:00",
-      "value": 100200.97,
-      "benchmark": 104250.17
-    },
-    {
-      "t": "2026-10-13 12:30",
-      "value": 100283.12,
-      "benchmark": 104237.97
-    },
-    {
-      "t": "2026-10-13 13:00",
-      "value": 100325.77,
-      "benchmark": 104205.78
-    },
-    {
-      "t": "2026-10-13 13:30",
-      "value": 100226.94,
-      "benchmark": 104204.44
-    },
-    {
-      "t": "2026-10-13 14:00",
-      "value": 100305.18,
-      "benchmark": 104325.14
-    },
-    {
-      "t": "2026-10-13 14:30",
-      "value": 100357.92,
-      "benchmark": 104307.71
-    },
-    {
-      "t": "2026-10-13 15:00",
-      "value": 100368.6,
-      "benchmark": 104381.47
-    },
-    {
-      "t": "2026-10-13 15:30",
-      "value": 100261.28,
-      "benchmark": 104345.26
-    },
-    {
       "t": "2026-10-13 16:00",
       "value": 100259.32,
       "benchmark": 104341.24
-    },
-    {
-      "t": "2026-10-13 18:00",
-      "value": 100286.02,
-      "benchmark": 104348.72
-    },
-    {
-      "t": "2026-10-13 18:30",
-      "value": 100290.51,
-      "benchmark": 104401.59
-    },
-    {
-      "t": "2026-10-13 19:00",
-      "value": 100239.61,
-      "benchmark": 104310.86
-    },
-    {
-      "t": "2026-10-13 19:30",
-      "value": 100224.57,
-      "benchmark": 104282.86
-    },
-    {
-      "t": "2026-10-14 04:00",
-      "value": 100375.35,
-      "benchmark": 104576.07
-    },
-    {
-      "t": "2026-10-14 04:30",
-      "value": 100519.38,
-      "benchmark": 104515.54
-    },
-    {
-      "t": "2026-10-14 05:00",
-      "value": 100467.78,
-      "benchmark": 104503.34
-    },
-    {
-      "t": "2026-10-14 05:30",
-      "value": 100487.25,
-      "benchmark": 104590.75
-    },
-    {
-      "t": "2026-10-14 06:00",
-      "value": 100526.28,
-      "benchmark": 104579.89
-    },
-    {
-      "t": "2026-10-14 06:30",
-      "value": 100530.64,
-      "benchmark": 104530.23
-    },
-    {
-      "t": "2026-10-14 07:00",
-      "value": 100648.24,
-      "benchmark": 104495.33
-    },
-    {
-      "t": "2026-10-14 07:30",
-      "value": 100633.3,
-      "benchmark": 104513.06
-    },
-    {
-      "t": "2026-10-14 08:00",
-      "value": 100702.67,
-      "benchmark": 104658.01
-    },
-    {
-      "t": "2026-10-14 08:30",
-      "value": 100635.4,
-      "benchmark": 103944.26
     },
     {
       "t": "2026-10-14 09:00",
@@ -8557,43 +8430,38 @@
       "benchmark": 97603.4
     },
     {
-      "t": "2026-12-09 19:00",
-      "value": 106124.34,
-      "benchmark": 97427.71
-    },
-    {
       "t": "2026-12-09 19:30",
-      "value": 106111.48,
-      "benchmark": 97063.51
+      "value": 106145.9,
+      "benchmark": 97603.4
     },
     {
       "t": "2026-12-10 04:00",
-      "value": 106021.47,
+      "value": 106036.43,
       "benchmark": 96502.33
     },
     {
       "t": "2026-12-10 04:30",
-      "value": 106046.92,
+      "value": 106063.78,
       "benchmark": 96468.8
     },
     {
       "t": "2026-12-10 05:00",
-      "value": 106032.79,
+      "value": 106049.66,
       "benchmark": 96561.34
     },
     {
       "t": "2026-12-10 05:30",
-      "value": 106057.72,
+      "value": 106071.94,
       "benchmark": 96581.46
     },
     {
       "t": "2026-12-10 06:00",
-      "value": 105961.53,
+      "value": 105977.18,
       "benchmark": 96767.88
     },
     {
       "t": "2026-12-10 06:30",
-      "value": 105923.03,
+      "value": 105938.68,
       "benchmark": 96647.17
     },
     {
@@ -8613,13 +8481,118 @@
     },
     {
       "t": "2026-12-10 08:30",
-      "value": 105512.37,
+      "value": 105513.77,
       "benchmark": 96228.41
     },
     {
       "t": "2026-12-10 09:00",
-      "value": 105484.76,
-      "benchmark": 96094.63
+      "value": 105436.62,
+      "benchmark": 96203.26
+    },
+    {
+      "t": "2026-12-10 09:30",
+      "value": 104776.54,
+      "benchmark": 96828.22
+    },
+    {
+      "t": "2026-12-10 10:00",
+      "value": 104812.86,
+      "benchmark": 95833.11
+    },
+    {
+      "t": "2026-12-10 10:30",
+      "value": 104716.07,
+      "benchmark": 95438.82
+    },
+    {
+      "t": "2026-12-10 11:00",
+      "value": 104716.17,
+      "benchmark": 95468.32
+    },
+    {
+      "t": "2026-12-10 11:30",
+      "value": 104697.4,
+      "benchmark": 95308.72
+    },
+    {
+      "t": "2026-12-10 12:00",
+      "value": 104401.92,
+      "benchmark": 95114.27
+    },
+    {
+      "t": "2026-12-10 12:30",
+      "value": 104392.58,
+      "benchmark": 94863.12
+    },
+    {
+      "t": "2026-12-10 13:00",
+      "value": 104449.51,
+      "benchmark": 94655.59
+    },
+    {
+      "t": "2026-12-10 13:30",
+      "value": 104571.16,
+      "benchmark": 94718.63
+    },
+    {
+      "t": "2026-12-10 14:00",
+      "value": 104537.04,
+      "benchmark": 94776.3
+    },
+    {
+      "t": "2026-12-10 14:30",
+      "value": 104398.31,
+      "benchmark": 94600.61
+    },
+    {
+      "t": "2026-12-10 15:00",
+      "value": 104355.02,
+      "benchmark": 94502.71
+    },
+    {
+      "t": "2026-12-10 15:30",
+      "value": 104368.01,
+      "benchmark": 94337.75
+    },
+    {
+      "t": "2026-12-10 16:00",
+      "value": 104308.99,
+      "benchmark": 94241.19
+    },
+    {
+      "t": "2026-12-10 16:30",
+      "value": 104327.32,
+      "benchmark": 94214.36
+    },
+    {
+      "t": "2026-12-10 17:00",
+      "value": 104300.81,
+      "benchmark": 94332.38
+    },
+    {
+      "t": "2026-12-10 17:30",
+      "value": 104298.59,
+      "benchmark": 94141.94
+    },
+    {
+      "t": "2026-12-10 18:00",
+      "value": 104343.52,
+      "benchmark": 94200.95
+    },
+    {
+      "t": "2026-12-10 18:30",
+      "value": 104305.02,
+      "benchmark": 94096.36
+    },
+    {
+      "t": "2026-12-10 19:00",
+      "value": 104391.81,
+      "benchmark": 94147.31
+    },
+    {
+      "t": "2026-12-10 19:30",
+      "value": 104407.03,
+      "benchmark": 94257.28
     }
   ],
   "dividends": {
