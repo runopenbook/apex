@@ -2,14 +2,14 @@
   "meta": {
     "initial_deposit": 100000.0,
     "start_date": "2026-06-16",
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "mode": "forward",
-    "total_value": 63227.75,
+    "total_value": 55788.46,
     "cash": 0.0,
-    "total_return": -0.3698,
-    "benchmark_return": -0.0701,
-    "alpha": -0.2997,
-    "num_trades": 48,
+    "total_return": -0.4421,
+    "benchmark_return": -0.075,
+    "alpha": -0.3671,
+    "num_trades": 55,
     "benchmark_label": "S&P 500",
     "strategy": "Concentrated thematic momentum",
     "risk": "High",
@@ -991,6 +991,14 @@
       "benchmark": 92987.01,
       "benchmark_ret": -0.0701,
       "cash": 0.0
+    },
+    {
+      "date": "2026-12-15",
+      "value": 55788.46,
+      "ret": -0.4421,
+      "benchmark": 92501.48,
+      "benchmark_ret": -0.075,
+      "cash": 0.0
     }
   ],
   "positions": [
@@ -1000,12 +1008,12 @@
       "conviction": "momentum",
       "shares": 35.144,
       "avg_entry": 284.54,
-      "price": 437.76,
-      "value": 15384.78,
+      "price": 441.99,
+      "value": 15533.49,
       "drawdown": 0,
-      "ret": 0.5385,
+      "ret": 0.5533,
       "thesis": "Momentum leader in Other momentum.",
-      "weight": 0.2433
+      "weight": 0.2784
     },
     {
       "ticker": "CRWD",
@@ -1013,12 +1021,12 @@
       "conviction": "momentum",
       "shares": 57.728,
       "avg_entry": 173.23,
-      "price": 228.77,
-      "value": 13206.33,
+      "price": 232.57,
+      "value": 13425.75,
       "drawdown": 0,
-      "ret": 0.3206,
+      "ret": 0.3426,
       "thesis": "Momentum leader in Other momentum.",
-      "weight": 0.2089
+      "weight": 0.2407
     },
     {
       "ticker": "GD",
@@ -1026,12 +1034,12 @@
       "conviction": "momentum",
       "shares": 26.76,
       "avg_entry": 359.85,
-      "price": 369.89,
-      "value": 9898.18,
+      "price": 366.31,
+      "value": 9802.38,
       "drawdown": 0,
-      "ret": 0.0279,
+      "ret": 0.018,
       "thesis": "Rotated in: hot momentum, +4% 6mo.",
-      "weight": 0.1565
+      "weight": 0.1757
     },
     {
       "ticker": "RTX",
@@ -1039,12 +1047,12 @@
       "conviction": "momentum",
       "shares": 32.792,
       "avg_entry": 196.73,
-      "price": 204.93,
-      "value": 6720.16,
+      "price": 200.95,
+      "value": 6589.48,
       "drawdown": 0,
-      "ret": 0.0417,
+      "ret": 0.0215,
       "thesis": "Rotated in: hot momentum, +12% 6mo.",
-      "weight": 0.1063
+      "weight": 0.1181
     },
     {
       "ticker": "PLTR",
@@ -1052,12 +1060,12 @@
       "conviction": "momentum",
       "shares": 22.676,
       "avg_entry": 169.04,
-      "price": 178.95,
-      "value": 4057.78,
+      "price": 179.64,
+      "value": 4073.54,
       "drawdown": 0,
-      "ret": 0.0586,
+      "ret": 0.0627,
       "thesis": "Rotated in: hot momentum, +23% 6mo.",
-      "weight": 0.0642
+      "weight": 0.073
     },
     {
       "ticker": "LMT",
@@ -1065,80 +1073,111 @@
       "conviction": "momentum",
       "shares": 6.542,
       "avg_entry": 585.98,
-      "price": 606.15,
-      "value": 3965.15,
+      "price": 594.52,
+      "value": 3889.1,
       "drawdown": 0,
-      "ret": 0.0344,
+      "ret": 0.0146,
       "thesis": "Rotated in: hot momentum, +16% 6mo.",
-      "weight": 0.0627
+      "weight": 0.0697
     },
     {
-      "ticker": "CVX",
-      "theme": "Energy / Power",
+      "ticker": "LDOS",
+      "theme": "Defense / Nuclear",
       "conviction": "momentum",
-      "shares": 18.11,
-      "avg_entry": 211.66,
-      "price": 194.33,
-      "value": 3519.32,
-      "drawdown": 0.0819,
-      "ret": -0.0819,
-      "thesis": "Rotated in: hot momentum, +16% 6mo.",
-      "weight": 0.0557
-    },
-    {
-      "ticker": "XOM",
-      "theme": "Energy / Power",
-      "conviction": "momentum",
-      "shares": 23.228,
-      "avg_entry": 165.03,
-      "price": 148.79,
-      "value": 3456.11,
-      "drawdown": 0.0984,
-      "ret": -0.0984,
-      "thesis": "Rotated in: hot momentum, +11% 6mo.",
-      "weight": 0.0547
-    },
-    {
-      "ticker": "MSFT",
-      "theme": "AI / Semis",
-      "conviction": "momentum",
-      "shares": 7.046,
-      "avg_entry": 544.07,
-      "price": 428.63,
-      "value": 3019.94,
-      "drawdown": 0.2122,
-      "ret": -0.2122,
-      "thesis": "Rotated in: hot momentum, +32% 6mo.",
-      "weight": 0.0478
+      "shares": 17.91,
+      "avg_entry": 138.18,
+      "price": 138.18,
+      "value": 2474.72,
+      "drawdown": 0,
+      "ret": 0.0,
+      "thesis": "Rotated in: hot momentum, +21% 6mo.",
+      "weight": 0.0444
     }
   ],
   "themes": [
     {
       "theme": "Other momentum",
-      "weight": 0.4522,
+      "weight": 0.5191,
       "min": null,
       "max": null
     },
     {
       "theme": "Defense / Nuclear",
-      "weight": 0.3255,
+      "weight": 0.4079,
       "min": null,
       "max": null
     },
     {
       "theme": "AI / Semis",
-      "weight": 0.1119,
-      "min": null,
-      "max": null
-    },
-    {
-      "theme": "Energy / Power",
-      "weight": 0.1103,
+      "weight": 0.073,
       "min": null,
       "max": null
     }
   ],
   "moves": [
+    {
+      "date": "2026-12-15",
+      "ticker": "META",
+      "action": "BUY",
+      "rule": "Rotation",
+      "rationale": "Rotated into META \u2014 hottest available in AI / Semis (+12% 6mo).",
+      "judge": "momentum",
+      "price": 667.3899943033854
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "ANET",
+      "action": "BUY",
+      "rule": "Rotation",
+      "rationale": "Rotated into ANET \u2014 hottest available in AI / Semis (+14% 6mo).",
+      "judge": "momentum",
+      "price": 192.84666442871094
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "TLN",
+      "action": "BUY",
+      "rule": "Rotation",
+      "rationale": "Rotated into TLN \u2014 hottest available in Energy / Power (+-7% 6mo).",
+      "judge": "momentum",
+      "price": 375.63498942057294
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "LDOS",
+      "action": "BUY",
+      "rule": "Rotation",
+      "rationale": "Rotated into LDOS \u2014 hottest available in Defense / Nuclear (+21% 6mo).",
+      "judge": "momentum",
+      "price": 138.17833455403647
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "XOM",
+      "action": "SELL",
+      "rule": "Trend Break",
+      "rationale": "XOM broke its 200-day trend ($147.83 < $157.54 MA) \u2014 exit, lock it in.",
+      "judge": "momentum",
+      "price": 147.83333333333334
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "CVX",
+      "action": "SELL",
+      "rule": "Trend Break",
+      "rationale": "CVX broke its 200-day trend ($192.44 < $198.59 MA) \u2014 exit, lock it in.",
+      "judge": "momentum",
+      "price": 192.44332885742188
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "MSFT",
+      "action": "SELL",
+      "rule": "Trend Break",
+      "rationale": "MSFT broke its 200-day trend ($422.94 < $448.94 MA) \u2014 exit, lock it in.",
+      "judge": "momentum",
+      "price": 422.9383239746094
+    },
     {
       "date": "2026-12-14",
       "ticker": null,
@@ -2482,6 +2521,50 @@
     }
   ],
   "trade_days": [
+    {
+      "date": "2026-12-15",
+      "opened": [
+        {
+          "ticker": "LDOS",
+          "weight": 0.0444,
+          "theme": "Defense / Nuclear"
+        },
+        {
+          "ticker": "TLN",
+          "weight": 0.0444,
+          "theme": "Energy / Power"
+        },
+        {
+          "ticker": "ANET",
+          "weight": 0.0444,
+          "theme": "AI / Semis"
+        },
+        {
+          "ticker": "META",
+          "weight": 0.0444,
+          "theme": "AI / Semis"
+        }
+      ],
+      "closed": [
+        {
+          "ticker": "MSFT",
+          "weight": 0.0534,
+          "theme": "AI / Semis"
+        },
+        {
+          "ticker": "CVX",
+          "weight": 0.0625,
+          "theme": "Energy / Power"
+        },
+        {
+          "ticker": "XOM",
+          "weight": 0.0616,
+          "theme": "Energy / Power"
+        }
+      ],
+      "n": 7,
+      "theme": "Energy / Power"
+    },
     {
       "date": "2026-11-25",
       "opened": [
@@ -5813,92 +5896,117 @@
     },
     {
       "t": "2026-12-15 04:00",
-      "value": 63276.53,
+      "value": 55649.74,
       "benchmark": 93374.47
     },
     {
       "t": "2026-12-15 04:30",
-      "value": 63253.67,
+      "value": 55629.64,
       "benchmark": 93402.39
     },
     {
       "t": "2026-12-15 05:00",
-      "value": 63167.44,
+      "value": 55553.8,
       "benchmark": 93222.86
     },
     {
       "t": "2026-12-15 05:30",
-      "value": 63156.27,
+      "value": 55543.98,
       "benchmark": 93243.48
     },
     {
       "t": "2026-12-15 06:00",
-      "value": 63152.97,
+      "value": 55541.07,
       "benchmark": 93200.26
     },
     {
       "t": "2026-12-15 06:30",
-      "value": 63212.54,
+      "value": 55593.47,
       "benchmark": 93209.56
     },
     {
       "t": "2026-12-15 07:00",
-      "value": 63345.35,
+      "value": 55710.27,
       "benchmark": 93471.55
     },
     {
       "t": "2026-12-15 07:30",
-      "value": 63396.83,
+      "value": 55755.54,
       "benchmark": 93530.07
     },
     {
       "t": "2026-12-15 08:00",
-      "value": 63343.34,
+      "value": 55708.5,
       "benchmark": 93584.59
     },
     {
       "t": "2026-12-15 08:30",
-      "value": 63272.44,
+      "value": 55646.15,
       "benchmark": 93366.49
     },
     {
       "t": "2026-12-15 09:00",
-      "value": 63239.74,
+      "value": 55617.39,
       "benchmark": 93323.94
     },
     {
       "t": "2026-12-15 09:30",
-      "value": 63058.04,
+      "value": 55457.58,
       "benchmark": 92788.66
     },
     {
       "t": "2026-12-15 10:00",
-      "value": 63550.55,
-      "benchmark": 92484.77
+      "value": 55889.68,
+      "benchmark": 92491.42
     },
     {
       "t": "2026-12-15 10:30",
-      "value": 63457.06,
-      "benchmark": 92442.21
+      "value": 55850.62,
+      "benchmark": 92232.1
+    },
+    {
+      "t": "2026-12-15 11:00",
+      "value": 56284.52,
+      "benchmark": 92506.05
+    },
+    {
+      "t": "2026-12-15 11:30",
+      "value": 56180.47,
+      "benchmark": 92385.03
+    },
+    {
+      "t": "2026-12-15 12:00",
+      "value": 56090.62,
+      "benchmark": 92156.29
+    },
+    {
+      "t": "2026-12-15 12:30",
+      "value": 55994.31,
+      "benchmark": 92075.83
+    },
+    {
+      "t": "2026-12-15 13:00",
+      "value": 55949.56,
+      "benchmark": 92135.03
+    },
+    {
+      "t": "2026-12-15 13:30",
+      "value": 55682.29,
+      "benchmark": 91979.41
+    },
+    {
+      "t": "2026-12-15 14:00",
+      "value": 55788.46,
+      "benchmark": 92293.27
     }
   ],
   "dividends": {
-    "total": 305.66,
+    "total": 186.8,
     "per": [
       {
         "ticker": "GD",
         "amount": 85.1,
         "dps": 3.18
-      },
-      {
-        "ticker": "CVX",
-        "amount": 64.47,
-        "dps": 3.56
-      },
-      {
-        "ticker": "XOM",
-        "amount": 48.78,
-        "dps": 2.1
       },
       {
         "ticker": "RTX",
@@ -5911,9 +6019,9 @@
         "dps": 7.05
       },
       {
-        "ticker": "MSFT",
-        "amount": 13.32,
-        "dps": 1.89
+        "ticker": "LDOS",
+        "amount": 7.7,
+        "dps": 0.43
       }
     ]
   }
