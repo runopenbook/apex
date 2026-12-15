@@ -2,15 +2,15 @@
   "meta": {
     "initial_deposit": 100000.0,
     "start_date": "2026-05-22",
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "mode": "forward",
     "strategy": "Bedrock \u00b7 defensive, actively managed",
-    "total_value": 103304.33,
+    "total_value": 102651.45,
     "cash": 1779.03,
-    "total_return": 0.033,
-    "benchmark_return": -0.0647,
-    "alpha": 0.0977,
-    "num_trades": 9,
+    "total_return": 0.0265,
+    "benchmark_return": -0.0677,
+    "alpha": 0.0942,
+    "num_trades": 11,
     "benchmark_label": "S&P 500",
     "risk": "Low",
     "disclaimer": "Paper-tracked. Not investment advice. No brokerage connection \u2014 you execute your own trades."
@@ -1151,6 +1151,14 @@
       "benchmark": 93534.41,
       "benchmark_ret": -0.0647,
       "cash": 1779.03
+    },
+    {
+      "date": "2026-12-15",
+      "value": 102651.46,
+      "ret": 0.0265,
+      "benchmark": 93231.31,
+      "benchmark_ret": -0.0677,
+      "cash": 1779.03
     }
   ],
   "positions": [
@@ -1160,12 +1168,12 @@
       "conviction": "core",
       "shares": 31.469,
       "avg_entry": 144.44,
-      "price": 172.72,
-      "value": 5435.41,
+      "price": 172.56,
+      "value": 5430.38,
       "drawdown": 0,
-      "ret": 0.1958,
+      "ret": 0.1947,
       "thesis": "Defensive holding (Staples).",
-      "weight": 0.0526
+      "weight": 0.0529
     },
     {
       "ticker": "RSG",
@@ -1173,25 +1181,12 @@
       "conviction": "core",
       "shares": 21.756,
       "avg_entry": 208.93,
-      "price": 244.44,
-      "value": 5318.01,
+      "price": 243.22,
+      "value": 5291.46,
       "drawdown": 0,
-      "ret": 0.17,
+      "ret": 0.1641,
       "thesis": "Defensive holding (Waste).",
       "weight": 0.0515
-    },
-    {
-      "ticker": "AMGN",
-      "theme": "Healthcare",
-      "conviction": "core",
-      "shares": 11.045,
-      "avg_entry": 339.3,
-      "price": 474.83,
-      "value": 5244.61,
-      "drawdown": 0,
-      "ret": 0.3994,
-      "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0508
     },
     {
       "ticker": "KO",
@@ -1199,25 +1194,25 @@
       "conviction": "core",
       "shares": 55.786,
       "avg_entry": 81.48,
-      "price": 93.43,
-      "value": 5212.1,
+      "price": 93.5,
+      "value": 5216.0,
       "drawdown": 0,
-      "ret": 0.1467,
+      "ret": 0.1475,
       "thesis": "Defensive holding (Staples).",
-      "weight": 0.0505
+      "weight": 0.0508
     },
     {
-      "ticker": "JNJ",
+      "ticker": "AMGN",
       "theme": "Healthcare",
       "conviction": "core",
-      "shares": 19.397,
-      "avg_entry": 234.34,
-      "price": 259.54,
-      "value": 5034.26,
+      "shares": 11.045,
+      "avg_entry": 339.3,
+      "price": 468.95,
+      "value": 5179.66,
       "drawdown": 0,
-      "ret": 0.1075,
+      "ret": 0.3821,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0487
+      "weight": 0.0505
     },
     {
       "ticker": "WM",
@@ -1225,11 +1220,24 @@
       "conviction": "core",
       "shares": 20.86,
       "avg_entry": 217.9,
-      "price": 239.09,
-      "value": 4987.48,
+      "price": 239.66,
+      "value": 4999.37,
       "drawdown": 0,
-      "ret": 0.0972,
+      "ret": 0.0999,
       "thesis": "Defensive holding (Waste).",
+      "weight": 0.0487
+    },
+    {
+      "ticker": "JNJ",
+      "theme": "Healthcare",
+      "conviction": "core",
+      "shares": 19.397,
+      "avg_entry": 234.34,
+      "price": 255.6,
+      "value": 4957.83,
+      "drawdown": 0,
+      "ret": 0.0907,
+      "thesis": "Defensive holding (Healthcare).",
       "weight": 0.0483
     },
     {
@@ -1238,12 +1246,12 @@
       "conviction": "core",
       "shares": 17.281,
       "avg_entry": 215.7,
-      "price": 286.58,
-      "value": 4952.44,
+      "price": 283.84,
+      "value": 4905.09,
       "drawdown": 0,
-      "ret": 0.3286,
+      "ret": 0.3159,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0479
+      "weight": 0.0478
     },
     {
       "ticker": "CL",
@@ -1251,12 +1259,12 @@
       "conviction": "core",
       "shares": 50.165,
       "avg_entry": 90.61,
-      "price": 95.89,
-      "value": 4810.33,
+      "price": 95.78,
+      "value": 4804.56,
       "drawdown": 0,
-      "ret": 0.0583,
+      "ret": 0.057,
       "thesis": "Defensive holding (Staples).",
-      "weight": 0.0466
+      "weight": 0.0468
     },
     {
       "ticker": "GLD",
@@ -1264,12 +1272,12 @@
       "conviction": "core",
       "shares": 14.129,
       "avg_entry": 413.82,
-      "price": 335.36,
-      "value": 4738.46,
-      "drawdown": 0.1896,
-      "ret": -0.1896,
+      "price": 338.06,
+      "value": 4776.61,
+      "drawdown": 0.1831,
+      "ret": -0.1831,
       "thesis": "Defensive holding (Gold).",
-      "weight": 0.0459
+      "weight": 0.0465
     },
     {
       "ticker": "LLY",
@@ -1277,12 +1285,12 @@
       "conviction": "core",
       "shares": 3.458,
       "avg_entry": 1065.0,
-      "price": 1363.35,
-      "value": 4714.74,
+      "price": 1356.48,
+      "value": 4690.98,
       "drawdown": 0,
-      "ret": 0.2801,
+      "ret": 0.2737,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0456
+      "weight": 0.0457
     },
     {
       "ticker": "MDLZ",
@@ -1290,12 +1298,12 @@
       "conviction": "core",
       "shares": 73.599,
       "avg_entry": 61.76,
-      "price": 62.98,
-      "value": 4635.25,
+      "price": 63.08,
+      "value": 4642.61,
       "drawdown": 0,
-      "ret": 0.0198,
+      "ret": 0.0214,
       "thesis": "Defensive holding (Staples).",
-      "weight": 0.0449
+      "weight": 0.0452
     },
     {
       "ticker": "WMT",
@@ -1303,25 +1311,12 @@
       "conviction": "core",
       "shares": 37.794,
       "avg_entry": 120.27,
-      "price": 122.6,
-      "value": 4633.51,
+      "price": 122.03,
+      "value": 4611.97,
       "drawdown": 0,
-      "ret": 0.0194,
+      "ret": 0.0146,
       "thesis": "Defensive holding (Staples).",
       "weight": 0.0449
-    },
-    {
-      "ticker": "COST",
-      "theme": "Staples",
-      "conviction": "core",
-      "shares": 4.421,
-      "avg_entry": 1028.24,
-      "price": 1036.56,
-      "value": 4582.23,
-      "drawdown": 0,
-      "ret": 0.0081,
-      "thesis": "Defensive holding (Staples).",
-      "weight": 0.0444
     },
     {
       "ticker": "DUK",
@@ -1329,12 +1324,25 @@
       "conviction": "core",
       "shares": 36.17,
       "avg_entry": 125.67,
-      "price": 126.66,
-      "value": 4581.26,
+      "price": 126.46,
+      "value": 4574.03,
       "drawdown": 0,
-      "ret": 0.0079,
+      "ret": 0.0063,
       "thesis": "Defensive holding (Utilities).",
-      "weight": 0.0443
+      "weight": 0.0446
+    },
+    {
+      "ticker": "COST",
+      "theme": "Staples",
+      "conviction": "core",
+      "shares": 4.421,
+      "avg_entry": 1028.24,
+      "price": 1025.09,
+      "value": 4531.55,
+      "drawdown": 0.0031,
+      "ret": -0.0031,
+      "thesis": "Defensive holding (Staples).",
+      "weight": 0.0441
     },
     {
       "ticker": "ORLY",
@@ -1342,12 +1350,12 @@
       "conviction": "core",
       "shares": 49.547,
       "avg_entry": 91.74,
-      "price": 89.97,
-      "value": 4457.76,
-      "drawdown": 0.0193,
-      "ret": -0.0193,
+      "price": 87.27,
+      "value": 4323.98,
+      "drawdown": 0.0487,
+      "ret": -0.0487,
       "thesis": "Defensive holding (Auto Parts).",
-      "weight": 0.0432
+      "weight": 0.0421
     },
     {
       "ticker": "MRK",
@@ -1355,12 +1363,12 @@
       "conviction": "core",
       "shares": 30.876,
       "avg_entry": 122.41,
-      "price": 138.99,
-      "value": 4291.47,
+      "price": 135.33,
+      "value": 4178.46,
       "drawdown": 0,
-      "ret": 0.1354,
+      "ret": 0.1055,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0415
+      "weight": 0.0407
     },
     {
       "ticker": "PEP",
@@ -1368,10 +1376,10 @@
       "conviction": "core",
       "shares": 30.188,
       "avg_entry": 150.57,
-      "price": 138.81,
-      "value": 4190.44,
-      "drawdown": 0.0781,
-      "ret": -0.0781,
+      "price": 137.9,
+      "value": 4163.12,
+      "drawdown": 0.0841,
+      "ret": -0.0841,
       "thesis": "Defensive holding (Staples).",
       "weight": 0.0406
     },
@@ -1381,12 +1389,25 @@
       "conviction": "core",
       "shares": 51.332,
       "avg_entry": 88.55,
-      "price": 80.28,
-      "value": 4120.94,
-      "drawdown": 0.0934,
-      "ret": -0.0934,
+      "price": 80.04,
+      "value": 4108.75,
+      "drawdown": 0.0961,
+      "ret": -0.0961,
       "thesis": "Defensive holding (Utilities).",
-      "weight": 0.0399
+      "weight": 0.04
+    },
+    {
+      "ticker": "CLX",
+      "theme": "Staples",
+      "conviction": "core",
+      "shares": 35.56,
+      "avg_entry": 111.47,
+      "price": 111.47,
+      "value": 3963.92,
+      "drawdown": 0,
+      "ret": 0.0,
+      "thesis": "Defensive holding (Staples).",
+      "weight": 0.0386
     },
     {
       "ticker": "GILD",
@@ -1394,25 +1415,12 @@
       "conviction": "core",
       "shares": 25.001,
       "avg_entry": 174.86,
-      "price": 159.62,
-      "value": 3990.71,
-      "drawdown": 0.0871,
-      "ret": -0.0871,
+      "price": 156.37,
+      "value": 3909.33,
+      "drawdown": 0.1058,
+      "ret": -0.1058,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0386
-    },
-    {
-      "ticker": "UNH",
-      "theme": "Healthcare",
-      "conviction": "core",
-      "shares": 11.701,
-      "avg_entry": 388.47,
-      "price": 339.82,
-      "value": 3976.21,
-      "drawdown": 0.1252,
-      "ret": -0.1252,
-      "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0385
+      "weight": 0.0381
     },
     {
       "ticker": "MDT",
@@ -1420,58 +1428,94 @@
       "conviction": "core",
       "shares": 41.585,
       "avg_entry": 92.04,
-      "price": 93.36,
-      "value": 3882.36,
+      "price": 93.2,
+      "value": 3875.7,
       "drawdown": 0,
-      "ret": 0.0143,
+      "ret": 0.0126,
       "thesis": "Defensive holding (Healthcare).",
-      "weight": 0.0376
+      "weight": 0.0378
     },
     {
-      "ticker": "ROST",
+      "ticker": "DLTR",
       "theme": "Discount Retail",
       "conviction": "core",
-      "shares": 19.358,
-      "avg_entry": 234.81,
-      "price": 192.96,
-      "value": 3735.32,
-      "drawdown": 0.1782,
-      "ret": -0.1782,
+      "shares": 25.763,
+      "avg_entry": 145.05,
+      "price": 145.05,
+      "value": 3737.06,
+      "drawdown": 0,
+      "ret": 0.0,
       "thesis": "Defensive holding (Discount Retail).",
-      "weight": 0.0362
+      "weight": 0.0364
     }
   ],
   "themes": [
     {
-      "theme": "Healthcare",
-      "weight": 0.3493
+      "theme": "Staples",
+      "weight": 0.364
     },
     {
-      "theme": "Staples",
-      "weight": 0.3243
+      "theme": "Healthcare",
+      "weight": 0.3088
     },
     {
       "theme": "Waste",
-      "weight": 0.0998
+      "weight": 0.1003
     },
     {
       "theme": "Utilities",
-      "weight": 0.0842
+      "weight": 0.0846
     },
     {
       "theme": "Gold",
-      "weight": 0.0459
+      "weight": 0.0465
     },
     {
       "theme": "Auto Parts",
-      "weight": 0.0432
+      "weight": 0.0421
     },
     {
       "theme": "Discount Retail",
-      "weight": 0.0362
+      "weight": 0.0364
     }
   ],
   "moves": [
+    {
+      "date": "2026-12-15",
+      "ticker": "DLTR",
+      "action": "BUY",
+      "rule": "Health swap",
+      "rationale": "Replaced ROST with DLTR (Discount Retail) \u2014 steadiest healthy name on the defensive bench.",
+      "judge": "mechanical",
+      "price": 145.05
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "ROST",
+      "action": "SELL",
+      "rule": "Health swap",
+      "rationale": "Swapped ROST \u2014 -21.4% off its 3-month high, defensive thesis cracked. Into DLTR.",
+      "judge": "mechanical",
+      "price": 193.05
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "CLX",
+      "action": "BUY",
+      "rule": "Health swap",
+      "rationale": "Replaced UNH with CLX (Staples) \u2014 steadiest healthy name on the defensive bench.",
+      "judge": "mechanical",
+      "price": 111.47
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "UNH",
+      "action": "SELL",
+      "rule": "Health swap",
+      "rationale": "Swapped UNH \u2014 -20.3% off its 3-month high, defensive thesis cracked. Into CLX.",
+      "judge": "mechanical",
+      "price": 338.77
+    },
     {
       "date": "2026-12-01",
       "ticker": "GILD",
@@ -1591,6 +1635,36 @@
     }
   ],
   "trade_days": [
+    {
+      "date": "2026-12-15",
+      "n": 2,
+      "theme": "Review",
+      "closed": [
+        {
+          "ticker": "UNH",
+          "weight": 0.0386,
+          "theme": "Healthcare"
+        },
+        {
+          "ticker": "ROST",
+          "weight": 0.0364,
+          "theme": "Discount Retail"
+        }
+      ],
+      "opened": [
+        {
+          "ticker": "CLX",
+          "weight": 0.0386,
+          "theme": "Staples"
+        },
+        {
+          "ticker": "DLTR",
+          "weight": 0.0364,
+          "theme": "Discount Retail"
+        }
+      ],
+      "changed": []
+    },
     {
       "date": "2026-12-01",
       "n": 1,
@@ -8431,18 +8505,78 @@
       "benchmark": 93924.68
     },
     {
-      "t": "2026-12-14 19:00",
-      "value": 103376.33,
-      "benchmark": 93975.46
+      "t": "2026-12-15 04:00",
+      "value": 103555.72,
+      "benchmark": 94163.4
     },
     {
-      "t": "2026-12-14 19:30",
-      "value": 103384.75,
-      "benchmark": 93893.83
+      "t": "2026-12-15 04:30",
+      "value": 103595.08,
+      "benchmark": 94191.55
+    },
+    {
+      "t": "2026-12-15 05:00",
+      "value": 103608.83,
+      "benchmark": 94010.51
+    },
+    {
+      "t": "2026-12-15 05:30",
+      "value": 103618.48,
+      "benchmark": 94031.3
+    },
+    {
+      "t": "2026-12-15 06:00",
+      "value": 103621.09,
+      "benchmark": 93987.71
+    },
+    {
+      "t": "2026-12-15 06:30",
+      "value": 103603.95,
+      "benchmark": 93997.1
+    },
+    {
+      "t": "2026-12-15 07:00",
+      "value": 103636.13,
+      "benchmark": 94261.3
+    },
+    {
+      "t": "2026-12-15 07:30",
+      "value": 103614.52,
+      "benchmark": 94320.31
+    },
+    {
+      "t": "2026-12-15 08:00",
+      "value": 103611.66,
+      "benchmark": 94375.3
+    },
+    {
+      "t": "2026-12-15 08:30",
+      "value": 103562.66,
+      "benchmark": 94155.35
+    },
+    {
+      "t": "2026-12-15 09:00",
+      "value": 103522.55,
+      "benchmark": 94112.44
+    },
+    {
+      "t": "2026-12-15 09:30",
+      "value": 102986.34,
+      "benchmark": 93572.64
+    },
+    {
+      "t": "2026-12-15 10:00",
+      "value": 102707.94,
+      "benchmark": 93266.18
+    },
+    {
+      "t": "2026-12-15 10:30",
+      "value": 102654.82,
+      "benchmark": 93229.97
     }
   ],
   "dividends": {
-    "total": 1240.75,
+    "total": 1133.47,
     "per": [
       {
         "ticker": "WMT",
@@ -8485,11 +8619,6 @@
         "dps": 4.02
       },
       {
-        "ticker": "UNH",
-        "amount": 81.44,
-        "dps": 6.96
-      },
-      {
         "ticker": "ABBV",
         "amount": 59.79,
         "dps": 3.46
@@ -8508,11 +8637,6 @@
         "ticker": "AMGN",
         "amount": 55.67,
         "dps": 5.04
-      },
-      {
-        "ticker": "ROST",
-        "amount": 25.84,
-        "dps": 1.335
       },
       {
         "ticker": "WM",
