@@ -2,14 +2,14 @@
   "meta": {
     "initial_deposit": 100000.0,
     "start_date": "2026-06-18",
-    "last_date": "2026-12-15",
+    "last_date": "2026-12-16",
     "mode": "forward",
     "strategy": "Ignition \u00b7 generational-breakout moonshots",
-    "total_value": 50666.79,
+    "total_value": 51014.77,
     "cash": 40999.09,
-    "total_return": -0.4933,
-    "benchmark_return": -0.066,
-    "alpha": -0.4273,
+    "total_return": -0.4899,
+    "benchmark_return": -0.0662,
+    "alpha": -0.4237,
     "num_trades": 14,
     "benchmark_label": "S&P 500",
     "risk": "High",
@@ -1010,10 +1010,18 @@
     },
     {
       "date": "2026-12-15",
-      "value": 50666.79,
-      "ret": -0.4933,
-      "benchmark": 93396.63,
-      "benchmark_ret": -0.066,
+      "value": 50695.12,
+      "ret": -0.493,
+      "benchmark": 92210.14,
+      "benchmark_ret": -0.0779,
+      "cash": 40999.09
+    },
+    {
+      "date": "2026-12-16",
+      "value": 51014.77,
+      "ret": -0.4899,
+      "benchmark": 93378.3,
+      "benchmark_ret": -0.0662,
       "cash": 40999.09
     }
   ],
@@ -1024,12 +1032,12 @@
       "conviction": "anchor",
       "shares": 93.491,
       "avg_entry": 85.57,
-      "price": 67.95,
-      "value": 6352.69,
-      "drawdown": 0.2059,
-      "ret": -0.2059,
+      "price": 71.1,
+      "value": 6647.19,
+      "drawdown": 0.1691,
+      "ret": -0.1691,
       "thesis": "DC Cooling \u2014 anchor.",
-      "weight": 0.1254
+      "weight": 0.1303
     },
     {
       "ticker": "OUST",
@@ -1037,22 +1045,22 @@
       "conviction": "moonshot",
       "shares": 128.838,
       "avg_entry": 46.57,
-      "price": 25.73,
-      "value": 3315.01,
-      "drawdown": 0.4475,
-      "ret": -0.4475,
+      "price": 26.15,
+      "value": 3368.49,
+      "drawdown": 0.4386,
+      "ret": -0.4386,
       "thesis": "Lidar \u2014 moonshot.",
-      "weight": 0.0654
+      "weight": 0.066
     }
   ],
   "themes": [
     {
       "theme": "DC Cooling",
-      "weight": 0.1254
+      "weight": 0.1303
     },
     {
       "theme": "Lidar",
-      "weight": 0.0654
+      "weight": 0.066
     }
   ],
   "moves": [
@@ -8016,44 +8024,104 @@
       "benchmark": 92092.3
     },
     {
-      "t": "2026-12-15 19:00",
-      "value": 50687.47,
-      "benchmark": 91989.18
-    },
-    {
-      "t": "2026-12-15 19:30",
-      "value": 50710.17,
-      "benchmark": 92093.63
-    },
-    {
       "t": "2026-12-16 04:00",
-      "value": 50710.17,
+      "value": 50655.18,
       "benchmark": 92948.02
     },
     {
       "t": "2026-12-16 04:30",
-      "value": 50710.17,
+      "value": 50655.18,
       "benchmark": 92863.65
     },
     {
       "t": "2026-12-16 05:00",
-      "value": 50776.37,
+      "value": 50759.54,
       "benchmark": 92669.47
     },
     {
       "t": "2026-12-16 05:30",
-      "value": 50776.37,
+      "value": 50759.54,
       "benchmark": 92669.47
     },
     {
       "t": "2026-12-16 06:00",
-      "value": 50817.6,
-      "benchmark": 92734.15
+      "value": 50800.77,
+      "benchmark": 92751.16
     },
     {
       "t": "2026-12-16 06:30",
-      "value": 50817.6,
-      "benchmark": 92799.37
+      "value": 50798.19,
+      "benchmark": 92731.07
+    },
+    {
+      "t": "2026-12-16 07:00",
+      "value": 50807.57,
+      "benchmark": 92783.3
+    },
+    {
+      "t": "2026-12-16 07:30",
+      "value": 50847.42,
+      "benchmark": 92860.31
+    },
+    {
+      "t": "2026-12-16 08:00",
+      "value": 50852.2,
+      "benchmark": 92831.51
+    },
+    {
+      "t": "2026-12-16 08:30",
+      "value": 50828.24,
+      "benchmark": 92831.51
+    },
+    {
+      "t": "2026-12-16 09:00",
+      "value": 50813.55,
+      "benchmark": 92749.82
+    },
+    {
+      "t": "2026-12-16 09:30",
+      "value": 50833.23,
+      "benchmark": 92295.85
+    },
+    {
+      "t": "2026-12-16 10:00",
+      "value": 50795.76,
+      "benchmark": 92536.23
+    },
+    {
+      "t": "2026-12-16 10:30",
+      "value": 50784.35,
+      "benchmark": 92415.03
+    },
+    {
+      "t": "2026-12-16 11:00",
+      "value": 50736.62,
+      "benchmark": 92227.55
+    },
+    {
+      "t": "2026-12-16 11:30",
+      "value": 50835.3,
+      "benchmark": 92700.27
+    },
+    {
+      "t": "2026-12-16 12:00",
+      "value": 50791.46,
+      "benchmark": 92662.84
+    },
+    {
+      "t": "2026-12-16 12:30",
+      "value": 50846.95,
+      "benchmark": 92881.07
+    },
+    {
+      "t": "2026-12-16 13:00",
+      "value": 50884.85,
+      "benchmark": 92777.94
+    },
+    {
+      "t": "2026-12-16 13:30",
+      "value": 51014.77,
+      "benchmark": 93377.88
     }
   ],
   "dividends": {
