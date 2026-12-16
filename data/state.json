@@ -4,11 +4,11 @@
     "start_date": "2026-06-16",
     "last_date": "2026-12-15",
     "mode": "forward",
-    "total_value": 55788.46,
+    "total_value": 55434.7,
     "cash": 0.0,
-    "total_return": -0.4421,
-    "benchmark_return": -0.075,
-    "alpha": -0.3671,
+    "total_return": -0.4457,
+    "benchmark_return": -0.0823,
+    "alpha": -0.3634,
     "num_trades": 55,
     "benchmark_label": "S&P 500",
     "strategy": "Concentrated thematic momentum",
@@ -994,10 +994,10 @@
     },
     {
       "date": "2026-12-15",
-      "value": 55788.46,
-      "ret": -0.4421,
-      "benchmark": 92501.48,
-      "benchmark_ret": -0.075,
+      "value": 55434.7,
+      "ret": -0.4457,
+      "benchmark": 91773.91,
+      "benchmark_ret": -0.0823,
       "cash": 0.0
     }
   ],
@@ -1008,12 +1008,12 @@
       "conviction": "momentum",
       "shares": 35.144,
       "avg_entry": 284.54,
-      "price": 441.99,
-      "value": 15533.49,
+      "price": 430.13,
+      "value": 15116.68,
       "drawdown": 0,
-      "ret": 0.5533,
+      "ret": 0.5117,
       "thesis": "Momentum leader in Other momentum.",
-      "weight": 0.2784
+      "weight": 0.2727
     },
     {
       "ticker": "CRWD",
@@ -1021,12 +1021,12 @@
       "conviction": "momentum",
       "shares": 57.728,
       "avg_entry": 173.23,
-      "price": 232.57,
-      "value": 13425.75,
+      "price": 227.34,
+      "value": 13123.78,
       "drawdown": 0,
-      "ret": 0.3426,
+      "ret": 0.3124,
       "thesis": "Momentum leader in Other momentum.",
-      "weight": 0.2407
+      "weight": 0.2367
     },
     {
       "ticker": "GD",
@@ -1034,12 +1034,12 @@
       "conviction": "momentum",
       "shares": 26.76,
       "avg_entry": 359.85,
-      "price": 366.31,
-      "value": 9802.38,
+      "price": 372.88,
+      "value": 9978.19,
       "drawdown": 0,
-      "ret": 0.018,
+      "ret": 0.0362,
       "thesis": "Rotated in: hot momentum, +4% 6mo.",
-      "weight": 0.1757
+      "weight": 0.18
     },
     {
       "ticker": "RTX",
@@ -1047,25 +1047,12 @@
       "conviction": "momentum",
       "shares": 32.792,
       "avg_entry": 196.73,
-      "price": 200.95,
-      "value": 6589.48,
+      "price": 205.13,
+      "value": 6726.55,
       "drawdown": 0,
-      "ret": 0.0215,
+      "ret": 0.0427,
       "thesis": "Rotated in: hot momentum, +12% 6mo.",
-      "weight": 0.1181
-    },
-    {
-      "ticker": "PLTR",
-      "theme": "AI / Semis",
-      "conviction": "momentum",
-      "shares": 22.676,
-      "avg_entry": 169.04,
-      "price": 179.64,
-      "value": 4073.54,
-      "drawdown": 0,
-      "ret": 0.0627,
-      "thesis": "Rotated in: hot momentum, +23% 6mo.",
-      "weight": 0.073
+      "weight": 0.1213
     },
     {
       "ticker": "LMT",
@@ -1073,12 +1060,25 @@
       "conviction": "momentum",
       "shares": 6.542,
       "avg_entry": 585.98,
-      "price": 594.52,
-      "value": 3889.1,
+      "price": 610.31,
+      "value": 3992.39,
       "drawdown": 0,
-      "ret": 0.0146,
+      "ret": 0.0415,
       "thesis": "Rotated in: hot momentum, +16% 6mo.",
-      "weight": 0.0697
+      "weight": 0.072
+    },
+    {
+      "ticker": "PLTR",
+      "theme": "AI / Semis",
+      "conviction": "momentum",
+      "shares": 22.676,
+      "avg_entry": 169.04,
+      "price": 175.89,
+      "value": 3988.51,
+      "drawdown": 0,
+      "ret": 0.0405,
+      "thesis": "Rotated in: hot momentum, +23% 6mo.",
+      "weight": 0.0719
     },
     {
       "ticker": "LDOS",
@@ -1086,30 +1086,30 @@
       "conviction": "momentum",
       "shares": 17.91,
       "avg_entry": 138.18,
-      "price": 138.18,
-      "value": 2474.72,
+      "price": 140.07,
+      "value": 2508.6,
       "drawdown": 0,
-      "ret": 0.0,
+      "ret": 0.0137,
       "thesis": "Rotated in: hot momentum, +21% 6mo.",
-      "weight": 0.0444
+      "weight": 0.0453
     }
   ],
   "themes": [
     {
       "theme": "Other momentum",
-      "weight": 0.5191,
+      "weight": 0.5094,
       "min": null,
       "max": null
     },
     {
       "theme": "Defense / Nuclear",
-      "weight": 0.4079,
+      "weight": 0.4186,
       "min": null,
       "max": null
     },
     {
       "theme": "AI / Semis",
-      "weight": 0.073,
+      "weight": 0.0719,
       "min": null,
       "max": null
     }
@@ -2526,39 +2526,39 @@
       "opened": [
         {
           "ticker": "LDOS",
-          "weight": 0.0444,
+          "weight": 0.0446,
           "theme": "Defense / Nuclear"
         },
         {
           "ticker": "TLN",
-          "weight": 0.0444,
+          "weight": 0.0446,
           "theme": "Energy / Power"
         },
         {
           "ticker": "ANET",
-          "weight": 0.0444,
+          "weight": 0.0446,
           "theme": "AI / Semis"
         },
         {
           "ticker": "META",
-          "weight": 0.0444,
+          "weight": 0.0446,
           "theme": "AI / Semis"
         }
       ],
       "closed": [
         {
           "ticker": "MSFT",
-          "weight": 0.0534,
+          "weight": 0.0538,
           "theme": "AI / Semis"
         },
         {
           "ticker": "CVX",
-          "weight": 0.0625,
+          "weight": 0.0629,
           "theme": "Energy / Power"
         },
         {
           "ticker": "XOM",
-          "weight": 0.0616,
+          "weight": 0.0619,
           "theme": "Energy / Power"
         }
       ],
@@ -5896,108 +5896,163 @@
     },
     {
       "t": "2026-12-15 04:00",
-      "value": 55649.74,
+      "value": 55637.22,
       "benchmark": 93374.47
     },
     {
       "t": "2026-12-15 04:30",
-      "value": 55629.64,
+      "value": 55617.12,
       "benchmark": 93402.39
     },
     {
       "t": "2026-12-15 05:00",
-      "value": 55553.8,
+      "value": 55541.3,
       "benchmark": 93222.86
     },
     {
       "t": "2026-12-15 05:30",
-      "value": 55543.98,
+      "value": 55531.48,
       "benchmark": 93243.48
     },
     {
       "t": "2026-12-15 06:00",
-      "value": 55541.07,
+      "value": 55528.57,
       "benchmark": 93200.26
     },
     {
       "t": "2026-12-15 06:30",
-      "value": 55593.47,
+      "value": 55580.96,
       "benchmark": 93209.56
     },
     {
       "t": "2026-12-15 07:00",
-      "value": 55710.27,
+      "value": 55697.73,
       "benchmark": 93471.55
     },
     {
       "t": "2026-12-15 07:30",
-      "value": 55755.54,
+      "value": 55742.99,
       "benchmark": 93530.07
     },
     {
       "t": "2026-12-15 08:00",
-      "value": 55708.5,
+      "value": 55695.96,
       "benchmark": 93584.59
     },
     {
       "t": "2026-12-15 08:30",
-      "value": 55646.15,
+      "value": 55633.62,
       "benchmark": 93366.49
     },
     {
       "t": "2026-12-15 09:00",
-      "value": 55617.39,
+      "value": 55604.87,
       "benchmark": 93323.94
     },
     {
       "t": "2026-12-15 09:30",
-      "value": 55457.58,
+      "value": 55445.1,
       "benchmark": 92788.66
     },
     {
       "t": "2026-12-15 10:00",
-      "value": 55889.68,
+      "value": 55877.1,
       "benchmark": 92491.42
     },
     {
       "t": "2026-12-15 10:30",
-      "value": 55850.62,
+      "value": 55838.05,
       "benchmark": 92232.1
     },
     {
       "t": "2026-12-15 11:00",
-      "value": 56284.52,
+      "value": 56271.86,
       "benchmark": 92506.05
     },
     {
       "t": "2026-12-15 11:30",
-      "value": 56180.47,
+      "value": 56167.83,
       "benchmark": 92385.03
     },
     {
       "t": "2026-12-15 12:00",
-      "value": 56090.62,
+      "value": 56078.0,
       "benchmark": 92156.29
     },
     {
       "t": "2026-12-15 12:30",
-      "value": 55994.31,
+      "value": 55981.71,
       "benchmark": 92075.83
     },
     {
       "t": "2026-12-15 13:00",
-      "value": 55949.56,
+      "value": 55936.97,
       "benchmark": 92135.03
     },
     {
       "t": "2026-12-15 13:30",
-      "value": 55682.29,
+      "value": 55669.75,
       "benchmark": 91979.41
     },
     {
       "t": "2026-12-15 14:00",
-      "value": 55788.46,
-      "benchmark": 92293.27
+      "value": 55729.19,
+      "benchmark": 92258.69
+    },
+    {
+      "t": "2026-12-15 14:30",
+      "value": 55826.15,
+      "benchmark": 92190.2
+    },
+    {
+      "t": "2026-12-15 15:00",
+      "value": 55651.61,
+      "benchmark": 92061.87
+    },
+    {
+      "t": "2026-12-15 15:30",
+      "value": 55294.35,
+      "benchmark": 91567.15
+    },
+    {
+      "t": "2026-12-15 16:00",
+      "value": 55434.7,
+      "benchmark": 91711.79
+    },
+    {
+      "t": "2026-12-15 16:30",
+      "value": 55439.49,
+      "benchmark": 91653.59
+    },
+    {
+      "t": "2026-12-15 17:00",
+      "value": 55469.63,
+      "benchmark": 91653.78
+    },
+    {
+      "t": "2026-12-15 17:30",
+      "value": 55433.08,
+      "benchmark": 91662.9
+    },
+    {
+      "t": "2026-12-15 18:00",
+      "value": 55473.75,
+      "benchmark": 91553.85
+    },
+    {
+      "t": "2026-12-15 18:30",
+      "value": 55332.83,
+      "benchmark": 91455.44
+    },
+    {
+      "t": "2026-12-15 19:00",
+      "value": 55185.18,
+      "benchmark": 91353.03
+    },
+    {
+      "t": "2026-12-15 19:30",
+      "value": 55277.59,
+      "benchmark": 91456.77
     }
   ],
   "dividends": {
