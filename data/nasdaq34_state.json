@@ -2,14 +2,14 @@
   "meta": {
     "initial_deposit": 100000.0,
     "start_date": "2026-05-22",
-    "last_date": "2026-12-18",
+    "last_date": "2026-12-21",
     "mode": "forward",
     "strategy": "Sweet Spot \u00b7 Nasdaq-100 leadership, balanced-weight & rebalanced",
-    "total_value": 92652.6,
+    "total_value": 92375.26,
     "cash": 0,
-    "total_return": -0.0735,
-    "benchmark_return": -0.0245,
-    "alpha": -0.049,
+    "total_return": -0.0762,
+    "benchmark_return": -0.0197,
+    "alpha": -0.0565,
     "num_trades": 7,
     "benchmark_label": "S&P 500",
     "risk": "Medium",
@@ -1183,6 +1183,14 @@
       "benchmark": 97552.44,
       "benchmark_ret": -0.0245,
       "cash": 0
+    },
+    {
+      "date": "2026-12-21",
+      "value": 92375.26,
+      "ret": -0.0762,
+      "benchmark": 98028.54,
+      "benchmark_ret": -0.0197,
+      "cash": 0
     }
   ],
   "positions": [
@@ -1192,12 +1200,12 @@
       "conviction": "core",
       "shares": 10.062,
       "avg_entry": 260.58,
-      "price": 487.45,
-      "value": 4904.54,
+      "price": 490.72,
+      "value": 4937.44,
       "drawdown": 0,
-      "ret": 0.8706,
+      "ret": 0.8832,
       "thesis": "Nasdaq-100 leader \u00b7 Software.",
-      "weight": 0.0529
+      "weight": 0.0534
     },
     {
       "ticker": "PLTR",
@@ -1205,12 +1213,12 @@
       "conviction": "core",
       "shares": 21.487,
       "avg_entry": 136.88,
-      "price": 204.26,
-      "value": 4388.99,
+      "price": 208.6,
+      "value": 4482.24,
       "drawdown": 0,
-      "ret": 0.4923,
+      "ret": 0.524,
       "thesis": "Nasdaq-100 leader \u00b7 Software.",
-      "weight": 0.0474
+      "weight": 0.0485
     },
     {
       "ticker": "AMGN",
@@ -1218,12 +1226,12 @@
       "conviction": "core",
       "shares": 8.347,
       "avg_entry": 339.3,
-      "price": 475.54,
-      "value": 3969.33,
+      "price": 472.22,
+      "value": 3941.63,
       "drawdown": 0,
-      "ret": 0.4015,
+      "ret": 0.3918,
       "thesis": "Nasdaq-100 leader \u00b7 Healthcare.",
-      "weight": 0.0428
+      "weight": 0.0427
     },
     {
       "ticker": "META",
@@ -1231,51 +1239,12 @@
       "conviction": "core",
       "shares": 4.82,
       "avg_entry": 610.26,
-      "price": 712.46,
-      "value": 3433.73,
+      "price": 726.46,
+      "value": 3501.21,
       "drawdown": 0,
-      "ret": 0.1675,
+      "ret": 0.1904,
       "thesis": "Nasdaq-100 leader \u00b7 Communications.",
-      "weight": 0.0371
-    },
-    {
-      "ticker": "AMD",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 6.291,
-      "avg_entry": 467.51,
-      "price": 512.84,
-      "value": 3226.35,
-      "drawdown": 0,
-      "ret": 0.097,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0348
-    },
-    {
-      "ticker": "AAPL",
-      "theme": "Hardware",
-      "conviction": "core",
-      "shares": 9.524,
-      "avg_entry": 308.82,
-      "price": 337.76,
-      "value": 3216.8,
-      "drawdown": 0,
-      "ret": 0.0937,
-      "thesis": "Nasdaq-100 leader \u00b7 Hardware.",
-      "weight": 0.0347
-    },
-    {
-      "ticker": "CSCO",
-      "theme": "Hardware",
-      "conviction": "core",
-      "shares": 24.426,
-      "avg_entry": 120.41,
-      "price": 130.97,
-      "value": 3199.12,
-      "drawdown": 0,
-      "ret": 0.0877,
-      "thesis": "Nasdaq-100 leader \u00b7 Hardware.",
-      "weight": 0.0345
+      "weight": 0.0379
     },
     {
       "ticker": "MSFT",
@@ -1283,51 +1252,51 @@
       "conviction": "core",
       "shares": 7.027,
       "avg_entry": 418.57,
-      "price": 452.15,
-      "value": 3177.13,
+      "price": 462.11,
+      "value": 3247.12,
       "drawdown": 0,
-      "ret": 0.0802,
+      "ret": 0.104,
       "thesis": "Nasdaq-100 leader \u00b7 Software.",
-      "weight": 0.0343
+      "weight": 0.0352
     },
     {
-      "ticker": "WMT",
-      "theme": "Consumer",
+      "ticker": "AAPL",
+      "theme": "Hardware",
       "conviction": "core",
-      "shares": 24.455,
-      "avg_entry": 120.27,
-      "price": 121.78,
-      "value": 2978.1,
+      "shares": 9.524,
+      "avg_entry": 308.82,
+      "price": 340.9,
+      "value": 3246.7,
       "drawdown": 0,
-      "ret": 0.0126,
-      "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
-      "weight": 0.0321
+      "ret": 0.1039,
+      "thesis": "Nasdaq-100 leader \u00b7 Hardware.",
+      "weight": 0.0351
     },
     {
-      "ticker": "COST",
-      "theme": "Consumer",
+      "ticker": "CSCO",
+      "theme": "Hardware",
       "conviction": "core",
-      "shares": 2.86,
-      "avg_entry": 1028.24,
-      "price": 1041.02,
-      "value": 2977.73,
+      "shares": 24.426,
+      "avg_entry": 120.41,
+      "price": 131.89,
+      "value": 3221.59,
       "drawdown": 0,
-      "ret": 0.0124,
-      "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
-      "weight": 0.0321
+      "ret": 0.0953,
+      "thesis": "Nasdaq-100 leader \u00b7 Hardware.",
+      "weight": 0.0349
     },
     {
-      "ticker": "MU",
+      "ticker": "AMD",
       "theme": "Semiconductors",
       "conviction": "core",
-      "shares": 3.635,
-      "avg_entry": 751.0,
-      "price": 806.37,
-      "value": 2930.99,
+      "shares": 6.291,
+      "avg_entry": 467.51,
+      "price": 499.64,
+      "value": 3143.34,
       "drawdown": 0,
-      "ret": 0.0737,
+      "ret": 0.0687,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0316
+      "weight": 0.034
     },
     {
       "ticker": "AMZN",
@@ -1335,25 +1304,51 @@
       "conviction": "core",
       "shares": 11.044,
       "avg_entry": 266.32,
-      "price": 264.38,
-      "value": 2919.75,
-      "drawdown": 0.0073,
-      "ret": -0.0073,
+      "price": 268.41,
+      "value": 2964.26,
+      "drawdown": 0,
+      "ret": 0.0078,
       "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
-      "weight": 0.0315
+      "weight": 0.0321
     },
     {
-      "ticker": "TXN",
+      "ticker": "WMT",
+      "theme": "Consumer",
+      "conviction": "core",
+      "shares": 24.455,
+      "avg_entry": 120.27,
+      "price": 120.82,
+      "value": 2954.63,
+      "drawdown": 0,
+      "ret": 0.0046,
+      "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
+      "weight": 0.032
+    },
+    {
+      "ticker": "COST",
+      "theme": "Consumer",
+      "conviction": "core",
+      "shares": 2.86,
+      "avg_entry": 1028.24,
+      "price": 1028.34,
+      "value": 2941.46,
+      "drawdown": 0,
+      "ret": 0.0001,
+      "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
+      "weight": 0.0318
+    },
+    {
+      "ticker": "MU",
       "theme": "Semiconductors",
       "conviction": "core",
-      "shares": 9.512,
-      "avg_entry": 309.21,
-      "price": 299.9,
-      "value": 2852.62,
-      "drawdown": 0.0301,
-      "ret": -0.0301,
+      "shares": 3.635,
+      "avg_entry": 751.0,
+      "price": 797.38,
+      "value": 2898.32,
+      "drawdown": 0,
+      "ret": 0.0618,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0308
+      "weight": 0.0314
     },
     {
       "ticker": "LIN",
@@ -1361,12 +1356,25 @@
       "conviction": "core",
       "shares": 5.683,
       "avg_entry": 517.58,
-      "price": 494.15,
-      "value": 2808.03,
-      "drawdown": 0.0453,
-      "ret": -0.0453,
+      "price": 497.72,
+      "value": 2828.32,
+      "drawdown": 0.0384,
+      "ret": -0.0384,
       "thesis": "Nasdaq-100 leader \u00b7 Materials.",
-      "weight": 0.0303
+      "weight": 0.0306
+    },
+    {
+      "ticker": "TXN",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 9.512,
+      "avg_entry": 309.21,
+      "price": 295.55,
+      "value": 2811.29,
+      "drawdown": 0.0442,
+      "ret": -0.0442,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0304
     },
     {
       "ticker": "AVGO",
@@ -1374,38 +1382,12 @@
       "conviction": "core",
       "shares": 7.102,
       "avg_entry": 414.14,
-      "price": 391.05,
-      "value": 2777.19,
-      "drawdown": 0.0558,
-      "ret": -0.0558,
+      "price": 392.62,
+      "value": 2788.34,
+      "drawdown": 0.052,
+      "ret": -0.052,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.03
-    },
-    {
-      "ticker": "PEP",
-      "theme": "Consumer",
-      "conviction": "core",
-      "shares": 19.534,
-      "avg_entry": 150.57,
-      "price": 139.37,
-      "value": 2722.4,
-      "drawdown": 0.0744,
-      "ret": -0.0744,
-      "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
-      "weight": 0.0294
-    },
-    {
-      "ticker": "ADI",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 7.407,
-      "avg_entry": 397.07,
-      "price": 367.15,
-      "value": 2719.55,
-      "drawdown": 0.0754,
-      "ret": -0.0754,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0294
+      "weight": 0.0302
     },
     {
       "ticker": "TSLA",
@@ -1413,38 +1395,38 @@
       "conviction": "core",
       "shares": 6.904,
       "avg_entry": 426.01,
-      "price": 393.33,
-      "value": 2715.55,
-      "drawdown": 0.0767,
-      "ret": -0.0767,
+      "price": 395.44,
+      "value": 2730.15,
+      "drawdown": 0.0717,
+      "ret": -0.0717,
       "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
-      "weight": 0.0293
+      "weight": 0.0296
     },
     {
-      "ticker": "MRVL",
+      "ticker": "ADI",
       "theme": "Semiconductors",
       "conviction": "core",
-      "shares": 14.981,
-      "avg_entry": 196.33,
-      "price": 175.2,
-      "value": 2624.63,
-      "drawdown": 0.1076,
-      "ret": -0.1076,
+      "shares": 7.407,
+      "avg_entry": 397.07,
+      "price": 363.13,
+      "value": 2689.78,
+      "drawdown": 0.0855,
+      "ret": -0.0855,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0283
+      "weight": 0.0291
     },
     {
-      "ticker": "ASML",
-      "theme": "Semiconductors",
+      "ticker": "PEP",
+      "theme": "Consumer",
       "conviction": "core",
-      "shares": 1.801,
-      "avg_entry": 1632.9,
-      "price": 1434.43,
-      "value": 2583.69,
-      "drawdown": 0.1215,
-      "ret": -0.1215,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0279
+      "shares": 19.534,
+      "avg_entry": 150.57,
+      "price": 137.37,
+      "value": 2683.33,
+      "drawdown": 0.0877,
+      "ret": -0.0877,
+      "thesis": "Nasdaq-100 leader \u00b7 Consumer.",
+      "weight": 0.029
     },
     {
       "ticker": "TMUS",
@@ -1452,12 +1434,38 @@
       "conviction": "core",
       "shares": 15.361,
       "avg_entry": 191.47,
-      "price": 164.96,
-      "value": 2533.96,
-      "drawdown": 0.1385,
-      "ret": -0.1385,
+      "price": 169.14,
+      "value": 2598.16,
+      "drawdown": 0.1166,
+      "ret": -0.1166,
       "thesis": "Nasdaq-100 leader \u00b7 Communications.",
-      "weight": 0.0273
+      "weight": 0.0281
+    },
+    {
+      "ticker": "MRVL",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 14.981,
+      "avg_entry": 196.33,
+      "price": 171.93,
+      "value": 2575.65,
+      "drawdown": 0.1243,
+      "ret": -0.1243,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0279
+    },
+    {
+      "ticker": "ASML",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 1.801,
+      "avg_entry": 1632.9,
+      "price": 1394.24,
+      "value": 2511.3,
+      "drawdown": 0.1462,
+      "ret": -0.1462,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0272
     },
     {
       "ticker": "QCOM",
@@ -1465,12 +1473,12 @@
       "conviction": "core",
       "shares": 14.164,
       "avg_entry": 238.16,
-      "price": 168.85,
-      "value": 2391.55,
-      "drawdown": 0.291,
-      "ret": -0.291,
+      "price": 163.86,
+      "value": 2320.87,
+      "drawdown": 0.312,
+      "ret": -0.312,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0258
+      "weight": 0.0251
     },
     {
       "ticker": "KLAC",
@@ -1478,51 +1486,12 @@
       "conviction": "core",
       "shares": 15.575,
       "avg_entry": 188.84,
-      "price": 152.82,
-      "value": 2380.19,
-      "drawdown": 0.1907,
-      "ret": -0.1907,
+      "price": 144.43,
+      "value": 2249.52,
+      "drawdown": 0.2352,
+      "ret": -0.2352,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0257
-    },
-    {
-      "ticker": "STX",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 3.619,
-      "avg_entry": 812.73,
-      "price": 613.57,
-      "value": 2220.44,
-      "drawdown": 0.2451,
-      "ret": -0.2451,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.024
-    },
-    {
-      "ticker": "WDC",
-      "theme": "Semiconductors",
-      "conviction": "core",
-      "shares": 6.073,
-      "avg_entry": 484.28,
-      "price": 365.1,
-      "value": 2217.36,
-      "drawdown": 0.2461,
-      "ret": -0.2461,
-      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0239
-    },
-    {
-      "ticker": "NFLX",
-      "theme": "Communications",
-      "conviction": "core",
-      "shares": 35.407,
-      "avg_entry": 88.6,
-      "price": 61.53,
-      "value": 2178.59,
-      "drawdown": 0.3055,
-      "ret": -0.3055,
-      "thesis": "Nasdaq-100 leader \u00b7 Communications.",
-      "weight": 0.0235
+      "weight": 0.0244
     },
     {
       "ticker": "GOOGL",
@@ -1530,12 +1499,25 @@
       "conviction": "core",
       "shares": 7.68,
       "avg_entry": 382.97,
-      "price": 282.49,
-      "value": 2169.5,
-      "drawdown": 0.2624,
-      "ret": -0.2624,
+      "price": 290.78,
+      "value": 2233.17,
+      "drawdown": 0.2407,
+      "ret": -0.2407,
       "thesis": "Nasdaq-100 leader \u00b7 Communications.",
-      "weight": 0.0234
+      "weight": 0.0242
+    },
+    {
+      "ticker": "NFLX",
+      "theme": "Communications",
+      "conviction": "core",
+      "shares": 35.407,
+      "avg_entry": 88.6,
+      "price": 62.94,
+      "value": 2228.33,
+      "drawdown": 0.2897,
+      "ret": -0.2897,
+      "thesis": "Nasdaq-100 leader \u00b7 Communications.",
+      "weight": 0.0241
     },
     {
       "ticker": "GOOG",
@@ -1543,12 +1525,38 @@
       "conviction": "core",
       "shares": 7.753,
       "avg_entry": 379.38,
-      "price": 278.61,
-      "value": 2159.95,
-      "drawdown": 0.2656,
-      "ret": -0.2656,
+      "price": 286.65,
+      "value": 2222.28,
+      "drawdown": 0.2444,
+      "ret": -0.2444,
       "thesis": "Nasdaq-100 leader \u00b7 Communications.",
-      "weight": 0.0233
+      "weight": 0.0241
+    },
+    {
+      "ticker": "WDC",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 6.073,
+      "avg_entry": 484.28,
+      "price": 360.89,
+      "value": 2191.79,
+      "drawdown": 0.2548,
+      "ret": -0.2548,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0237
+    },
+    {
+      "ticker": "STX",
+      "theme": "Semiconductors",
+      "conviction": "core",
+      "shares": 3.619,
+      "avg_entry": 812.73,
+      "price": 603.01,
+      "value": 2182.22,
+      "drawdown": 0.258,
+      "ret": -0.258,
+      "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
+      "weight": 0.0236
     },
     {
       "ticker": "AMAT",
@@ -1556,12 +1564,12 @@
       "conviction": "core",
       "shares": 6.575,
       "avg_entry": 432.16,
-      "price": 328.26,
-      "value": 2158.41,
-      "drawdown": 0.2404,
-      "ret": -0.2404,
+      "price": 312.05,
+      "value": 2051.83,
+      "drawdown": 0.2779,
+      "ret": -0.2779,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0233
+      "weight": 0.0222
     },
     {
       "ticker": "ARM",
@@ -1569,10 +1577,10 @@
       "conviction": "core",
       "shares": 10.234,
       "avg_entry": 306.51,
-      "price": 195.25,
-      "value": 1998.28,
-      "drawdown": 0.363,
-      "ret": -0.363,
+      "price": 195.09,
+      "value": 1996.6,
+      "drawdown": 0.3635,
+      "ret": -0.3635,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
       "weight": 0.0216
     },
@@ -1582,12 +1590,12 @@
       "conviction": "core",
       "shares": 13.659,
       "avg_entry": 215.33,
-      "price": 141.22,
-      "value": 1928.91,
-      "drawdown": 0.3442,
-      "ret": -0.3442,
+      "price": 142.07,
+      "value": 1940.52,
+      "drawdown": 0.3402,
+      "ret": -0.3402,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0208
+      "weight": 0.021
     },
     {
       "ticker": "LRCX",
@@ -1595,12 +1603,12 @@
       "conviction": "core",
       "shares": 9.632,
       "avg_entry": 305.35,
-      "price": 197.18,
-      "value": 1899.27,
-      "drawdown": 0.3542,
-      "ret": -0.3542,
+      "price": 187.89,
+      "value": 1809.78,
+      "drawdown": 0.3847,
+      "ret": -0.3847,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0205
+      "weight": 0.0196
     },
     {
       "ticker": "INTC",
@@ -1608,12 +1616,12 @@
       "conviction": "core",
       "shares": 28.333,
       "avg_entry": 119.84,
-      "price": 58.8,
-      "value": 1665.96,
-      "drawdown": 0.5093,
-      "ret": -0.5093,
+      "price": 58.31,
+      "value": 1652.07,
+      "drawdown": 0.5134,
+      "ret": -0.5134,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.018
+      "weight": 0.0179
     },
     {
       "ticker": "SNDK",
@@ -1621,18 +1629,18 @@
       "conviction": "core",
       "shares": 17.591,
       "avg_entry": 184.84,
-      "price": 92.32,
-      "value": 1623.99,
-      "drawdown": 0.5005,
-      "ret": -0.5005,
+      "price": 90.96,
+      "value": 1599.98,
+      "drawdown": 0.5079,
+      "ret": -0.5079,
       "thesis": "Nasdaq-100 leader \u00b7 Semiconductors.",
-      "weight": 0.0175
+      "weight": 0.0173
     }
   ],
   "themes": [
     {
       "theme": "Semiconductors",
-      "weight": 0.4339
+      "weight": 0.4267
     },
     {
       "theme": "Consumer",
@@ -1640,23 +1648,23 @@
     },
     {
       "theme": "Communications",
-      "weight": 0.1347
+      "weight": 0.1384
     },
     {
       "theme": "Software",
-      "weight": 0.1346
+      "weight": 0.1371
     },
     {
       "theme": "Hardware",
-      "weight": 0.0692
+      "weight": 0.07
     },
     {
       "theme": "Healthcare",
-      "weight": 0.0428
+      "weight": 0.0427
     },
     {
       "theme": "Materials",
-      "weight": 0.0303
+      "weight": 0.0306
     }
   ],
   "moves": [
@@ -2126,4604 +2134,4369 @@
   ],
   "intraday": [
     {
-      "t": "2026-11-09 04:00",
-      "value": 85973.04,
+      "t": "2026-11-11 04:00",
+      "value": 0,
       "benchmark": 100000.0
     },
     {
-      "t": "2026-11-09 04:30",
-      "value": 86296.0,
-      "benchmark": 100150.58
-    },
-    {
-      "t": "2026-11-09 05:00",
-      "value": 86496.21,
-      "benchmark": 100281.49
-    },
-    {
-      "t": "2026-11-09 05:30",
-      "value": 86265.41,
-      "benchmark": 100303.88
-    },
-    {
-      "t": "2026-11-09 06:00",
-      "value": 86584.41,
-      "benchmark": 100428.68
-    },
-    {
-      "t": "2026-11-09 06:30",
-      "value": 86534.95,
-      "benchmark": 100374.42
-    },
-    {
-      "t": "2026-11-09 07:00",
-      "value": 86553.98,
-      "benchmark": 100424.61
-    },
-    {
-      "t": "2026-11-09 07:30",
-      "value": 87022.44,
-      "benchmark": 100687.79
-    },
-    {
-      "t": "2026-11-09 08:00",
-      "value": 86811.05,
-      "benchmark": 100558.92
-    },
-    {
-      "t": "2026-11-09 08:30",
-      "value": 86991.71,
-      "benchmark": 100668.8
-    },
-    {
-      "t": "2026-11-09 09:00",
-      "value": 87261.61,
-      "benchmark": 100619.96
-    },
-    {
-      "t": "2026-11-09 09:30",
-      "value": 89040.92,
-      "benchmark": 101436.63
-    },
-    {
-      "t": "2026-11-09 10:00",
-      "value": 89227.98,
-      "benchmark": 101627.92
-    },
-    {
-      "t": "2026-11-09 10:30",
-      "value": 89920.48,
-      "benchmark": 101973.91
-    },
-    {
-      "t": "2026-11-09 11:00",
-      "value": 89450.68,
-      "benchmark": 101690.99
-    },
-    {
-      "t": "2026-11-09 11:30",
-      "value": 89821.94,
-      "benchmark": 101899.23
-    },
-    {
-      "t": "2026-11-09 12:00",
-      "value": 89889.13,
-      "benchmark": 102086.44
-    },
-    {
-      "t": "2026-11-09 12:30",
-      "value": 89838.57,
-      "benchmark": 102075.59
-    },
-    {
-      "t": "2026-11-09 13:00",
-      "value": 89808.93,
-      "benchmark": 102045.74
-    },
-    {
-      "t": "2026-11-09 13:30",
-      "value": 89895.67,
-      "benchmark": 102129.86
-    },
-    {
-      "t": "2026-11-09 14:00",
-      "value": 89694.69,
-      "benchmark": 101998.75
-    },
-    {
-      "t": "2026-11-09 14:30",
-      "value": 90064.55,
-      "benchmark": 102279.08
-    },
-    {
-      "t": "2026-11-09 15:00",
-      "value": 90456.02,
-      "benchmark": 102447.97
-    },
-    {
-      "t": "2026-11-09 15:30",
-      "value": 90053.6,
-      "benchmark": 102098.65
-    },
-    {
-      "t": "2026-11-09 16:00",
-      "value": 90054.01,
-      "benchmark": 102143.42
-    },
-    {
-      "t": "2026-11-09 16:30",
-      "value": 90326.35,
-      "benchmark": 102213.96
-    },
-    {
-      "t": "2026-11-09 17:00",
-      "value": 90234.75,
-      "benchmark": 102199.04
-    },
-    {
-      "t": "2026-11-09 17:30",
-      "value": 90251.99,
-      "benchmark": 102205.82
-    },
-    {
-      "t": "2026-11-09 18:00",
-      "value": 90266.14,
-      "benchmark": 102182.76
-    },
-    {
-      "t": "2026-11-09 18:30",
-      "value": 90366.23,
-      "benchmark": 102224.81
-    },
-    {
-      "t": "2026-11-09 19:00",
-      "value": 90366.25,
-      "benchmark": 102224.81
-    },
-    {
-      "t": "2026-11-09 19:30",
-      "value": 90346.43,
-      "benchmark": 102224.81
-    },
-    {
-      "t": "2026-11-10 04:00",
-      "value": 89913.84,
-      "benchmark": 102237.02
-    },
-    {
-      "t": "2026-11-10 04:30",
-      "value": 90074.33,
-      "benchmark": 102329.27
-    },
-    {
-      "t": "2026-11-10 05:00",
-      "value": 89785.2,
-      "benchmark": 102188.19
-    },
-    {
-      "t": "2026-11-10 05:30",
-      "value": 89659.53,
-      "benchmark": 102196.33
-    },
-    {
-      "t": "2026-11-10 06:00",
-      "value": 89718.67,
-      "benchmark": 102239.74
-    },
-    {
-      "t": "2026-11-10 06:30",
-      "value": 89651.61,
-      "benchmark": 102227.53
-    },
-    {
-      "t": "2026-11-10 07:00",
-      "value": 89600.44,
-      "benchmark": 102162.11
-    },
-    {
-      "t": "2026-11-10 07:30",
-      "value": 89609.39,
-      "benchmark": 102222.1
-    },
-    {
-      "t": "2026-11-10 08:00",
-      "value": 89582.71,
-      "benchmark": 102182.76
-    },
-    {
-      "t": "2026-11-10 08:30",
-      "value": 88681.27,
-      "benchmark": 101362.02
-    },
-    {
-      "t": "2026-11-10 09:00",
-      "value": 89126.98,
-      "benchmark": 101570.94
-    },
-    {
-      "t": "2026-11-10 09:30",
-      "value": 90383.75,
-      "benchmark": 101844.97
-    },
-    {
-      "t": "2026-11-10 10:00",
-      "value": 89932.54,
-      "benchmark": 101672.68
-    },
-    {
-      "t": "2026-11-10 10:30",
-      "value": 89282.23,
-      "benchmark": 101315.9
-    },
-    {
-      "t": "2026-11-10 11:00",
-      "value": 89475.6,
-      "benchmark": 101439.35
-    },
-    {
-      "t": "2026-11-10 11:30",
-      "value": 88869.56,
-      "benchmark": 101225.0
-    },
-    {
-      "t": "2026-11-10 12:00",
-      "value": 88969.17,
-      "benchmark": 101319.97
-    },
-    {
-      "t": "2026-11-10 12:30",
-      "value": 89057.24,
-      "benchmark": 101286.73
-    },
-    {
-      "t": "2026-11-10 13:00",
-      "value": 88942.5,
-      "benchmark": 101268.41
-    },
-    {
-      "t": "2026-11-10 13:30",
-      "value": 89276.56,
-      "benchmark": 101450.2
-    },
-    {
-      "t": "2026-11-10 14:00",
-      "value": 89355.23,
-      "benchmark": 101549.91
-    },
-    {
-      "t": "2026-11-10 14:30",
-      "value": 89503.9,
-      "benchmark": 101596.71
-    },
-    {
-      "t": "2026-11-10 15:00",
-      "value": 89759.83,
-      "benchmark": 101663.19
-    },
-    {
-      "t": "2026-11-10 15:30",
-      "value": 89838.67,
-      "benchmark": 101736.44
-    },
-    {
-      "t": "2026-11-10 16:00",
-      "value": 89948.6,
-      "benchmark": 101868.97
-    },
-    {
-      "t": "2026-11-10 16:30",
-      "value": 90058.75,
-      "benchmark": 101874.81
-    },
-    {
-      "t": "2026-11-10 17:00",
-      "value": 89853.44,
-      "benchmark": 101812.4
-    },
-    {
-      "t": "2026-11-10 17:30",
-      "value": 89950.68,
-      "benchmark": 101865.32
-    },
-    {
-      "t": "2026-11-10 18:00",
-      "value": 90273.43,
-      "benchmark": 101980.63
-    },
-    {
-      "t": "2026-11-10 18:30",
-      "value": 90344.53,
-      "benchmark": 101926.36
-    },
-    {
-      "t": "2026-11-10 19:00",
-      "value": 90340.91,
-      "benchmark": 101926.36
-    },
-    {
-      "t": "2026-11-10 19:30",
-      "value": 90359.01,
-      "benchmark": 101926.36
-    },
-    {
-      "t": "2026-11-11 04:00",
-      "value": 90359.01,
-      "benchmark": 102429.66
-    },
-    {
       "t": "2026-11-11 04:30",
-      "value": 90359.01,
-      "benchmark": 102502.92
+      "value": 0,
+      "benchmark": 100071.52
     },
     {
       "t": "2026-11-11 05:00",
-      "value": 91875.57,
-      "benchmark": 102526.05
+      "value": 74631.82,
+      "benchmark": 100094.1
     },
     {
       "t": "2026-11-11 05:30",
-      "value": 92023.58,
-      "benchmark": 102534.12
+      "value": 82625.53,
+      "benchmark": 100101.98
     },
     {
       "t": "2026-11-11 06:00",
-      "value": 92165.19,
-      "benchmark": 102661.64
+      "value": 82767.05,
+      "benchmark": 100226.48
     },
     {
       "t": "2026-11-11 06:30",
-      "value": 92168.11,
-      "benchmark": 102629.08
+      "value": 82770.17,
+      "benchmark": 100194.69
     },
     {
       "t": "2026-11-11 07:00",
-      "value": 92236.61,
-      "benchmark": 102653.5
+      "value": 92236.8,
+      "benchmark": 100218.53
     },
     {
       "t": "2026-11-11 07:30",
       "value": 92212.85,
-      "benchmark": 102610.09
+      "benchmark": 100176.15
     },
     {
       "t": "2026-11-11 08:00",
       "value": 92361.18,
-      "benchmark": 102718.62
+      "benchmark": 100282.1
     },
     {
       "t": "2026-11-11 08:30",
       "value": 92302.96,
-      "benchmark": 102744.39
+      "benchmark": 100307.26
     },
     {
       "t": "2026-11-11 09:00",
-      "value": 92316.65,
-      "benchmark": 102696.91
+      "value": 92322.63,
+      "benchmark": 100260.91
     },
     {
       "t": "2026-11-11 09:30",
-      "value": 91897.18,
-      "benchmark": 102606.01
+      "value": 91896.84,
+      "benchmark": 100172.17
     },
     {
       "t": "2026-11-11 10:00",
       "value": 92426.4,
-      "benchmark": 102658.92
+      "benchmark": 100223.82
     },
     {
       "t": "2026-11-11 10:30",
       "value": 93126.3,
-      "benchmark": 102924.82
+      "benchmark": 100483.41
     },
     {
       "t": "2026-11-11 11:00",
       "value": 93246.54,
-      "benchmark": 102999.43
+      "benchmark": 100556.25
     },
     {
       "t": "2026-11-11 11:30",
       "value": 93463.58,
-      "benchmark": 103114.06
+      "benchmark": 100668.16
     },
     {
       "t": "2026-11-11 12:00",
       "value": 93553.73,
-      "benchmark": 103195.77
+      "benchmark": 100747.94
     },
     {
       "t": "2026-11-11 12:30",
-      "value": 93591.62,
-      "benchmark": 103258.54
+      "value": 93591.82,
+      "benchmark": 100809.21
     },
     {
       "t": "2026-11-11 13:00",
       "value": 93700.61,
-      "benchmark": 103386.06
+      "benchmark": 100933.71
     },
     {
       "t": "2026-11-11 13:30",
       "value": 93606.15,
-      "benchmark": 103379.28
+      "benchmark": 100927.09
     },
     {
       "t": "2026-11-11 14:00",
       "value": 93234.71,
-      "benchmark": 103147.3
+      "benchmark": 100700.62
     },
     {
       "t": "2026-11-11 14:30",
       "value": 93154.27,
-      "benchmark": 103158.15
+      "benchmark": 100711.21
     },
     {
       "t": "2026-11-11 15:00",
       "value": 93018.02,
-      "benchmark": 103120.17
+      "benchmark": 100674.13
     },
     {
       "t": "2026-11-11 15:30",
-      "value": 92898.71,
-      "benchmark": 103072.68
+      "value": 92897.6,
+      "benchmark": 100627.77
     },
     {
       "t": "2026-11-11 16:00",
       "value": 92909.2,
-      "benchmark": 103083.54
+      "benchmark": 100638.37
     },
     {
       "t": "2026-11-11 16:30",
       "value": 92857.97,
-      "benchmark": 103056.54
+      "benchmark": 100612.01
     },
     {
       "t": "2026-11-11 17:00",
       "value": 92585.28,
-      "benchmark": 102904.47
+      "benchmark": 100463.55
     },
     {
       "t": "2026-11-11 17:30",
-      "value": 92090.2,
-      "benchmark": 102653.89
+      "value": 92089.17,
+      "benchmark": 100218.91
     },
     {
       "t": "2026-11-11 18:00",
       "value": 92247.65,
-      "benchmark": 102763.38
+      "benchmark": 100325.81
     },
     {
       "t": "2026-11-11 18:30",
       "value": 91995.82,
-      "benchmark": 102545.93
+      "benchmark": 100113.52
     },
     {
       "t": "2026-11-11 19:00",
       "value": 91997.2,
-      "benchmark": 102545.93
+      "benchmark": 100113.52
     },
     {
       "t": "2026-11-11 19:30",
       "value": 91997.63,
-      "benchmark": 102545.93
+      "benchmark": 100113.52
     },
     {
       "t": "2026-11-12 04:00",
-      "value": 92243.17,
-      "benchmark": 102681.99
+      "value": 92243.31,
+      "benchmark": 100246.34
     },
     {
       "t": "2026-11-12 04:30",
-      "value": 92300.47,
-      "benchmark": 102729.47
+      "value": 92300.87,
+      "benchmark": 100292.7
     },
     {
       "t": "2026-11-12 05:00",
       "value": 92291.85,
-      "benchmark": 102721.33
+      "benchmark": 100284.75
     },
     {
       "t": "2026-11-12 05:30",
       "value": 92049.23,
-      "benchmark": 102661.64
+      "benchmark": 100226.48
     },
     {
       "t": "2026-11-12 06:00",
       "value": 91858.99,
-      "benchmark": 102639.93
+      "benchmark": 100205.28
     },
     {
       "t": "2026-11-12 06:30",
-      "value": 91896.63,
-      "benchmark": 102604.66
+      "value": 91896.08,
+      "benchmark": 100170.85
     },
     {
       "t": "2026-11-12 07:00",
-      "value": 91819.03,
-      "benchmark": 102592.45
+      "value": 91819.77,
+      "benchmark": 100158.93
     },
     {
       "t": "2026-11-12 07:30",
-      "value": 91742.52,
-      "benchmark": 102582.28
+      "value": 91739.55,
+      "benchmark": 100149.0
     },
     {
       "t": "2026-11-12 08:00",
       "value": 91522.81,
-      "benchmark": 102287.22
+      "benchmark": 99852.99
     },
     {
       "t": "2026-11-12 08:30",
-      "value": 91393.6,
-      "benchmark": 102425.59
+      "value": 91394.01,
+      "benchmark": 99996.03
     },
     {
       "t": "2026-11-12 09:00",
-      "value": 91420.89,
-      "benchmark": 102349.62
+      "value": 91418.07,
+      "benchmark": 99921.86
     },
     {
       "t": "2026-11-12 09:30",
-      "value": 92359.51,
-      "benchmark": 102791.87
+      "value": 92359.58,
+      "benchmark": 100348.32
     },
     {
       "t": "2026-11-12 10:00",
-      "value": 92116.72,
-      "benchmark": 102756.6
+      "value": 92116.73,
+      "benchmark": 100319.19
     },
     {
       "t": "2026-11-12 10:30",
       "value": 93150.99,
-      "benchmark": 103206.99
+      "benchmark": 100758.89
     },
     {
       "t": "2026-11-12 11:00",
-      "value": 93276.65,
-      "benchmark": 103358.93
+      "value": 93276.72,
+      "benchmark": 100907.23
     },
     {
       "t": "2026-11-12 11:30",
       "value": 93017.0,
-      "benchmark": 103255.83
+      "benchmark": 100806.57
     },
     {
       "t": "2026-11-12 12:00",
       "value": 92752.87,
-      "benchmark": 103226.66
+      "benchmark": 100778.09
     },
     {
       "t": "2026-11-12 12:30",
       "value": 92965.48,
-      "benchmark": 103242.26
+      "benchmark": 100794.65
     },
     {
       "t": "2026-11-12 13:00",
       "value": 92900.72,
-      "benchmark": 103170.36
+      "benchmark": 100723.13
     },
     {
       "t": "2026-11-12 13:30",
       "value": 92651.61,
-      "benchmark": 102972.3
+      "benchmark": 100529.76
     },
     {
       "t": "2026-11-12 14:00",
       "value": 92614.76,
-      "benchmark": 102922.1
+      "benchmark": 100480.76
     },
     {
       "t": "2026-11-12 14:30",
       "value": 92501.89,
-      "benchmark": 102805.44
+      "benchmark": 100366.86
     },
     {
       "t": "2026-11-12 15:00",
       "value": 92378.84,
-      "benchmark": 102734.89
+      "benchmark": 100297.99
     },
     {
       "t": "2026-11-12 15:30",
-      "value": 92499.87,
-      "benchmark": 102721.33
+      "value": 92499.65,
+      "benchmark": 100283.43
     },
     {
       "t": "2026-11-12 16:00",
-      "value": 92707.74,
-      "benchmark": 102814.93
+      "value": 92708.07,
+      "benchmark": 100376.13
     },
     {
       "t": "2026-11-12 16:30",
       "value": 92596.69,
-      "benchmark": 102782.28
+      "benchmark": 100344.26
     },
     {
       "t": "2026-11-12 17:00",
       "value": 92492.37,
-      "benchmark": 102727.58
+      "benchmark": 100290.85
     },
     {
       "t": "2026-11-12 17:30",
       "value": 92585.45,
-      "benchmark": 102772.88
+      "benchmark": 100335.08
     },
     {
       "t": "2026-11-12 18:00",
       "value": 92819.77,
-      "benchmark": 102935.67
+      "benchmark": 100494.01
     },
     {
       "t": "2026-11-12 18:30",
       "value": 93085.66,
-      "benchmark": 103060.48
+      "benchmark": 100615.85
     },
     {
       "t": "2026-11-12 19:00",
       "value": 93086.95,
-      "benchmark": 103060.48
+      "benchmark": 100615.85
     },
     {
       "t": "2026-11-12 19:30",
       "value": 93094.29,
-      "benchmark": 103060.48
+      "benchmark": 100615.85
     },
     {
       "t": "2026-11-13 04:00",
       "value": 92228.14,
-      "benchmark": 102722.68
+      "benchmark": 100286.07
     },
     {
       "t": "2026-11-13 04:30",
       "value": 92183.51,
-      "benchmark": 102828.5
+      "benchmark": 100389.38
     },
     {
       "t": "2026-11-13 05:00",
       "value": 92260.72,
-      "benchmark": 102886.83
+      "benchmark": 100446.33
     },
     {
       "t": "2026-11-13 05:30",
-      "value": 92461.46,
-      "benchmark": 102938.38
+      "value": 92461.53,
+      "benchmark": 100496.66
     },
     {
       "t": "2026-11-13 06:00",
-      "value": 92545.28,
-      "benchmark": 102894.97
+      "value": 92545.35,
+      "benchmark": 100454.27
     },
     {
       "t": "2026-11-13 06:30",
-      "value": 92718.56,
-      "benchmark": 103006.21
+      "value": 92718.21,
+      "benchmark": 100562.88
     },
     {
       "t": "2026-11-13 07:00",
       "value": 92515.21,
-      "benchmark": 102988.65
+      "benchmark": 100545.73
     },
     {
       "t": "2026-11-13 07:30",
       "value": 92247.91,
-      "benchmark": 102988.58
+      "benchmark": 100545.66
     },
     {
       "t": "2026-11-13 08:00",
       "value": 92490.47,
-      "benchmark": 103114.74
+      "benchmark": 100668.83
     },
     {
       "t": "2026-11-13 08:30",
       "value": 92553.39,
-      "benchmark": 103147.3
+      "benchmark": 100700.62
     },
     {
       "t": "2026-11-13 09:00",
-      "value": 92274.15,
-      "benchmark": 103186.64
+      "value": 92275.27,
+      "benchmark": 100739.02
     },
     {
       "t": "2026-11-13 09:30",
       "value": 90903.36,
-      "benchmark": 102340.81
+      "benchmark": 99913.25
     },
     {
       "t": "2026-11-13 10:00",
       "value": 90032.54,
-      "benchmark": 101754.08
+      "benchmark": 99340.44
     },
     {
       "t": "2026-11-13 10:30",
       "value": 89882.99,
-      "benchmark": 101832.76
+      "benchmark": 99417.26
     },
     {
       "t": "2026-11-13 11:00",
       "value": 89986.66,
-      "benchmark": 101861.25
+      "benchmark": 99445.07
     },
     {
       "t": "2026-11-13 11:30",
       "value": 89946.77,
-      "benchmark": 101747.98
+      "benchmark": 99334.49
     },
     {
       "t": "2026-11-13 12:00",
       "value": 90311.7,
-      "benchmark": 101978.59
+      "benchmark": 99559.63
     },
     {
       "t": "2026-11-13 12:30",
       "value": 90234.14,
-      "benchmark": 101984.7
+      "benchmark": 99565.59
     },
     {
       "t": "2026-11-13 13:00",
       "value": 90382.19,
-      "benchmark": 102057.95
+      "benchmark": 99637.11
     },
     {
       "t": "2026-11-13 13:30",
       "value": 90610.54,
-      "benchmark": 102192.93
+      "benchmark": 99768.89
     },
     {
       "t": "2026-11-13 14:00",
       "value": 90777.31,
-      "benchmark": 102230.24
+      "benchmark": 99805.31
     },
     {
       "t": "2026-11-13 14:30",
       "value": 90754.81,
-      "benchmark": 102237.02
+      "benchmark": 99811.93
     },
     {
       "t": "2026-11-13 15:00",
       "value": 90616.66,
-      "benchmark": 102139.35
+      "benchmark": 99716.57
     },
     {
       "t": "2026-11-13 15:30",
-      "value": 90832.19,
-      "benchmark": 102321.13
+      "value": 90831.36,
+      "benchmark": 99894.05
     },
     {
       "t": "2026-11-13 16:00",
       "value": 90322.52,
-      "benchmark": 101880.24
+      "benchmark": 99463.61
     },
     {
       "t": "2026-11-13 16:30",
       "value": 90311.26,
-      "benchmark": 102009.12
+      "benchmark": 99589.43
     },
     {
       "t": "2026-11-13 17:00",
       "value": 90273.89,
-      "benchmark": 101984.7
+      "benchmark": 99565.59
     },
     {
       "t": "2026-11-13 17:30",
-      "value": 90155.6,
-      "benchmark": 101764.93
+      "value": 90167.97,
+      "benchmark": 99351.04
     },
     {
       "t": "2026-11-13 18:00",
-      "value": 90001.62,
-      "benchmark": 101667.25
+      "value": 90040.04,
+      "benchmark": 99255.68
     },
     {
       "t": "2026-11-13 18:30",
       "value": 90021.32,
-      "benchmark": 101675.39
+      "benchmark": 99263.62
     },
     {
       "t": "2026-11-13 19:00",
       "value": 90036.2,
-      "benchmark": 101675.39
+      "benchmark": 99263.62
     },
     {
       "t": "2026-11-13 19:30",
       "value": 90022.45,
-      "benchmark": 101675.39
+      "benchmark": 99263.62
     },
     {
       "t": "2026-11-16 04:00",
       "value": 89446.51,
-      "benchmark": 102007.76
+      "benchmark": 99588.11
     },
     {
       "t": "2026-11-16 04:30",
-      "value": 89414.59,
-      "benchmark": 101984.7
+      "value": 89414.72,
+      "benchmark": 99565.59
     },
     {
       "t": "2026-11-16 05:00",
       "value": 89464.44,
-      "benchmark": 102003.01
+      "benchmark": 99583.47
     },
     {
       "t": "2026-11-16 05:30",
       "value": 89411.29,
-      "benchmark": 101967.06
+      "benchmark": 99548.37
     },
     {
       "t": "2026-11-16 06:00",
       "value": 89535.89,
-      "benchmark": 102014.54
+      "benchmark": 99594.73
     },
     {
       "t": "2026-11-16 06:30",
-      "value": 89332.77,
-      "benchmark": 101901.95
+      "value": 89333.1,
+      "benchmark": 99484.8
     },
     {
       "t": "2026-11-16 07:00",
       "value": 88754.3,
-      "benchmark": 101473.26
+      "benchmark": 99066.29
     },
     {
       "t": "2026-11-16 07:30",
-      "value": 89159.52,
-      "benchmark": 101731.01
+      "value": 89159.15,
+      "benchmark": 99313.83
     },
     {
       "t": "2026-11-16 08:00",
       "value": 88906.57,
-      "benchmark": 101561.44
+      "benchmark": 99152.37
     },
     {
       "t": "2026-11-16 08:30",
-      "value": 88945.41,
-      "benchmark": 101634.74
+      "value": 88945.17,
+      "benchmark": 99223.93
     },
     {
       "t": "2026-11-16 09:00",
-      "value": 89029.82,
-      "benchmark": 101690.32
+      "value": 89028.97,
+      "benchmark": 99278.19
     },
     {
       "t": "2026-11-16 09:30",
       "value": 88683.94,
-      "benchmark": 101270.45
+      "benchmark": 98868.29
     },
     {
       "t": "2026-11-16 10:00",
       "value": 88051.75,
-      "benchmark": 100941.48
+      "benchmark": 98547.12
     },
     {
       "t": "2026-11-16 10:30",
       "value": 88807.87,
-      "benchmark": 101302.33
+      "benchmark": 98899.41
     },
     {
       "t": "2026-11-16 11:00",
       "value": 88914.46,
-      "benchmark": 101292.83
+      "benchmark": 98890.14
     },
     {
       "t": "2026-11-16 11:30",
       "value": 88804.26,
-      "benchmark": 101121.9
+      "benchmark": 98723.26
     },
     {
       "t": "2026-11-16 12:00",
       "value": 88395.58,
-      "benchmark": 100865.51
+      "benchmark": 98472.95
     },
     {
       "t": "2026-11-16 12:30",
-      "value": 88362.29,
-      "benchmark": 100787.5
+      "value": 88362.28,
+      "benchmark": 98396.8
     },
     {
       "t": "2026-11-16 13:00",
       "value": 88102.63,
-      "benchmark": 100463.95
+      "benchmark": 98080.92
     },
     {
       "t": "2026-11-16 13:30",
       "value": 88358.13,
-      "benchmark": 100626.75
+      "benchmark": 98239.85
     },
     {
       "t": "2026-11-16 14:00",
       "value": 88211.92,
-      "benchmark": 100416.48
+      "benchmark": 98034.57
     },
     {
       "t": "2026-11-16 14:30",
       "value": 88261.0,
-      "benchmark": 100490.41
+      "benchmark": 98106.75
     },
     {
       "t": "2026-11-16 15:00",
       "value": 87889.17,
-      "benchmark": 100295.74
+      "benchmark": 97916.7
     },
     {
       "t": "2026-11-16 15:30",
-      "value": 87833.26,
-      "benchmark": 100394.77
+      "value": 87834.67,
+      "benchmark": 98013.37
     },
     {
       "t": "2026-11-16 16:00",
       "value": 87930.18,
-      "benchmark": 100428.68
+      "benchmark": 98046.49
     },
     {
       "t": "2026-11-16 16:30",
       "value": 87821.57,
-      "benchmark": 100360.85
+      "benchmark": 97980.27
     },
     {
       "t": "2026-11-16 17:00",
       "value": 87814.18,
-      "benchmark": 100375.32
+      "benchmark": 97994.38
     },
     {
       "t": "2026-11-16 17:30",
-      "value": 87816.31,
-      "benchmark": 100402.91
+      "value": 87814.66,
+      "benchmark": 98021.32
     },
     {
       "t": "2026-11-16 18:00",
-      "value": 87569.16,
-      "benchmark": 100361.03
+      "value": 87559.72,
+      "benchmark": 97980.44
     },
     {
       "t": "2026-11-16 18:30",
-      "value": 87805.95,
-      "benchmark": 100458.53
+      "value": 87818.91,
+      "benchmark": 98075.62
     },
     {
       "t": "2026-11-16 19:30",
-      "value": 87803.12,
-      "benchmark": 100458.53
+      "value": 87816.08,
+      "benchmark": 98075.62
     },
     {
       "t": "2026-11-17 04:00",
       "value": 87095.28,
-      "benchmark": 99831.78
+      "benchmark": 97463.74
     },
     {
       "t": "2026-11-17 04:30",
       "value": 87435.2,
-      "benchmark": 100029.85
+      "benchmark": 97657.11
     },
     {
       "t": "2026-11-17 05:00",
       "value": 87404.94,
-      "benchmark": 100104.46
+      "benchmark": 97729.95
     },
     {
       "t": "2026-11-17 05:30",
       "value": 87372.74,
-      "benchmark": 100077.33
+      "benchmark": 97703.46
     },
     {
       "t": "2026-11-17 06:00",
       "value": 87854.7,
-      "benchmark": 100259.79
+      "benchmark": 97881.6
     },
     {
       "t": "2026-11-17 06:30",
       "value": 88540.15,
-      "benchmark": 100571.13
+      "benchmark": 98185.55
     },
     {
       "t": "2026-11-17 07:00",
       "value": 88514.91,
-      "benchmark": 100427.33
+      "benchmark": 98045.16
     },
     {
       "t": "2026-11-17 07:30",
-      "value": 88365.56,
-      "benchmark": 100393.41
+      "value": 88364.61,
+      "benchmark": 98012.05
     },
     {
       "t": "2026-11-17 08:00",
       "value": 88249.44,
-      "benchmark": 100373.06
+      "benchmark": 97992.19
     },
     {
       "t": "2026-11-17 08:30",
       "value": 88290.77,
-      "benchmark": 100310.66
+      "benchmark": 97931.26
     },
     {
       "t": "2026-11-17 09:00",
-      "value": 88177.22,
-      "benchmark": 100261.82
+      "value": 88177.65,
+      "benchmark": 97883.58
     },
     {
       "t": "2026-11-17 09:30",
       "value": 88118.15,
-      "benchmark": 100297.1
+      "benchmark": 97918.02
     },
     {
       "t": "2026-11-17 10:00",
       "value": 87477.54,
-      "benchmark": 99930.81
+      "benchmark": 97560.43
     },
     {
       "t": "2026-11-17 10:30",
       "value": 86679.57,
-      "benchmark": 99219.96
+      "benchmark": 96866.43
     },
     {
       "t": "2026-11-17 11:00",
       "value": 86733.43,
-      "benchmark": 99228.1
+      "benchmark": 96874.38
     },
     {
       "t": "2026-11-17 11:30",
       "value": 86572.88,
-      "benchmark": 99168.41
+      "benchmark": 96816.11
     },
     {
       "t": "2026-11-17 12:00",
       "value": 87114.15,
-      "benchmark": 99487.21
+      "benchmark": 97127.34
     },
     {
       "t": "2026-11-17 12:30",
       "value": 86792.17,
-      "benchmark": 99237.6
+      "benchmark": 96883.65
     },
     {
       "t": "2026-11-17 13:00",
       "value": 87238.18,
-      "benchmark": 99483.14
+      "benchmark": 97123.37
     },
     {
       "t": "2026-11-17 13:30",
       "value": 86847.71,
-      "benchmark": 99174.51
+      "benchmark": 96822.06
     },
     {
       "t": "2026-11-17 14:00",
       "value": 86812.19,
-      "benchmark": 99179.93
+      "benchmark": 96827.36
     },
     {
       "t": "2026-11-17 14:30",
       "value": 86517.37,
-      "benchmark": 98886.23
+      "benchmark": 96540.63
     },
     {
       "t": "2026-11-17 15:00",
       "value": 86724.89,
-      "benchmark": 99046.31
+      "benchmark": 96696.91
     },
     {
       "t": "2026-11-17 15:30",
-      "value": 87336.69,
-      "benchmark": 99355.62
+      "value": 87337.78,
+      "benchmark": 97000.2
     },
     {
       "t": "2026-11-17 16:00",
       "value": 88154.69,
-      "benchmark": 99609.3
+      "benchmark": 97250.51
     },
     {
       "t": "2026-11-17 16:30",
       "value": 87622.36,
-      "benchmark": 99411.24
+      "benchmark": 97053.18
     },
     {
       "t": "2026-11-17 17:00",
       "value": 88046.84,
-      "benchmark": 99642.73
+      "benchmark": 97279.17
     },
     {
       "t": "2026-11-17 17:30",
-      "value": 88677.44,
-      "benchmark": 99937.6
+      "value": 88676.52,
+      "benchmark": 97567.05
     },
     {
       "t": "2026-11-17 18:00",
-      "value": 88793.22,
-      "benchmark": 100029.85
+      "value": 88796.74,
+      "benchmark": 97657.11
     },
     {
       "t": "2026-11-17 18:30",
-      "value": 88823.09,
-      "benchmark": 100048.84
+      "value": 88826.61,
+      "benchmark": 97675.65
     },
     {
       "t": "2026-11-17 19:00",
-      "value": 88830.33,
-      "benchmark": 100048.84
+      "value": 88833.85,
+      "benchmark": 97675.65
     },
     {
       "t": "2026-11-17 19:30",
-      "value": 88838.65,
-      "benchmark": 100048.84
+      "value": 88842.17,
+      "benchmark": 97675.65
     },
     {
       "t": "2026-11-18 04:00",
       "value": 88543.44,
-      "benchmark": 99972.87
+      "benchmark": 97601.48
     },
     {
       "t": "2026-11-18 04:30",
-      "value": 88595.0,
-      "benchmark": 99995.93
+      "value": 88596.43,
+      "benchmark": 97624.0
     },
     {
       "t": "2026-11-18 05:00",
       "value": 88426.7,
-      "benchmark": 99886.94
+      "benchmark": 97517.59
     },
     {
       "t": "2026-11-18 05:30",
-      "value": 88522.83,
-      "benchmark": 99974.22
+      "value": 88521.34,
+      "benchmark": 97602.81
     },
     {
       "t": "2026-11-18 06:00",
-      "value": 88188.95,
-      "benchmark": 99738.18
+      "value": 88188.76,
+      "benchmark": 97372.36
     },
     {
       "t": "2026-11-18 06:30",
-      "value": 88271.6,
-      "benchmark": 99728.68
+      "value": 88271.15,
+      "benchmark": 97363.09
     },
     {
       "t": "2026-11-18 07:00",
       "value": 88186.84,
-      "benchmark": 99636.43
+      "benchmark": 97273.03
     },
     {
       "t": "2026-11-18 07:30",
       "value": 87961.22,
-      "benchmark": 99522.48
+      "benchmark": 97161.78
     },
     {
       "t": "2026-11-18 08:00",
       "value": 87973.69,
-      "benchmark": 99563.18
+      "benchmark": 97201.51
     },
     {
       "t": "2026-11-18 08:30",
       "value": 88090.39,
-      "benchmark": 99686.63
+      "benchmark": 97322.03
     },
     {
       "t": "2026-11-18 09:00",
-      "value": 87972.01,
-      "benchmark": 99545.91
+      "value": 87972.33,
+      "benchmark": 97184.65
     },
     {
       "t": "2026-11-18 09:30",
       "value": 87762.61,
-      "benchmark": 99527.9
+      "benchmark": 97167.07
     },
     {
       "t": "2026-11-18 10:00",
-      "value": 87543.48,
-      "benchmark": 99290.5
+      "value": 87543.27,
+      "benchmark": 96935.3
     },
     {
       "t": "2026-11-18 10:30",
       "value": 87343.73,
-      "benchmark": 99115.5
+      "benchmark": 96764.45
     },
     {
       "t": "2026-11-18 11:00",
       "value": 86895.59,
-      "benchmark": 98850.96
+      "benchmark": 96506.19
     },
     {
       "t": "2026-11-18 11:30",
       "value": 86979.51,
-      "benchmark": 98948.64
+      "benchmark": 96601.55
     },
     {
       "t": "2026-11-18 12:00",
       "value": 87831.57,
-      "benchmark": 99458.72
+      "benchmark": 97099.53
     },
     {
       "t": "2026-11-18 12:30",
       "value": 87369.64,
-      "benchmark": 99218.6
+      "benchmark": 96865.11
     },
     {
       "t": "2026-11-18 13:00",
       "value": 87428.98,
-      "benchmark": 99306.78
+      "benchmark": 96951.2
     },
     {
       "t": "2026-11-18 13:30",
       "value": 87645.64,
-      "benchmark": 99434.3
+      "benchmark": 97075.69
     },
     {
       "t": "2026-11-18 14:00",
       "value": 87437.45,
-      "benchmark": 99149.41
+      "benchmark": 96797.56
     },
     {
       "t": "2026-11-18 14:30",
       "value": 87198.79,
-      "benchmark": 99067.34
+      "benchmark": 96717.44
     },
     {
       "t": "2026-11-18 15:00",
       "value": 87223.05,
-      "benchmark": 99019.86
+      "benchmark": 96671.08
     },
     {
       "t": "2026-11-18 15:30",
-      "value": 87690.52,
-      "benchmark": 99076.16
+      "value": 87698.44,
+      "benchmark": 96725.38
     },
     {
       "t": "2026-11-18 16:00",
-      "value": 87922.62,
-      "benchmark": 99182.11
+      "value": 87912.45,
+      "benchmark": 96829.48
     },
     {
       "t": "2026-11-18 16:30",
       "value": 87718.38,
-      "benchmark": 99072.09
+      "benchmark": 96722.07
     },
     {
       "t": "2026-11-18 17:00",
       "value": 87661.07,
-      "benchmark": 99022.37
+      "benchmark": 96673.53
     },
     {
       "t": "2026-11-18 17:30",
       "value": 87589.46,
-      "benchmark": 99031.39
+      "benchmark": 96682.34
     },
     {
       "t": "2026-11-18 18:00",
-      "value": 88488.73,
-      "benchmark": 99443.8
+      "value": 88449.27,
+      "benchmark": 97084.96
     },
     {
       "t": "2026-11-18 18:30",
       "value": 88513.13,
-      "benchmark": 99506.2
+      "benchmark": 97145.88
     },
     {
       "t": "2026-11-18 19:00",
       "value": 88508.07,
-      "benchmark": 99506.2
+      "benchmark": 97145.88
     },
     {
       "t": "2026-11-18 19:30",
       "value": 88529.09,
-      "benchmark": 99506.2
+      "benchmark": 97145.88
     },
     {
       "t": "2026-11-19 04:00",
       "value": 89417.88,
-      "benchmark": 99971.51
+      "benchmark": 97600.16
     },
     {
       "t": "2026-11-19 04:30",
-      "value": 89606.49,
-      "benchmark": 100096.32
+      "value": 89606.38,
+      "benchmark": 97722.01
     },
     {
       "t": "2026-11-19 05:00",
-      "value": 89823.16,
-      "benchmark": 100214.34
+      "value": 89821.58,
+      "benchmark": 97837.23
     },
     {
       "t": "2026-11-19 05:30",
       "value": 89922.51,
-      "benchmark": 100271.32
+      "benchmark": 97892.85
     },
     {
       "t": "2026-11-19 06:00",
       "value": 89941.5,
-      "benchmark": 100333.72
+      "benchmark": 97953.78
     },
     {
       "t": "2026-11-19 06:30",
       "value": 90038.13,
-      "benchmark": 100310.66
+      "benchmark": 97931.26
     },
     {
       "t": "2026-11-19 07:00",
-      "value": 89856.42,
-      "benchmark": 100252.33
+      "value": 89857.31,
+      "benchmark": 97874.31
     },
     {
       "t": "2026-11-19 07:30",
       "value": 89903.23,
-      "benchmark": 100275.39
+      "benchmark": 97896.83
     },
     {
       "t": "2026-11-19 08:00",
       "value": 89760.89,
-      "benchmark": 100195.35
+      "benchmark": 97818.69
     },
     {
       "t": "2026-11-19 08:30",
       "value": 89677.8,
-      "benchmark": 100109.88
+      "benchmark": 97735.25
     },
     {
       "t": "2026-11-19 09:00",
-      "value": 89626.98,
-      "benchmark": 100154.65
+      "value": 89626.72,
+      "benchmark": 97778.96
     },
     {
       "t": "2026-11-19 09:30",
       "value": 89926.22,
-      "benchmark": 99879.26
+      "benchmark": 97510.1
     },
     {
       "t": "2026-11-19 10:00",
       "value": 88608.11,
-      "benchmark": 99126.35
+      "benchmark": 96775.05
     },
     {
       "t": "2026-11-19 10:30",
       "value": 88380.45,
-      "benchmark": 98912.01
+      "benchmark": 96565.79
     },
     {
       "t": "2026-11-19 11:00",
       "value": 88624.56,
-      "benchmark": 98963.56
+      "benchmark": 96616.12
     },
     {
       "t": "2026-11-19 11:30",
-      "value": 87436.04,
-      "benchmark": 98190.3
+      "value": 87436.48,
+      "benchmark": 95861.2
     },
     {
       "t": "2026-11-19 12:00",
-      "value": 87625.8,
-      "benchmark": 98369.37
+      "value": 87626.21,
+      "benchmark": 96036.02
     },
     {
       "t": "2026-11-19 12:30",
       "value": 87000.49,
-      "benchmark": 97916.27
+      "benchmark": 95593.67
     },
     {
       "t": "2026-11-19 13:00",
       "value": 87038.24,
-      "benchmark": 97899.99
+      "benchmark": 95577.77
     },
     {
       "t": "2026-11-19 13:30",
       "value": 86764.58,
-      "benchmark": 97715.49
+      "benchmark": 95397.65
     },
     {
       "t": "2026-11-19 14:00",
       "value": 87022.5,
-      "benchmark": 97794.18
+      "benchmark": 95474.47
     },
     {
       "t": "2026-11-19 14:30",
       "value": 86457.77,
-      "benchmark": 97415.69
+      "benchmark": 95104.96
     },
     {
       "t": "2026-11-19 15:00",
       "value": 86232.73,
-      "benchmark": 97237.98
+      "benchmark": 94931.47
     },
     {
       "t": "2026-11-19 15:30",
-      "value": 86114.23,
-      "benchmark": 97102.32
+      "value": 86115.83,
+      "benchmark": 94799.02
     },
     {
       "t": "2026-11-19 16:00",
       "value": 85928.65,
-      "benchmark": 96984.29
+      "benchmark": 94683.8
     },
     {
       "t": "2026-11-19 16:30",
-      "value": 85889.49,
-      "benchmark": 96968.01
+      "value": 85888.06,
+      "benchmark": 94667.9
     },
     {
       "t": "2026-11-19 17:00",
       "value": 86012.8,
-      "benchmark": 97018.21
+      "benchmark": 94716.91
     },
     {
       "t": "2026-11-19 17:30",
       "value": 86007.28,
-      "benchmark": 97065.69
+      "benchmark": 94763.26
     },
     {
       "t": "2026-11-19 18:00",
       "value": 85683.67,
-      "benchmark": 97007.57
+      "benchmark": 94706.52
     },
     {
       "t": "2026-11-19 18:30",
       "value": 85707.72,
-      "benchmark": 97062.97
+      "benchmark": 94760.61
     },
     {
       "t": "2026-11-19 19:00",
       "value": 85708.59,
-      "benchmark": 97062.97
+      "benchmark": 94760.61
     },
     {
       "t": "2026-11-19 19:30",
       "value": 85688.69,
-      "benchmark": 97062.97
+      "benchmark": 94760.61
     },
     {
       "t": "2026-11-20 04:00",
       "value": 84581.69,
-      "benchmark": 96634.29
+      "benchmark": 94342.1
     },
     {
       "t": "2026-11-20 04:30",
       "value": 84439.31,
-      "benchmark": 96428.09
+      "benchmark": 94140.79
     },
     {
       "t": "2026-11-20 05:00",
       "value": 84878.97,
-      "benchmark": 96795.72
+      "benchmark": 94499.7
     },
     {
       "t": "2026-11-20 05:30",
-      "value": 84924.18,
-      "benchmark": 96801.15
+      "value": 84924.21,
+      "benchmark": 94505.0
     },
     {
       "t": "2026-11-20 06:00",
       "value": 84691.25,
-      "benchmark": 96643.79
+      "benchmark": 94351.37
     },
     {
       "t": "2026-11-20 06:30",
       "value": 84584.81,
-      "benchmark": 96574.6
+      "benchmark": 94283.82
     },
     {
       "t": "2026-11-20 07:00",
       "value": 84570.15,
-      "benchmark": 96352.12
+      "benchmark": 94066.62
     },
     {
       "t": "2026-11-20 07:30",
       "value": 84378.77,
-      "benchmark": 96280.22
+      "benchmark": 93996.42
     },
     {
       "t": "2026-11-20 08:00",
-      "value": 84251.19,
-      "benchmark": 96196.11
+      "value": 84250.58,
+      "benchmark": 93914.31
     },
     {
       "t": "2026-11-20 08:30",
-      "value": 84664.4,
-      "benchmark": 96413.16
+      "value": 84663.69,
+      "benchmark": 94122.24
     },
     {
       "t": "2026-11-20 09:00",
-      "value": 85156.23,
-      "benchmark": 96580.03
+      "value": 85151.47,
+      "benchmark": 94289.12
     },
     {
       "t": "2026-11-20 09:30",
       "value": 85273.38,
-      "benchmark": 97290.88
+      "benchmark": 94983.11
     },
     {
       "t": "2026-11-20 10:00",
       "value": 83771.13,
-      "benchmark": 96386.03
+      "benchmark": 94099.73
     },
     {
       "t": "2026-11-20 10:30",
       "value": 83275.47,
-      "benchmark": 96011.61
+      "benchmark": 93734.19
     },
     {
       "t": "2026-11-20 11:00",
       "value": 82893.31,
-      "benchmark": 95728.09
+      "benchmark": 93457.39
     },
     {
       "t": "2026-11-20 11:30",
       "value": 82574.5,
-      "benchmark": 95536.8
+      "benchmark": 93270.64
     },
     {
       "t": "2026-11-20 12:00",
       "value": 82109.65,
-      "benchmark": 95074.21
+      "benchmark": 92819.02
     },
     {
       "t": "2026-11-20 12:30",
       "value": 82240.03,
-      "benchmark": 95106.76
+      "benchmark": 92850.81
     },
     {
       "t": "2026-11-20 13:00",
       "value": 82121.04,
-      "benchmark": 94969.75
+      "benchmark": 92717.04
     },
     {
       "t": "2026-11-20 13:30",
       "value": 82367.18,
-      "benchmark": 95158.04
+      "benchmark": 92900.87
     },
     {
       "t": "2026-11-20 14:00",
       "value": 81466.42,
-      "benchmark": 94242.6
+      "benchmark": 92007.14
     },
     {
       "t": "2026-11-20 14:30",
       "value": 81571.82,
-      "benchmark": 94279.24
+      "benchmark": 92049.54
     },
     {
       "t": "2026-11-20 15:00",
       "value": 81147.56,
-      "benchmark": 93964.51
+      "benchmark": 91735.65
     },
     {
       "t": "2026-11-20 15:30",
-      "value": 80833.74,
-      "benchmark": 93728.46
+      "value": 80833.3,
+      "benchmark": 91505.19
     },
     {
       "t": "2026-11-20 16:00",
       "value": 81406.49,
-      "benchmark": 94060.83
+      "benchmark": 91829.68
     },
     {
       "t": "2026-11-20 16:30",
       "value": 81425.47,
-      "benchmark": 94082.67
+      "benchmark": 91851.0
     },
     {
       "t": "2026-11-20 17:00",
       "value": 81654.67,
-      "benchmark": 94229.05
+      "benchmark": 91993.91
     },
     {
       "t": "2026-11-20 17:30",
       "value": 81856.7,
-      "benchmark": 94420.33
+      "benchmark": 92180.65
     },
     {
       "t": "2026-11-20 18:00",
-      "value": 82103.26,
-      "benchmark": 94669.99
+      "value": 82082.41,
+      "benchmark": 92424.4
     },
     {
       "t": "2026-11-20 18:30",
-      "value": 81825.15,
-      "benchmark": 94518.0
+      "value": 81832.72,
+      "benchmark": 92276.01
     },
     {
       "t": "2026-11-20 19:00",
-      "value": 81821.53,
-      "benchmark": 94518.0
+      "value": 81829.1,
+      "benchmark": 92276.01
     },
     {
       "t": "2026-11-20 19:30",
-      "value": 81825.15,
-      "benchmark": 94518.0
+      "value": 81832.72,
+      "benchmark": 92276.01
     },
     {
       "t": "2026-11-23 04:00",
       "value": 84149.56,
-      "benchmark": 96243.59
+      "benchmark": 93960.66
     },
     {
       "t": "2026-11-23 04:30",
       "value": 83874.88,
-      "benchmark": 96065.88
+      "benchmark": 93787.17
     },
     {
       "t": "2026-11-23 05:00",
       "value": 83996.3,
-      "benchmark": 96193.4
+      "benchmark": 93911.66
     },
     {
       "t": "2026-11-23 05:30",
-      "value": 84077.93,
-      "benchmark": 96329.11
+      "value": 84078.17,
+      "benchmark": 94044.16
     },
     {
       "t": "2026-11-23 06:00",
       "value": 83931.13,
-      "benchmark": 96292.43
+      "benchmark": 94008.34
     },
     {
       "t": "2026-11-23 06:30",
       "value": 84066.32,
-      "benchmark": 96246.3
+      "benchmark": 93963.31
     },
     {
       "t": "2026-11-23 07:00",
       "value": 83638.74,
-      "benchmark": 95957.35
+      "benchmark": 93681.21
     },
     {
       "t": "2026-11-23 07:30",
-      "value": 83588.5,
-      "benchmark": 95904.44
+      "value": 83588.57,
+      "benchmark": 93629.56
     },
     {
       "t": "2026-11-23 08:00",
       "value": 83819.12,
-      "benchmark": 95987.19
+      "benchmark": 93709.03
     },
     {
       "t": "2026-11-23 08:30",
       "value": 86257.45,
-      "benchmark": 97217.76
+      "benchmark": 94911.73
     },
     {
       "t": "2026-11-23 09:00",
-      "value": 87589.69,
-      "benchmark": 97678.87
+      "value": 87579.74,
+      "benchmark": 95361.9
     },
     {
       "t": "2026-11-23 09:30",
-      "value": 86596.64,
-      "benchmark": 97809.1
+      "value": 86596.37,
+      "benchmark": 95489.04
     },
     {
       "t": "2026-11-23 10:00",
       "value": 87599.48,
-      "benchmark": 98507.75
+      "benchmark": 96171.12
     },
     {
       "t": "2026-11-23 10:30",
-      "value": 87067.86,
-      "benchmark": 98262.2
+      "value": 87068.24,
+      "benchmark": 95931.4
     },
     {
       "t": "2026-11-23 11:00",
       "value": 87134.82,
-      "benchmark": 98226.93
+      "benchmark": 95896.96
     },
     {
       "t": "2026-11-23 11:30",
       "value": 87026.64,
-      "benchmark": 98156.39
+      "benchmark": 95828.09
     },
     {
       "t": "2026-11-23 12:00",
       "value": 86925.47,
-      "benchmark": 98048.37
+      "benchmark": 95722.63
     },
     {
       "t": "2026-11-23 12:30",
       "value": 86867.07,
-      "benchmark": 97961.04
+      "benchmark": 95637.37
     },
     {
       "t": "2026-11-23 13:00",
       "value": 86921.57,
-      "benchmark": 98169.96
+      "benchmark": 95841.34
     },
     {
       "t": "2026-11-23 13:30",
       "value": 86558.33,
-      "benchmark": 97838.95
+      "benchmark": 95518.18
     },
     {
       "t": "2026-11-23 14:00",
       "value": 86879.93,
-      "benchmark": 98164.53
+      "benchmark": 95836.04
     },
     {
       "t": "2026-11-23 14:30",
       "value": 86691.07,
-      "benchmark": 98016.66
+      "benchmark": 95691.68
     },
     {
       "t": "2026-11-23 15:00",
-      "value": 87117.04,
-      "benchmark": 98290.69
+      "value": 87117.51,
+      "benchmark": 95959.21
     },
     {
       "t": "2026-11-23 15:30",
-      "value": 86984.8,
-      "benchmark": 97999.03
+      "value": 86985.59,
+      "benchmark": 95674.46
     },
     {
       "t": "2026-11-23 16:00",
       "value": 86959.03,
-      "benchmark": 98144.18
+      "benchmark": 95816.17
     },
     {
       "t": "2026-11-23 16:30",
       "value": 86981.03,
-      "benchmark": 98193.02
+      "benchmark": 95863.85
     },
     {
       "t": "2026-11-23 17:00",
       "value": 87078.91,
-      "benchmark": 98213.37
+      "benchmark": 95883.72
     },
     {
       "t": "2026-11-23 17:30",
       "value": 87214.25,
-      "benchmark": 98220.15
+      "benchmark": 95890.34
     },
     {
       "t": "2026-11-23 18:00",
       "value": 86926.91,
-      "benchmark": 97973.25
+      "benchmark": 95649.29
     },
     {
       "t": "2026-11-23 18:30",
       "value": 86742.04,
-      "benchmark": 97943.43
+      "benchmark": 95620.18
     },
     {
       "t": "2026-11-23 19:00",
       "value": 86757.6,
-      "benchmark": 97943.43
+      "benchmark": 95620.18
     },
     {
       "t": "2026-11-23 19:30",
       "value": 86743.43,
-      "benchmark": 97943.43
+      "benchmark": 95620.18
     },
     {
       "t": "2026-11-24 04:00",
       "value": 85695.96,
-      "benchmark": 97640.88
+      "benchmark": 95324.81
     },
     {
       "t": "2026-11-24 04:30",
       "value": 85561.02,
-      "benchmark": 97552.7
+      "benchmark": 95238.73
     },
     {
       "t": "2026-11-24 05:00",
       "value": 85513.1,
-      "benchmark": 97509.29
+      "benchmark": 95196.34
     },
     {
       "t": "2026-11-24 05:30",
-      "value": 85111.34,
-      "benchmark": 97223.05
+      "value": 85111.3,
+      "benchmark": 94916.89
     },
     {
       "t": "2026-11-24 06:00",
       "value": 85000.95,
-      "benchmark": 97128.09
+      "benchmark": 94824.18
     },
     {
       "t": "2026-11-24 06:30",
-      "value": 85392.36,
-      "benchmark": 97304.45
+      "value": 85392.26,
+      "benchmark": 94996.36
     },
     {
       "t": "2026-11-24 07:00",
       "value": 84775.68,
-      "benchmark": 96932.74
+      "benchmark": 94633.47
     },
     {
       "t": "2026-11-24 07:30",
       "value": 84915.67,
-      "benchmark": 97099.6
+      "benchmark": 94796.37
     },
     {
       "t": "2026-11-24 08:00",
-      "value": 84421.56,
-      "benchmark": 96760.78
+      "value": 84421.84,
+      "benchmark": 94465.59
     },
     {
       "t": "2026-11-24 08:30",
-      "value": 84391.65,
-      "benchmark": 96695.34
+      "value": 84392.24,
+      "benchmark": 94401.7
     },
     {
       "t": "2026-11-24 09:00",
-      "value": 84876.03,
-      "benchmark": 96938.17
+      "value": 84875.71,
+      "benchmark": 94638.77
     },
     {
       "t": "2026-11-24 09:30",
-      "value": 84889.27,
-      "benchmark": 97639.52
+      "value": 84889.73,
+      "benchmark": 95323.49
     },
     {
       "t": "2026-11-24 10:00",
       "value": 83913.37,
-      "benchmark": 96966.99
+      "benchmark": 94666.91
     },
     {
       "t": "2026-11-24 10:30",
       "value": 83560.65,
-      "benchmark": 96936.81
+      "benchmark": 94637.44
     },
     {
       "t": "2026-11-24 11:00",
       "value": 83480.07,
-      "benchmark": 96942.23
+      "benchmark": 94642.74
     },
     {
       "t": "2026-11-24 11:30",
       "value": 83513.39,
-      "benchmark": 96877.12
+      "benchmark": 94579.17
     },
     {
       "t": "2026-11-24 12:00",
       "value": 84307.64,
-      "benchmark": 97503.86
+      "benchmark": 95191.05
     },
     {
       "t": "2026-11-24 12:30",
       "value": 84512.63,
-      "benchmark": 97583.91
+      "benchmark": 95269.19
     },
     {
       "t": "2026-11-24 13:00",
       "value": 84415.71,
-      "benchmark": 97514.72
+      "benchmark": 95201.64
     },
     {
       "t": "2026-11-24 13:30",
-      "value": 84198.9,
-      "benchmark": 97273.24
+      "value": 84199.08,
+      "benchmark": 94965.89
     },
     {
       "t": "2026-11-24 14:00",
       "value": 84426.16,
-      "benchmark": 97484.87
+      "benchmark": 95172.5
     },
     {
       "t": "2026-11-24 14:30",
       "value": 83975.95,
-      "benchmark": 97162.0
+      "benchmark": 94857.29
     },
     {
       "t": "2026-11-24 15:00",
       "value": 83807.02,
-      "benchmark": 97134.88
+      "benchmark": 94830.81
     },
     {
       "t": "2026-11-24 15:30",
-      "value": 84185.21,
-      "benchmark": 97510.65
+      "value": 84184.38,
+      "benchmark": 95197.67
     },
     {
       "t": "2026-11-24 16:00",
       "value": 84201.43,
-      "benchmark": 97461.81
+      "benchmark": 95149.99
     },
     {
       "t": "2026-11-24 16:30",
       "value": 84155.36,
-      "benchmark": 97403.48
+      "benchmark": 95093.04
     },
     {
       "t": "2026-11-24 17:00",
       "value": 84368.68,
-      "benchmark": 97457.74
+      "benchmark": 95146.02
     },
     {
       "t": "2026-11-24 17:30",
       "value": 84373.11,
-      "benchmark": 97429.04
+      "benchmark": 95117.99
     },
     {
       "t": "2026-11-24 18:00",
       "value": 84255.31,
-      "benchmark": 97389.91
+      "benchmark": 95079.8
     },
     {
       "t": "2026-11-24 18:30",
-      "value": 84004.0,
-      "benchmark": 97229.83
+      "value": 84004.48,
+      "benchmark": 94923.51
     },
     {
       "t": "2026-11-24 19:00",
-      "value": 83996.98,
-      "benchmark": 97229.83
+      "value": 83997.46,
+      "benchmark": 94923.51
     },
     {
       "t": "2026-11-24 19:30",
-      "value": 84002.19,
-      "benchmark": 97229.83
+      "value": 84002.67,
+      "benchmark": 94923.51
     },
     {
       "t": "2026-11-25 04:00",
       "value": 81999.53,
-      "benchmark": 96168.98
+      "benchmark": 93887.82
     },
     {
       "t": "2026-11-25 04:30",
-      "value": 81880.56,
-      "benchmark": 96196.11
+      "value": 81880.7,
+      "benchmark": 93914.31
     },
     {
       "t": "2026-11-25 05:00",
-      "value": 81753.58,
-      "benchmark": 95961.31
+      "value": 81753.99,
+      "benchmark": 93685.08
     },
     {
       "t": "2026-11-25 05:30",
-      "value": 81902.06,
-      "benchmark": 96126.92
+      "value": 81901.53,
+      "benchmark": 93846.77
     },
     {
       "t": "2026-11-25 06:00",
       "value": 81638.09,
-      "benchmark": 95804.05
+      "benchmark": 93531.55
     },
     {
       "t": "2026-11-25 06:30",
       "value": 81583.2,
-      "benchmark": 95734.87
+      "benchmark": 93464.01
     },
     {
       "t": "2026-11-25 07:00",
       "value": 81496.18,
-      "benchmark": 95617.86
+      "benchmark": 93349.78
     },
     {
       "t": "2026-11-25 07:30",
       "value": 81532.79,
-      "benchmark": 95696.88
+      "benchmark": 93426.93
     },
     {
       "t": "2026-11-25 08:00",
       "value": 81648.01,
-      "benchmark": 95709.09
+      "benchmark": 93438.85
     },
     {
       "t": "2026-11-25 08:30",
       "value": 81139.1,
-      "benchmark": 95475.76
+      "benchmark": 93211.05
     },
     {
       "t": "2026-11-25 09:00",
-      "value": 81121.63,
-      "benchmark": 95517.81
+      "value": 81126.36,
+      "benchmark": 93252.1
     },
     {
       "t": "2026-11-25 09:30",
-      "value": 81551.88,
-      "benchmark": 95441.16
+      "value": 81551.67,
+      "benchmark": 93177.27
     },
     {
       "t": "2026-11-25 10:00",
       "value": 80369.09,
-      "benchmark": 94773.04
+      "benchmark": 92525.0
     },
     {
       "t": "2026-11-25 10:30",
       "value": 80374.59,
-      "benchmark": 94834.09
+      "benchmark": 92584.6
     },
     {
       "t": "2026-11-25 11:00",
       "value": 80383.68,
-      "benchmark": 94926.34
+      "benchmark": 92674.66
     },
     {
       "t": "2026-11-25 11:30",
       "value": 80689.28,
-      "benchmark": 95185.45
+      "benchmark": 92927.62
     },
     {
       "t": "2026-11-25 12:00",
-      "value": 81554.98,
-      "benchmark": 95885.45
+      "value": 81554.8,
+      "benchmark": 93611.02
     },
     {
       "t": "2026-11-25 12:30",
-      "value": 82178.56,
-      "benchmark": 96440.3
+      "value": 82178.63,
+      "benchmark": 94152.71
     },
     {
       "t": "2026-11-25 13:00",
       "value": 82928.54,
-      "benchmark": 96999.22
+      "benchmark": 94698.37
     },
     {
       "t": "2026-11-25 13:30",
       "value": 83193.55,
-      "benchmark": 97068.4
+      "benchmark": 94765.91
     },
     {
       "t": "2026-11-25 14:00",
       "value": 83715.73,
-      "benchmark": 97367.53
+      "benchmark": 95057.94
     },
     {
       "t": "2026-11-25 14:30",
       "value": 83414.9,
-      "benchmark": 97061.61
+      "benchmark": 94759.28
     },
     {
       "t": "2026-11-25 15:00",
-      "value": 83415.27,
-      "benchmark": 97056.19
+      "value": 83415.78,
+      "benchmark": 94753.99
     },
     {
       "t": "2026-11-25 15:30",
-      "value": 83805.59,
-      "benchmark": 97235.26
+      "value": 83806.04,
+      "benchmark": 94922.19
     },
     {
       "t": "2026-11-25 16:00",
       "value": 83807.23,
-      "benchmark": 97263.75
+      "benchmark": 94956.63
     },
     {
       "t": "2026-11-25 16:30",
       "value": 83393.94,
-      "benchmark": 97124.02
+      "benchmark": 94820.21
     },
     {
       "t": "2026-11-25 17:00",
       "value": 83569.05,
-      "benchmark": 97144.37
+      "benchmark": 94840.08
     },
     {
       "t": "2026-11-25 17:30",
-      "value": 83764.14,
-      "benchmark": 97186.42
+      "value": 83753.24,
+      "benchmark": 94881.13
     },
     {
       "t": "2026-11-25 18:00",
-      "value": 83653.71,
-      "benchmark": 97243.4
+      "value": 83665.23,
+      "benchmark": 94936.76
     },
     {
       "t": "2026-11-25 18:30",
       "value": 83933.26,
-      "benchmark": 97516.08
+      "benchmark": 95202.97
     },
     {
       "t": "2026-11-25 19:00",
       "value": 83947.74,
-      "benchmark": 97516.08
+      "benchmark": 95202.97
     },
     {
       "t": "2026-11-25 19:30",
       "value": 83969.88,
-      "benchmark": 97516.08
+      "benchmark": 95202.97
     },
     {
       "t": "2026-11-27 04:00",
       "value": 86584.37,
-      "benchmark": 99146.7
+      "benchmark": 96794.91
     },
     {
       "t": "2026-11-27 04:30",
       "value": 86151.75,
-      "benchmark": 98952.71
+      "benchmark": 96605.52
     },
     {
       "t": "2026-11-27 05:00",
-      "value": 86238.08,
-      "benchmark": 99072.09
+      "value": 86238.21,
+      "benchmark": 96722.07
     },
     {
       "t": "2026-11-27 05:30",
       "value": 86447.55,
-      "benchmark": 99126.35
+      "benchmark": 96775.05
     },
     {
       "t": "2026-11-27 06:00",
       "value": 86155.22,
-      "benchmark": 98939.82
+      "benchmark": 96592.94
     },
     {
       "t": "2026-11-27 06:30",
       "value": 85798.68,
-      "benchmark": 98751.0
+      "benchmark": 96408.6
     },
     {
       "t": "2026-11-27 07:00",
       "value": 85895.81,
-      "benchmark": 98788.56
+      "benchmark": 96445.27
     },
     {
       "t": "2026-11-27 07:30",
       "value": 86136.77,
-      "benchmark": 98869.96
+      "benchmark": 96524.73
     },
     {
       "t": "2026-11-27 08:00",
       "value": 85969.38,
-      "benchmark": 98792.63
+      "benchmark": 96449.24
     },
     {
       "t": "2026-11-27 08:30",
-      "value": 85990.46,
-      "benchmark": 98721.22
+      "value": 85991.32,
+      "benchmark": 96379.52
     },
     {
       "t": "2026-11-27 09:00",
-      "value": 85644.53,
-      "benchmark": 98680.03
+      "value": 85646.19,
+      "benchmark": 96339.32
     },
     {
       "t": "2026-11-27 09:30",
       "value": 84598.34,
-      "benchmark": 97686.33
+      "benchmark": 95369.18
     },
     {
       "t": "2026-11-27 10:00",
       "value": 85152.18,
-      "benchmark": 98089.91
+      "benchmark": 95763.19
     },
     {
       "t": "2026-11-27 10:30",
-      "value": 85643.75,
-      "benchmark": 98358.52
+      "value": 85643.71,
+      "benchmark": 96025.43
     },
     {
       "t": "2026-11-27 11:00",
       "value": 85771.95,
-      "benchmark": 98395.15
+      "benchmark": 96061.19
     },
     {
       "t": "2026-11-27 11:30",
       "value": 85946.08,
-      "benchmark": 98545.73
+      "benchmark": 96208.2
     },
     {
       "t": "2026-11-27 12:00",
       "value": 85958.72,
-      "benchmark": 98613.43
+      "benchmark": 96274.29
     },
     {
       "t": "2026-11-27 12:30",
-      "value": 86735.42,
-      "benchmark": 98477.9
+      "value": 86737.47,
+      "benchmark": 96141.98
     },
     {
       "t": "2026-11-27 13:00",
-      "value": 86413.43,
-      "benchmark": 98794.67
+      "value": 86413.57,
+      "benchmark": 96451.23
     },
     {
       "t": "2026-11-27 13:30",
       "value": 86415.51,
-      "benchmark": 98797.12
+      "benchmark": 96453.63
     },
     {
       "t": "2026-11-27 14:00",
       "value": 86484.41,
-      "benchmark": 98894.38
+      "benchmark": 96548.57
     },
     {
       "t": "2026-11-27 14:30",
       "value": 86439.43,
-      "benchmark": 98897.09
+      "benchmark": 96551.22
     },
     {
       "t": "2026-11-27 15:00",
-      "value": 86527.09,
-      "benchmark": 98977.13
+      "value": 86526.41,
+      "benchmark": 96629.36
     },
     {
       "t": "2026-11-27 15:30",
       "value": 86570.96,
-      "benchmark": 99167.05
+      "benchmark": 96814.78
     },
     {
       "t": "2026-11-27 16:00",
       "value": 86598.75,
-      "benchmark": 99100.58
+      "benchmark": 96749.88
     },
     {
       "t": "2026-11-27 16:30",
       "value": 86613.77,
-      "benchmark": 99207.75
+      "benchmark": 96854.51
     },
     {
       "t": "2026-11-30 04:00",
       "value": 87895.76,
-      "benchmark": 99211.82
+      "benchmark": 96858.49
     },
     {
       "t": "2026-11-30 04:30",
       "value": 87717.85,
-      "benchmark": 99146.7
+      "benchmark": 96794.91
     },
     {
       "t": "2026-11-30 05:00",
       "value": 87948.77,
-      "benchmark": 99247.09
+      "benchmark": 96892.92
     },
     {
       "t": "2026-11-30 05:30",
-      "value": 88188.71,
-      "benchmark": 99366.47
+      "value": 88187.98,
+      "benchmark": 97009.47
     },
     {
       "t": "2026-11-30 06:00",
-      "value": 88200.92,
-      "benchmark": 99262.01
+      "value": 88200.85,
+      "benchmark": 96907.49
     },
     {
       "t": "2026-11-30 06:30",
       "value": 87965.42,
-      "benchmark": 99100.58
+      "benchmark": 96749.88
     },
     {
       "t": "2026-11-30 07:00",
       "value": 88055.61,
-      "benchmark": 99252.2
+      "benchmark": 96897.91
     },
     {
       "t": "2026-11-30 07:30",
       "value": 88162.49,
-      "benchmark": 99302.71
+      "benchmark": 96947.22
     },
     {
       "t": "2026-11-30 08:00",
       "value": 87866.6,
-      "benchmark": 99129.07
+      "benchmark": 96777.7
     },
     {
       "t": "2026-11-30 08:30",
-      "value": 87612.44,
-      "benchmark": 99076.02
+      "value": 87612.58,
+      "benchmark": 96725.91
     },
     {
       "t": "2026-11-30 09:00",
-      "value": 87960.39,
-      "benchmark": 99127.71
+      "value": 87959.8,
+      "benchmark": 96776.37
     },
     {
       "t": "2026-11-30 09:30",
-      "value": 87823.18,
-      "benchmark": 99138.56
+      "value": 87823.73,
+      "benchmark": 96786.96
     },
     {
       "t": "2026-11-30 10:00",
       "value": 87782.17,
-      "benchmark": 99104.64
+      "benchmark": 96753.85
     },
     {
       "t": "2026-11-30 10:30",
       "value": 88055.9,
-      "benchmark": 99229.46
+      "benchmark": 96875.71
     },
     {
       "t": "2026-11-30 11:00",
-      "value": 88019.02,
-      "benchmark": 99186.05
+      "value": 88018.98,
+      "benchmark": 96833.32
     },
     {
       "t": "2026-11-30 11:30",
       "value": 88186.79,
-      "benchmark": 99287.71
+      "benchmark": 96932.57
     },
     {
       "t": "2026-11-30 12:00",
       "value": 88415.5,
-      "benchmark": 99367.82
+      "benchmark": 97010.79
     },
     {
       "t": "2026-11-30 12:30",
       "value": 88697.39,
-      "benchmark": 99628.98
+      "benchmark": 97265.75
     },
     {
       "t": "2026-11-30 13:00",
       "value": 88597.45,
-      "benchmark": 99587.59
+      "benchmark": 97225.35
     },
     {
       "t": "2026-11-30 13:30",
       "value": 88326.91,
-      "benchmark": 99396.32
+      "benchmark": 97038.61
     },
     {
       "t": "2026-11-30 14:00",
       "value": 88433.47,
-      "benchmark": 99503.48
+      "benchmark": 97143.23
     },
     {
       "t": "2026-11-30 14:30",
       "value": 88375.61,
-      "benchmark": 99424.13
+      "benchmark": 97065.76
     },
     {
       "t": "2026-11-30 15:00",
       "value": 88264.47,
-      "benchmark": 99499.42
+      "benchmark": 97139.26
     },
     {
       "t": "2026-11-30 15:30",
-      "value": 88046.82,
-      "benchmark": 99313.57
+      "value": 88047.46,
+      "benchmark": 96954.51
     },
     {
       "t": "2026-11-30 16:00",
       "value": 88091.15,
-      "benchmark": 99443.8
+      "benchmark": 97084.96
     },
     {
       "t": "2026-11-30 16:30",
       "value": 88109.72,
-      "benchmark": 99457.36
+      "benchmark": 97098.21
     },
     {
       "t": "2026-11-30 17:00",
       "value": 88084.46,
-      "benchmark": 99410.93
+      "benchmark": 97052.87
     },
     {
       "t": "2026-11-30 17:30",
-      "value": 88079.14,
-      "benchmark": 99397.67
+      "value": 88088.49,
+      "benchmark": 97039.93
     },
     {
       "t": "2026-11-30 18:00",
-      "value": 88350.36,
-      "benchmark": 99552.69
+      "value": 88357.84,
+      "benchmark": 97191.27
     },
     {
       "t": "2026-11-30 18:30",
       "value": 88443.54,
-      "benchmark": 99632.36
+      "benchmark": 97269.06
     },
     {
       "t": "2026-11-30 19:00",
       "value": 88419.23,
-      "benchmark": 99632.36
+      "benchmark": 97269.06
     },
     {
       "t": "2026-11-30 19:30",
       "value": 88425.7,
-      "benchmark": 99632.36
+      "benchmark": 97269.06
     },
     {
       "t": "2026-12-01 04:00",
-      "value": 88501.84,
-      "benchmark": 99706.98
+      "value": 88502.19,
+      "benchmark": 97341.9
     },
     {
       "t": "2026-12-01 04:30",
       "value": 88356.42,
-      "benchmark": 99601.16
+      "benchmark": 97238.59
     },
     {
       "t": "2026-12-01 05:00",
       "value": 88549.38,
-      "benchmark": 99670.35
+      "benchmark": 97306.14
     },
     {
       "t": "2026-12-01 05:30",
       "value": 88914.32,
-      "benchmark": 99867.05
+      "benchmark": 97498.18
     },
     {
       "t": "2026-12-01 06:00",
       "value": 88992.89,
-      "benchmark": 100037.98
+      "benchmark": 97665.06
     },
     {
       "t": "2026-12-01 06:30",
       "value": 89244.22,
-      "benchmark": 100006.78
+      "benchmark": 97634.59
     },
     {
       "t": "2026-12-01 07:00",
       "value": 89126.83,
-      "benchmark": 99974.22
+      "benchmark": 97602.81
     },
     {
       "t": "2026-12-01 07:30",
-      "value": 89090.19,
-      "benchmark": 100013.57
+      "value": 89088.92,
+      "benchmark": 97641.22
     },
     {
       "t": "2026-12-01 08:00",
       "value": 88856.09,
-      "benchmark": 99826.36
+      "benchmark": 97458.45
     },
     {
       "t": "2026-12-01 08:30",
-      "value": 88702.91,
-      "benchmark": 99856.2
+      "value": 88701.52,
+      "benchmark": 97487.58
     },
     {
       "t": "2026-12-01 09:00",
-      "value": 88739.73,
-      "benchmark": 99727.32
+      "value": 88740.09,
+      "benchmark": 97361.76
     },
     {
       "t": "2026-12-01 09:30",
-      "value": 89202.51,
-      "benchmark": 100135.66
+      "value": 89203.88,
+      "benchmark": 97760.42
     },
     {
       "t": "2026-12-01 10:00",
-      "value": 88531.18,
-      "benchmark": 99761.24
+      "value": 88531.3,
+      "benchmark": 97394.88
     },
     {
       "t": "2026-12-01 10:30",
       "value": 89292.06,
-      "benchmark": 100191.28
+      "benchmark": 97814.71
     },
     {
       "t": "2026-12-01 11:00",
       "value": 89371.21,
-      "benchmark": 100191.15
+      "benchmark": 97814.58
     },
     {
       "t": "2026-12-01 11:30",
       "value": 89405.58,
-      "benchmark": 100154.66
+      "benchmark": 97778.96
     },
     {
       "t": "2026-12-01 12:00",
       "value": 89491.8,
-      "benchmark": 100151.94
+      "benchmark": 97776.31
     },
     {
       "t": "2026-12-01 12:30",
       "value": 89600.21,
-      "benchmark": 100157.36
+      "benchmark": 97781.6
     },
     {
       "t": "2026-12-01 13:00",
       "value": 89654.3,
-      "benchmark": 100145.16
+      "benchmark": 97769.69
     },
     {
       "t": "2026-12-01 13:30",
       "value": 89760.53,
-      "benchmark": 100212.99
+      "benchmark": 97835.91
     },
     {
       "t": "2026-12-01 14:00",
       "value": 89989.55,
-      "benchmark": 100243.51
+      "benchmark": 97865.7
     },
     {
       "t": "2026-12-01 14:30",
       "value": 90052.47,
-      "benchmark": 100263.18
+      "benchmark": 97884.91
     },
     {
       "t": "2026-12-01 15:00",
       "value": 90121.2,
-      "benchmark": 100284.88
+      "benchmark": 97906.1
     },
     {
       "t": "2026-12-01 15:30",
-      "value": 90134.84,
-      "benchmark": 100271.32
+      "value": 90135.25,
+      "benchmark": 97892.86
     },
     {
       "t": "2026-12-01 16:00",
-      "value": 89869.36,
-      "benchmark": 100271.32
+      "value": 89898.58,
+      "benchmark": 97892.85
     },
     {
       "t": "2026-12-01 16:30",
-      "value": 89812.83,
-      "benchmark": 100252.33
+      "value": 89842.05,
+      "benchmark": 97874.31
     },
     {
       "t": "2026-12-01 17:00",
       "value": 89575.98,
-      "benchmark": 100244.85
+      "benchmark": 97867.02
     },
     {
       "t": "2026-12-01 17:30",
       "value": 89426.0,
-      "benchmark": 100143.8
+      "benchmark": 97768.36
     },
     {
       "t": "2026-12-01 18:00",
       "value": 89664.87,
-      "benchmark": 100168.22
+      "benchmark": 97792.2
     },
     {
       "t": "2026-12-01 18:30",
-      "value": 89548.72,
-      "benchmark": 100116.67
+      "value": 89556.39,
+      "benchmark": 97741.87
     },
     {
       "t": "2026-12-01 19:00",
-      "value": 89564.93,
-      "benchmark": 100116.67
+      "value": 89572.6,
+      "benchmark": 97741.87
     },
     {
       "t": "2026-12-01 19:30",
-      "value": 89573.9,
-      "benchmark": 100116.67
+      "value": 89581.58,
+      "benchmark": 97741.87
     },
     {
       "t": "2026-12-02 04:00",
-      "value": 88815.82,
-      "benchmark": 99970.15
+      "value": 88810.53,
+      "benchmark": 97598.83
     },
     {
       "t": "2026-12-02 04:30",
-      "value": 88687.21,
-      "benchmark": 99974.22
+      "value": 88681.92,
+      "benchmark": 97602.81
     },
     {
       "t": "2026-12-02 05:00",
-      "value": 88705.66,
-      "benchmark": 100042.05
+      "value": 88700.37,
+      "benchmark": 97669.03
     },
     {
       "t": "2026-12-02 05:30",
-      "value": 88719.39,
-      "benchmark": 100051.55
+      "value": 88714.09,
+      "benchmark": 97678.3
     },
     {
       "t": "2026-12-02 06:00",
-      "value": 88848.55,
-      "benchmark": 100108.53
+      "value": 88843.26,
+      "benchmark": 97733.92
     },
     {
       "t": "2026-12-02 06:30",
-      "value": 89057.2,
-      "benchmark": 100225.19
+      "value": 89051.9,
+      "benchmark": 97847.82
     },
     {
       "t": "2026-12-02 07:00",
       "value": 89135.41,
-      "benchmark": 100282.17
+      "benchmark": 97903.45
     },
     {
       "t": "2026-12-02 07:30",
       "value": 89238.09,
-      "benchmark": 100320.16
+      "benchmark": 97940.53
     },
     {
       "t": "2026-12-02 08:00",
       "value": 89355.02,
-      "benchmark": 100421.9
+      "benchmark": 98039.86
     },
     {
       "t": "2026-12-02 08:30",
       "value": 89411.79,
-      "benchmark": 100472.09
+      "benchmark": 98088.87
     },
     {
       "t": "2026-12-02 09:00",
-      "value": 89273.17,
-      "benchmark": 100316.09
+      "value": 89273.83,
+      "benchmark": 97936.56
     },
     {
       "t": "2026-12-02 09:30",
       "value": 89528.15,
-      "benchmark": 100375.77
+      "benchmark": 97994.83
     },
     {
       "t": "2026-12-02 10:00",
       "value": 88840.63,
-      "benchmark": 100011.4
+      "benchmark": 97639.1
     },
     {
       "t": "2026-12-02 10:30",
       "value": 89264.5,
-      "benchmark": 100219.77
+      "benchmark": 97842.53
     },
     {
       "t": "2026-12-02 11:00",
       "value": 89129.09,
-      "benchmark": 100217.05
+      "benchmark": 97839.88
     },
     {
       "t": "2026-12-02 11:30",
       "value": 89335.48,
-      "benchmark": 100268.61
+      "benchmark": 97890.21
     },
     {
       "t": "2026-12-02 12:00",
       "value": 89603.44,
-      "benchmark": 100341.86
+      "benchmark": 97961.72
     },
     {
       "t": "2026-12-02 12:30",
       "value": 89827.34,
-      "benchmark": 100472.09
+      "benchmark": 98088.87
     },
     {
       "t": "2026-12-02 13:00",
       "value": 89649.3,
-      "benchmark": 100417.83
+      "benchmark": 98035.89
     },
     {
       "t": "2026-12-02 13:30",
       "value": 89475.15,
-      "benchmark": 100315.41
+      "benchmark": 97936.56
     },
     {
       "t": "2026-12-02 14:00",
       "value": 89623.13,
-      "benchmark": 100405.62
+      "benchmark": 98023.97
     },
     {
       "t": "2026-12-02 14:30",
       "value": 89686.94,
-      "benchmark": 100438.86
+      "benchmark": 98056.42
     },
     {
       "t": "2026-12-02 15:00",
-      "value": 89682.9,
-      "benchmark": 100443.6
+      "value": 89682.76,
+      "benchmark": 98061.05
     },
     {
       "t": "2026-12-02 15:30",
-      "value": 89233.56,
-      "benchmark": 100231.97
+      "value": 89235.97,
+      "benchmark": 97854.44
     },
     {
       "t": "2026-12-02 16:00",
-      "value": 89059.55,
-      "benchmark": 100146.51
+      "value": 89061.28,
+      "benchmark": 97771.01
     },
     {
       "t": "2026-12-02 16:30",
       "value": 89046.31,
-      "benchmark": 100120.74
+      "benchmark": 97745.84
     },
     {
       "t": "2026-12-02 17:00",
       "value": 88983.58,
-      "benchmark": 100095.27
+      "benchmark": 97720.99
     },
     {
       "t": "2026-12-02 17:30",
-      "value": 88963.32,
-      "benchmark": 100101.0
+      "value": 88980.04,
+      "benchmark": 97726.57
     },
     {
       "t": "2026-12-02 18:00",
-      "value": 88706.58,
-      "benchmark": 99910.79
+      "value": 88723.3,
+      "benchmark": 97540.88
     },
     {
       "t": "2026-12-02 18:30",
-      "value": 88492.5,
-      "benchmark": 99715.12
+      "value": 88490.19,
+      "benchmark": 97349.84
     },
     {
       "t": "2026-12-02 19:00",
-      "value": 88513.24,
-      "benchmark": 99715.12
+      "value": 88510.92,
+      "benchmark": 97349.84
     },
     {
       "t": "2026-12-02 19:30",
-      "value": 88510.6,
-      "benchmark": 99715.12
+      "value": 88508.28,
+      "benchmark": 97349.84
     },
     {
       "t": "2026-12-03 04:00",
       "value": 89583.64,
-      "benchmark": 99909.11
+      "benchmark": 97539.24
     },
     {
       "t": "2026-12-03 04:30",
       "value": 89043.63,
-      "benchmark": 99545.54
+      "benchmark": 97184.29
     },
     {
       "t": "2026-12-03 05:00",
       "value": 89324.3,
-      "benchmark": 99738.18
+      "benchmark": 97372.36
     },
     {
       "t": "2026-12-03 05:30",
-      "value": 89177.94,
-      "benchmark": 99560.46
+      "value": 89177.27,
+      "benchmark": 97198.86
     },
     {
       "t": "2026-12-03 06:00",
       "value": 89136.69,
-      "benchmark": 99533.33
+      "benchmark": 97172.37
     },
     {
       "t": "2026-12-03 06:30",
-      "value": 88801.56,
-      "benchmark": 99312.21
+      "value": 88801.84,
+      "benchmark": 96956.49
     },
     {
       "t": "2026-12-03 07:00",
       "value": 88493.59,
-      "benchmark": 99011.04
+      "benchmark": 96662.47
     },
     {
       "t": "2026-12-03 07:30",
       "value": 88544.53,
-      "benchmark": 99050.37
+      "benchmark": 96700.87
     },
     {
       "t": "2026-12-03 08:00",
       "value": 88974.32,
-      "benchmark": 99291.86
+      "benchmark": 96936.63
     },
     {
       "t": "2026-12-03 08:30",
       "value": 89259.86,
-      "benchmark": 99523.84
+      "benchmark": 97163.1
     },
     {
       "t": "2026-12-03 09:00",
-      "value": 89632.54,
-      "benchmark": 99567.11
+      "value": 89624.82,
+      "benchmark": 97205.35
     },
     {
       "t": "2026-12-03 09:30",
       "value": 90491.46,
-      "benchmark": 99808.72
+      "benchmark": 97441.23
     },
     {
       "t": "2026-12-03 10:00",
       "value": 90762.82,
-      "benchmark": 99879.26
+      "benchmark": 97510.1
     },
     {
       "t": "2026-12-03 10:30",
       "value": 91066.22,
-      "benchmark": 99953.87
+      "benchmark": 97582.94
     },
     {
       "t": "2026-12-03 11:00",
       "value": 91380.97,
-      "benchmark": 100188.57
+      "benchmark": 97812.07
     },
     {
       "t": "2026-12-03 11:30",
-      "value": 91467.9,
-      "benchmark": 100270.24
+      "value": 91467.87,
+      "benchmark": 97891.8
     },
     {
       "t": "2026-12-03 12:00",
       "value": 91352.21,
-      "benchmark": 100332.35
+      "benchmark": 97952.44
     },
     {
       "t": "2026-12-03 12:30",
       "value": 91409.09,
-      "benchmark": 100337.79
+      "benchmark": 97957.75
     },
     {
       "t": "2026-12-03 13:00",
       "value": 91041.49,
-      "benchmark": 100175.0
+      "benchmark": 97798.82
     },
     {
       "t": "2026-12-03 13:30",
       "value": 90850.1,
-      "benchmark": 100108.53
+      "benchmark": 97733.93
     },
     {
       "t": "2026-12-03 14:00",
       "value": 90783.38,
-      "benchmark": 100086.83
+      "benchmark": 97712.74
     },
     {
       "t": "2026-12-03 14:30",
-      "value": 90783.86,
-      "benchmark": 100050.2
+      "value": 90783.59,
+      "benchmark": 97676.98
     },
     {
       "t": "2026-12-03 15:00",
-      "value": 91024.7,
-      "benchmark": 100175.0
+      "value": 91024.48,
+      "benchmark": 97798.82
     },
     {
       "t": "2026-12-03 15:30",
-      "value": 91078.02,
-      "benchmark": 100256.4
+      "value": 91080.15,
+      "benchmark": 97878.29
     },
     {
       "t": "2026-12-03 16:00",
       "value": 91278.49,
-      "benchmark": 100339.15
+      "benchmark": 97959.08
     },
     {
       "t": "2026-12-03 16:30",
       "value": 91157.96,
-      "benchmark": 100227.91
+      "benchmark": 97850.47
     },
     {
       "t": "2026-12-03 17:00",
       "value": 91279.89,
-      "benchmark": 100278.1
+      "benchmark": 97899.48
     },
     {
       "t": "2026-12-03 17:30",
       "value": 91298.72,
-      "benchmark": 100253.68
+      "benchmark": 97875.64
     },
     {
       "t": "2026-12-03 18:00",
-      "value": 91054.37,
-      "benchmark": 100157.36
+      "value": 91053.86,
+      "benchmark": 97781.6
     },
     {
       "t": "2026-12-03 18:30",
-      "value": 91100.66,
-      "benchmark": 100100.14
+      "value": 91137.94,
+      "benchmark": 97725.74
     },
     {
       "t": "2026-12-03 19:00",
-      "value": 91094.43,
-      "benchmark": 100100.14
+      "value": 91131.71,
+      "benchmark": 97725.74
     },
     {
       "t": "2026-12-03 19:30",
-      "value": 91147.85,
-      "benchmark": 100100.14
+      "value": 91185.13,
+      "benchmark": 97725.74
     },
     {
       "t": "2026-12-04 04:00",
       "value": 88684.78,
-      "benchmark": 99356.97
+      "benchmark": 97000.2
     },
     {
       "t": "2026-12-04 04:30",
       "value": 88625.08,
-      "benchmark": 99336.63
+      "benchmark": 96980.33
     },
     {
       "t": "2026-12-04 05:00",
       "value": 89034.62,
-      "benchmark": 99578.1
+      "benchmark": 97216.08
     },
     {
       "t": "2026-12-04 05:30",
       "value": 88894.66,
-      "benchmark": 99552.32
+      "benchmark": 97190.91
     },
     {
       "t": "2026-12-04 06:00",
       "value": 89008.45,
-      "benchmark": 99675.77
+      "benchmark": 97311.44
     },
     {
       "t": "2026-12-04 06:30",
-      "value": 89009.43,
-      "benchmark": 99709.69
+      "value": 89010.85,
+      "benchmark": 97344.55
     },
     {
       "t": "2026-12-04 07:00",
-      "value": 89244.29,
-      "benchmark": 99781.59
+      "value": 89244.18,
+      "benchmark": 97414.74
     },
     {
       "t": "2026-12-04 07:30",
       "value": 89240.02,
-      "benchmark": 99780.23
+      "benchmark": 97413.42
     },
     {
       "t": "2026-12-04 08:00",
       "value": 89145.56,
-      "benchmark": 99669.0
+      "benchmark": 97304.83
     },
     {
       "t": "2026-12-04 08:30",
       "value": 88779.49,
-      "benchmark": 99601.16
+      "benchmark": 97238.59
     },
     {
       "t": "2026-12-04 09:00",
-      "value": 89182.13,
-      "benchmark": 99766.96
+      "value": 89181.72,
+      "benchmark": 97400.46
     },
     {
       "t": "2026-12-04 09:30",
       "value": 88929.12,
-      "benchmark": 99352.89
+      "benchmark": 96996.21
     },
     {
       "t": "2026-12-04 10:00",
       "value": 88472.98,
-      "benchmark": 99040.89
+      "benchmark": 96691.61
     },
     {
       "t": "2026-12-04 10:30",
-      "value": 88501.31,
-      "benchmark": 99025.97
+      "value": 88500.17,
+      "benchmark": 96677.04
     },
     {
       "t": "2026-12-04 11:00",
       "value": 89065.4,
-      "benchmark": 99221.32
+      "benchmark": 96867.76
     },
     {
       "t": "2026-12-04 11:30",
       "value": 89273.09,
-      "benchmark": 99333.91
+      "benchmark": 96977.68
     },
     {
       "t": "2026-12-04 12:00",
       "value": 89037.52,
-      "benchmark": 99162.89
+      "benchmark": 96810.71
     },
     {
       "t": "2026-12-04 12:30",
-      "value": 88654.19,
-      "benchmark": 98872.67
+      "value": 88654.33,
+      "benchmark": 96527.38
     },
     {
       "t": "2026-12-04 13:00",
       "value": 88830.18,
-      "benchmark": 98860.46
+      "benchmark": 96515.46
     },
     {
       "t": "2026-12-04 13:30",
       "value": 88790.68,
-      "benchmark": 98830.62
+      "benchmark": 96486.33
     },
     {
       "t": "2026-12-04 14:00",
-      "value": 89055.36,
-      "benchmark": 98945.93
+      "value": 89055.62,
+      "benchmark": 96598.9
     },
     {
       "t": "2026-12-04 14:30",
       "value": 88754.4,
-      "benchmark": 98822.48
+      "benchmark": 96478.38
     },
     {
       "t": "2026-12-04 15:00",
-      "value": 88318.57,
-      "benchmark": 98536.23
+      "value": 88318.49,
+      "benchmark": 96198.92
     },
     {
       "t": "2026-12-04 15:30",
-      "value": 88443.65,
-      "benchmark": 98781.77
+      "value": 88443.85,
+      "benchmark": 96438.64
     },
     {
       "t": "2026-12-04 16:00",
       "value": 88340.99,
-      "benchmark": 98705.81
+      "benchmark": 96364.48
     },
     {
       "t": "2026-12-04 16:30",
       "value": 88369.96,
-      "benchmark": 98719.37
+      "benchmark": 96377.72
     },
     {
       "t": "2026-12-04 17:00",
-      "value": 88268.63,
-      "benchmark": 98784.49
+      "value": 88277.51,
+      "benchmark": 96441.3
     },
     {
       "t": "2026-12-04 17:30",
-      "value": 87934.81,
-      "benchmark": 98601.35
+      "value": 87950.8,
+      "benchmark": 96262.5
     },
     {
       "t": "2026-12-04 18:00",
-      "value": 87712.32,
-      "benchmark": 98408.71
+      "value": 87719.26,
+      "benchmark": 96074.43
     },
     {
       "t": "2026-12-04 18:30",
-      "value": 87628.65,
-      "benchmark": 98235.07
+      "value": 87618.62,
+      "benchmark": 95904.91
     },
     {
       "t": "2026-12-04 19:00",
-      "value": 87623.22,
-      "benchmark": 98235.07
+      "value": 87613.19,
+      "benchmark": 95904.91
     },
     {
       "t": "2026-12-04 19:30",
-      "value": 87628.65,
-      "benchmark": 98235.07
+      "value": 87618.62,
+      "benchmark": 95904.91
     },
     {
       "t": "2026-12-07 04:00",
-      "value": 88370.82,
-      "benchmark": 98954.07
+      "value": 88367.19,
+      "benchmark": 96606.85
     },
     {
       "t": "2026-12-07 04:30",
-      "value": 88141.08,
-      "benchmark": 98860.46
+      "value": 88141.35,
+      "benchmark": 96515.46
     },
     {
       "t": "2026-12-07 05:00",
-      "value": 88036.15,
-      "benchmark": 98803.48
+      "value": 88036.43,
+      "benchmark": 96459.84
     },
     {
       "t": "2026-12-07 05:30",
       "value": 87853.5,
-      "benchmark": 98689.53
+      "benchmark": 96348.59
     },
     {
       "t": "2026-12-07 06:00",
       "value": 87895.83,
-      "benchmark": 98745.15
+      "benchmark": 96402.89
     },
     {
       "t": "2026-12-07 06:30",
-      "value": 87941.36,
-      "benchmark": 98819.76
+      "value": 87945.59,
+      "benchmark": 96475.73
     },
     {
       "t": "2026-12-07 07:00",
       "value": 87421.55,
-      "benchmark": 98475.19
+      "benchmark": 96139.33
     },
     {
       "t": "2026-12-07 07:30",
       "value": 87332.04,
-      "benchmark": 98433.13
+      "benchmark": 96098.27
     },
     {
       "t": "2026-12-07 08:00",
       "value": 87217.74,
-      "benchmark": 98400.58
+      "benchmark": 96066.49
     },
     {
       "t": "2026-12-07 08:30",
       "value": 87004.18,
-      "benchmark": 98312.4
+      "benchmark": 95980.4
     },
     {
       "t": "2026-12-07 09:00",
-      "value": 87128.19,
-      "benchmark": 98382.94
+      "value": 87132.94,
+      "benchmark": 96049.27
     },
     {
       "t": "2026-12-07 09:30",
       "value": 86624.59,
-      "benchmark": 98145.53
+      "benchmark": 95817.49
     },
     {
       "t": "2026-12-07 10:00",
       "value": 86909.2,
-      "benchmark": 98187.59
+      "benchmark": 95858.56
     },
     {
       "t": "2026-12-07 10:30",
       "value": 86521.4,
-      "benchmark": 97886.43
+      "benchmark": 95564.53
     },
     {
       "t": "2026-12-07 11:00",
       "value": 86314.39,
-      "benchmark": 97719.55
+      "benchmark": 95401.62
     },
     {
       "t": "2026-12-07 11:30",
       "value": 86552.34,
-      "benchmark": 97875.57
+      "benchmark": 95553.93
     },
     {
       "t": "2026-12-07 12:00",
-      "value": 86432.71,
-      "benchmark": 97669.37
+      "value": 86432.57,
+      "benchmark": 95352.63
     },
     {
       "t": "2026-12-07 12:30",
       "value": 86329.7,
-      "benchmark": 97559.49
+      "benchmark": 95245.35
     },
     {
       "t": "2026-12-07 13:00",
       "value": 86641.94,
-      "benchmark": 97773.83
+      "benchmark": 95454.6
     },
     {
       "t": "2026-12-07 13:30",
       "value": 86473.93,
-      "benchmark": 97619.85
+      "benchmark": 95304.28
     },
     {
       "t": "2026-12-07 14:00",
       "value": 86518.15,
-      "benchmark": 97620.53
+      "benchmark": 95304.94
     },
     {
       "t": "2026-12-07 14:30",
       "value": 86296.76,
-      "benchmark": 97541.85
+      "benchmark": 95228.13
     },
     {
       "t": "2026-12-07 15:00",
       "value": 86564.84,
-      "benchmark": 97659.88
+      "benchmark": 95343.36
     },
     {
       "t": "2026-12-07 15:30",
-      "value": 86689.47,
-      "benchmark": 97825.38
+      "value": 86689.54,
+      "benchmark": 95504.93
     },
     {
       "t": "2026-12-07 16:00",
       "value": 86644.72,
-      "benchmark": 97800.96
+      "benchmark": 95481.09
     },
     {
       "t": "2026-12-07 16:30",
       "value": 86676.9,
-      "benchmark": 97805.03
+      "benchmark": 95485.07
     },
     {
       "t": "2026-12-07 17:00",
       "value": 86843.09,
-      "benchmark": 97851.15
+      "benchmark": 95530.1
     },
     {
       "t": "2026-12-07 17:30",
-      "value": 86841.61,
-      "benchmark": 97894.57
+      "value": 86845.16,
+      "benchmark": 95572.48
     },
     {
       "t": "2026-12-07 18:00",
       "value": 86751.32,
-      "benchmark": 97807.74
+      "benchmark": 95487.72
     },
     {
       "t": "2026-12-07 18:30",
-      "value": 86460.26,
-      "benchmark": 97612.39
+      "value": 86458.06,
+      "benchmark": 95297.0
     },
     {
       "t": "2026-12-07 19:00",
-      "value": 86472.71,
-      "benchmark": 97612.39
+      "value": 86470.5,
+      "benchmark": 95297.0
     },
     {
       "t": "2026-12-07 19:30",
-      "value": 86486.93,
-      "benchmark": 97612.39
+      "value": 86484.73,
+      "benchmark": 95297.0
     },
     {
       "t": "2026-12-08 04:00",
       "value": 87584.27,
-      "benchmark": 98302.9
+      "benchmark": 95971.13
     },
     {
       "t": "2026-12-08 04:30",
       "value": 87378.39,
-      "benchmark": 98187.59
+      "benchmark": 95858.55
     },
     {
       "t": "2026-12-08 05:00",
       "value": 87300.89,
-      "benchmark": 98110.06
+      "benchmark": 95782.86
     },
     {
       "t": "2026-12-08 05:30",
       "value": 87226.02,
-      "benchmark": 98031.3
+      "benchmark": 95705.97
     },
     {
       "t": "2026-12-08 06:00",
       "value": 87373.22,
-      "benchmark": 98190.3
+      "benchmark": 95861.2
     },
     {
       "t": "2026-12-08 06:30",
       "value": 87416.31,
-      "benchmark": 98283.91
+      "benchmark": 95952.59
     },
     {
       "t": "2026-12-08 07:00",
       "value": 87425.62,
-      "benchmark": 98283.91
+      "benchmark": 95952.59
     },
     {
       "t": "2026-12-08 07:30",
       "value": 87446.69,
-      "benchmark": 98247.28
+      "benchmark": 95916.83
     },
     {
       "t": "2026-12-08 08:00",
       "value": 87239.97,
-      "benchmark": 98165.19
+      "benchmark": 95836.69
     },
     {
       "t": "2026-12-08 08:30",
-      "value": 87103.96,
-      "benchmark": 98019.37
+      "value": 87105.43,
+      "benchmark": 95694.32
     },
     {
       "t": "2026-12-08 09:00",
-      "value": 87172.55,
-      "benchmark": 98065.63
+      "value": 87175.53,
+      "benchmark": 95739.49
     },
     {
       "t": "2026-12-08 09:30",
       "value": 86966.04,
-      "benchmark": 98062.78
+      "benchmark": 95736.7
     },
     {
       "t": "2026-12-08 10:00",
       "value": 86825.48,
-      "benchmark": 98000.39
+      "benchmark": 95675.79
     },
     {
       "t": "2026-12-08 10:30",
-      "value": 86569.3,
-      "benchmark": 97672.08
+      "value": 86569.13,
+      "benchmark": 95355.27
     },
     {
       "t": "2026-12-08 11:00",
       "value": 86624.55,
-      "benchmark": 97714.14
+      "benchmark": 95396.33
     },
     {
       "t": "2026-12-08 11:30",
       "value": 86877.95,
-      "benchmark": 97920.34
+      "benchmark": 95597.64
     },
     {
       "t": "2026-12-08 12:00",
       "value": 86888.02,
-      "benchmark": 97939.33
+      "benchmark": 95616.19
     },
     {
       "t": "2026-12-08 12:30",
       "value": 87239.2,
-      "benchmark": 98161.82
+      "benchmark": 95833.39
     },
     {
       "t": "2026-12-08 13:00",
       "value": 87023.61,
-      "benchmark": 98134.68
+      "benchmark": 95806.9
     },
     {
       "t": "2026-12-08 13:30",
       "value": 87039.26,
-      "benchmark": 98172.67
+      "benchmark": 95843.98
     },
     {
       "t": "2026-12-08 14:00",
       "value": 87122.71,
-      "benchmark": 98258.81
+      "benchmark": 95928.08
     },
     {
       "t": "2026-12-08 14:30",
       "value": 87073.89,
-      "benchmark": 98296.12
+      "benchmark": 95964.51
     },
     {
       "t": "2026-12-08 15:00",
       "value": 87227.19,
-      "benchmark": 98332.74
+      "benchmark": 96000.26
     },
     {
       "t": "2026-12-08 15:30",
-      "value": 87109.65,
-      "benchmark": 98264.91
+      "value": 87109.77,
+      "benchmark": 95934.04
     },
     {
       "t": "2026-12-08 16:00",
       "value": 87008.08,
-      "benchmark": 98138.74
+      "benchmark": 95810.86
     },
     {
       "t": "2026-12-08 16:30",
       "value": 87047.73,
-      "benchmark": 98125.19
+      "benchmark": 95797.63
     },
     {
       "t": "2026-12-08 17:00",
       "value": 87030.93,
-      "benchmark": 98176.71
+      "benchmark": 95847.93
     },
     {
       "t": "2026-12-08 17:30",
       "value": 86998.77,
-      "benchmark": 98146.89
+      "benchmark": 95818.82
     },
     {
       "t": "2026-12-08 18:00",
       "value": 86824.71,
-      "benchmark": 97961.04
+      "benchmark": 95637.38
     },
     {
       "t": "2026-12-08 18:30",
       "value": 86626.63,
-      "benchmark": 97910.84
+      "benchmark": 95588.37
     },
     {
       "t": "2026-12-08 19:00",
       "value": 86624.82,
-      "benchmark": 97910.84
+      "benchmark": 95588.37
     },
     {
       "t": "2026-12-08 19:30",
       "value": 86626.63,
-      "benchmark": 97910.84
+      "benchmark": 95588.37
     },
     {
       "t": "2026-12-09 04:00",
       "value": 86044.79,
-      "benchmark": 97658.52
+      "benchmark": 95342.03
     },
     {
       "t": "2026-12-09 04:30",
       "value": 86070.41,
-      "benchmark": 97670.73
+      "benchmark": 95353.95
     },
     {
       "t": "2026-12-09 05:00",
       "value": 86008.85,
-      "benchmark": 97696.5
+      "benchmark": 95379.11
     },
     {
       "t": "2026-12-09 05:30",
       "value": 86140.72,
-      "benchmark": 97783.32
+      "benchmark": 95463.88
     },
     {
       "t": "2026-12-09 06:00",
       "value": 86147.75,
-      "benchmark": 97845.73
+      "benchmark": 95524.8
     },
     {
       "t": "2026-12-09 06:30",
       "value": 85971.13,
-      "benchmark": 97726.35
+      "benchmark": 95408.25
     },
     {
       "t": "2026-12-09 07:00",
       "value": 85991.85,
-      "benchmark": 97703.29
+      "benchmark": 95385.74
     },
     {
       "t": "2026-12-09 07:30",
-      "value": 86345.96,
-      "benchmark": 97925.77
+      "value": 86346.04,
+      "benchmark": 95602.94
     },
     {
       "t": "2026-12-09 08:00",
-      "value": 86503.3,
-      "benchmark": 98024.8
+      "value": 86503.2,
+      "benchmark": 95699.62
     },
     {
       "t": "2026-12-09 08:30",
       "value": 86619.48,
-      "benchmark": 98087.2
+      "benchmark": 95760.55
     },
     {
       "t": "2026-12-09 09:00",
-      "value": 86542.1,
-      "benchmark": 98195.73
+      "value": 86542.51,
+      "benchmark": 95866.5
     },
     {
       "t": "2026-12-09 09:30",
-      "value": 87637.3,
-      "benchmark": 98618.99
+      "value": 87637.44,
+      "benchmark": 96279.72
     },
     {
       "t": "2026-12-09 10:00",
       "value": 87461.1,
-      "benchmark": 98319.18
+      "benchmark": 95987.02
     },
     {
       "t": "2026-12-09 10:30",
       "value": 87657.46,
-      "benchmark": 98354.45
+      "benchmark": 96021.46
     },
     {
       "t": "2026-12-09 11:00",
-      "value": 87502.48,
-      "benchmark": 98263.56
+      "value": 87502.83,
+      "benchmark": 95932.72
     },
     {
       "t": "2026-12-09 11:30",
       "value": 87194.65,
-      "benchmark": 98031.58
+      "benchmark": 95706.25
     },
     {
       "t": "2026-12-09 12:00",
       "value": 87300.27,
-      "benchmark": 98099.41
+      "benchmark": 95772.47
     },
     {
       "t": "2026-12-09 12:30",
       "value": 87206.52,
-      "benchmark": 97977.32
+      "benchmark": 95653.27
     },
     {
       "t": "2026-12-09 13:00",
       "value": 87414.25,
-      "benchmark": 98093.99
+      "benchmark": 95767.17
     },
     {
       "t": "2026-12-09 13:30",
       "value": 87554.33,
-      "benchmark": 98135.73
+      "benchmark": 95807.92
     },
     {
       "t": "2026-12-09 14:00",
       "value": 86683.54,
-      "benchmark": 97312.59
+      "benchmark": 95004.31
     },
     {
       "t": "2026-12-09 14:30",
       "value": 87370.34,
-      "benchmark": 97849.79
+      "benchmark": 95528.77
     },
     {
       "t": "2026-12-09 15:00",
       "value": 86332.56,
-      "benchmark": 97167.43
+      "benchmark": 94862.59
     },
     {
       "t": "2026-12-09 15:30",
-      "value": 88062.24,
-      "benchmark": 98302.9
+      "value": 88060.99,
+      "benchmark": 95971.13
     },
     {
       "t": "2026-12-09 16:00",
       "value": 87973.05,
-      "benchmark": 98271.7
+      "benchmark": 95940.67
     },
     {
       "t": "2026-12-09 16:30",
       "value": 88137.77,
-      "benchmark": 98427.71
+      "benchmark": 96092.97
     },
     {
       "t": "2026-12-09 17:00",
       "value": 88392.85,
-      "benchmark": 98441.27
+      "benchmark": 96106.22
     },
     {
       "t": "2026-12-09 17:30",
-      "value": 88673.52,
-      "benchmark": 98533.52
+      "value": 88664.25,
+      "benchmark": 96196.28
     },
     {
       "t": "2026-12-09 18:00",
-      "value": 88442.8,
-      "benchmark": 98530.81
+      "value": 88438.3,
+      "benchmark": 96193.63
     },
     {
       "t": "2026-12-09 18:30",
-      "value": 88558.18,
-      "benchmark": 98728.87
+      "value": 88555.72,
+      "benchmark": 96386.99
     },
     {
       "t": "2026-12-09 19:00",
-      "value": 88554.56,
-      "benchmark": 98728.87
+      "value": 88552.1,
+      "benchmark": 96386.99
     },
     {
       "t": "2026-12-09 19:30",
-      "value": 88546.24,
-      "benchmark": 98728.87
+      "value": 88544.9,
+      "benchmark": 96386.99
     },
     {
       "t": "2026-12-10 04:00",
-      "value": 86897.41,
-      "benchmark": 97615.11
+      "value": 86894.67,
+      "benchmark": 95299.65
     },
     {
       "t": "2026-12-10 04:30",
-      "value": 86836.93,
-      "benchmark": 97581.19
+      "value": 86834.78,
+      "benchmark": 95266.54
     },
     {
       "t": "2026-12-10 05:00",
-      "value": 87025.02,
-      "benchmark": 97674.8
+      "value": 87022.37,
+      "benchmark": 95357.92
     },
     {
       "t": "2026-12-10 05:30",
-      "value": 87095.5,
-      "benchmark": 97695.15
+      "value": 87093.34,
+      "benchmark": 95377.79
     },
     {
       "t": "2026-12-10 06:00",
-      "value": 87435.63,
-      "benchmark": 97883.71
+      "value": 87436.14,
+      "benchmark": 95561.88
     },
     {
       "t": "2026-12-10 06:30",
-      "value": 87269.43,
-      "benchmark": 97761.62
+      "value": 87266.97,
+      "benchmark": 95444.01
     },
     {
       "t": "2026-12-10 07:00",
-      "value": 87122.46,
-      "benchmark": 97713.66
+      "value": 87126.84,
+      "benchmark": 95395.87
     },
     {
       "t": "2026-12-10 07:30",
-      "value": 87201.34,
-      "benchmark": 97788.62
+      "value": 87200.87,
+      "benchmark": 95469.04
     },
     {
       "t": "2026-12-10 08:00",
-      "value": 87490.32,
-      "benchmark": 97891.85
+      "value": 87490.1,
+      "benchmark": 95569.83
     },
     {
       "t": "2026-12-10 08:30",
-      "value": 86863.92,
-      "benchmark": 97338.02
+      "value": 86863.53,
+      "benchmark": 95029.14
     },
     {
       "t": "2026-12-10 09:00",
-      "value": 86797.58,
-      "benchmark": 97312.59
+      "value": 86797.65,
+      "benchmark": 95004.3
     },
     {
       "t": "2026-12-10 09:30",
-      "value": 88168.7,
-      "benchmark": 97944.76
+      "value": 88167.04,
+      "benchmark": 95621.48
     },
     {
       "t": "2026-12-10 10:00",
       "value": 86699.5,
-      "benchmark": 96938.17
+      "benchmark": 94638.77
     },
     {
       "t": "2026-12-10 10:30",
       "value": 86158.81,
-      "benchmark": 96539.33
+      "benchmark": 94249.39
     },
     {
       "t": "2026-12-10 11:00",
       "value": 86351.23,
-      "benchmark": 96569.17
+      "benchmark": 94278.52
     },
     {
       "t": "2026-12-10 11:30",
       "value": 86034.95,
-      "benchmark": 96407.73
+      "benchmark": 94120.92
     },
     {
       "t": "2026-12-10 12:00",
       "value": 85980.33,
-      "benchmark": 96211.03
+      "benchmark": 93928.88
     },
     {
       "t": "2026-12-10 12:30",
       "value": 85660.81,
-      "benchmark": 95957.0
+      "benchmark": 93680.87
     },
     {
       "t": "2026-12-10 13:00",
       "value": 85300.08,
-      "benchmark": 95747.07
+      "benchmark": 93475.93
     },
     {
       "t": "2026-12-10 13:30",
       "value": 85292.8,
-      "benchmark": 95810.84
+      "benchmark": 93536.85
     },
     {
       "t": "2026-12-10 14:00",
       "value": 85368.5,
-      "benchmark": 95869.17
+      "benchmark": 93595.13
     },
     {
       "t": "2026-12-10 14:30",
       "value": 85242.58,
-      "benchmark": 95691.46
+      "benchmark": 93421.63
     },
     {
       "t": "2026-12-10 15:00",
       "value": 85227.61,
-      "benchmark": 95592.43
+      "benchmark": 93323.62
     },
     {
       "t": "2026-12-10 15:30",
-      "value": 84782.86,
-      "benchmark": 95425.56
+      "value": 84781.84,
+      "benchmark": 93162.04
     },
     {
       "t": "2026-12-10 16:00",
       "value": 84675.77,
-      "benchmark": 95327.89
+      "benchmark": 93066.68
     },
     {
       "t": "2026-12-10 16:30",
       "value": 84603.59,
-      "benchmark": 95300.76
+      "benchmark": 93040.2
     },
     {
       "t": "2026-12-10 17:00",
       "value": 84690.0,
-      "benchmark": 95420.14
+      "benchmark": 93156.74
     },
     {
       "t": "2026-12-10 17:30",
       "value": 84485.57,
-      "benchmark": 95227.5
+      "benchmark": 92968.68
     },
     {
       "t": "2026-12-10 18:00",
       "value": 84541.8,
-      "benchmark": 95287.19
+      "benchmark": 93026.95
     },
     {
       "t": "2026-12-10 18:30",
       "value": 84294.54,
-      "benchmark": 95181.39
+      "benchmark": 92923.66
     },
     {
       "t": "2026-12-10 19:00",
       "value": 84292.8,
-      "benchmark": 95181.39
+      "benchmark": 92923.66
     },
     {
       "t": "2026-12-11 04:00",
-      "value": 83968.05,
-      "benchmark": 94846.3
+      "value": 83969.02,
+      "benchmark": 92596.52
     },
     {
       "t": "2026-12-11 04:30",
       "value": 84507.44,
-      "benchmark": 95061.94
+      "benchmark": 92807.05
     },
     {
       "t": "2026-12-11 05:00",
-      "value": 85005.75,
-      "benchmark": 95453.62
+      "value": 85005.18,
+      "benchmark": 93189.43
     },
     {
       "t": "2026-12-11 05:30",
-      "value": 85005.3,
-      "benchmark": 95490.68
+      "value": 85004.99,
+      "benchmark": 93225.61
     },
     {
       "t": "2026-12-11 06:00",
       "value": 85065.01,
-      "benchmark": 95516.08
+      "benchmark": 93250.41
     },
     {
       "t": "2026-12-11 06:30",
-      "value": 85482.22,
-      "benchmark": 95854.25
+      "value": 85481.88,
+      "benchmark": 93580.56
     },
     {
       "t": "2026-12-11 07:00",
       "value": 85261.73,
-      "benchmark": 95639.91
+      "benchmark": 93371.3
     },
     {
       "t": "2026-12-11 07:30",
       "value": 85096.5,
-      "benchmark": 95479.83
+      "benchmark": 93215.02
     },
     {
       "t": "2026-12-11 08:00",
       "value": 85259.04,
-      "benchmark": 95551.73
+      "benchmark": 93285.21
     },
     {
       "t": "2026-12-11 08:30",
       "value": 85067.04,
-      "benchmark": 95428.28
+      "benchmark": 93164.69
     },
     {
       "t": "2026-12-11 09:00",
       "value": 85015.52,
-      "benchmark": 95424.21
+      "benchmark": 93160.72
     },
     {
       "t": "2026-12-11 09:30",
       "value": 84731.68,
-      "benchmark": 95287.19
+      "benchmark": 93026.96
     },
     {
       "t": "2026-12-11 10:00",
       "value": 85525.81,
-      "benchmark": 95684.68
+      "benchmark": 93415.01
     },
     {
       "t": "2026-12-11 10:30",
       "value": 85895.65,
-      "benchmark": 96041.46
+      "benchmark": 93763.33
     },
     {
       "t": "2026-12-11 11:00",
       "value": 86536.64,
-      "benchmark": 96316.84
+      "benchmark": 94032.18
     },
     {
       "t": "2026-12-11 11:30",
       "value": 86444.29,
-      "benchmark": 96224.6
+      "benchmark": 93942.12
     },
     {
       "t": "2026-12-11 12:00",
       "value": 86412.0,
-      "benchmark": 96141.17
+      "benchmark": 93860.67
     },
     {
       "t": "2026-12-11 12:30",
-      "value": 86618.58,
-      "benchmark": 96280.21
+      "value": 86618.62,
+      "benchmark": 93996.42
     },
     {
       "t": "2026-12-11 13:00",
       "value": 86535.97,
-      "benchmark": 96238.16
+      "benchmark": 93955.36
     },
     {
       "t": "2026-12-11 13:30",
       "value": 86523.11,
-      "benchmark": 96234.09
+      "benchmark": 93951.39
     },
     {
       "t": "2026-12-11 14:00",
       "value": 86333.91,
-      "benchmark": 96060.44
+      "benchmark": 93781.86
     },
     {
       "t": "2026-12-11 14:30",
       "value": 86202.55,
-      "benchmark": 95951.92
+      "benchmark": 93675.91
     },
     {
       "t": "2026-12-11 15:00",
       "value": 85921.49,
-      "benchmark": 95706.38
+      "benchmark": 93436.19
     },
     {
       "t": "2026-12-11 15:30",
-      "value": 86095.87,
-      "benchmark": 95690.1
+      "value": 86094.91,
+      "benchmark": 93420.3
     },
     {
       "t": "2026-12-11 16:00",
       "value": 86236.97,
-      "benchmark": 95911.22
+      "benchmark": 93636.18
     },
     {
       "t": "2026-12-11 16:30",
       "value": 86223.16,
-      "benchmark": 95888.16
+      "benchmark": 93613.67
     },
     {
       "t": "2026-12-11 17:00",
       "value": 86237.18,
-      "benchmark": 95903.34
+      "benchmark": 93628.49
     },
     {
       "t": "2026-12-11 17:30",
       "value": 86299.76,
-      "benchmark": 96004.83
+      "benchmark": 93727.57
     },
     {
       "t": "2026-12-11 18:00",
       "value": 86361.1,
-      "benchmark": 95998.05
+      "benchmark": 93720.95
     },
     {
       "t": "2026-12-11 18:30",
       "value": 86251.0,
-      "benchmark": 95979.05
+      "benchmark": 93702.4
     },
     {
       "t": "2026-12-11 19:00",
       "value": 86238.92,
-      "benchmark": 95979.05
+      "benchmark": 93702.4
     },
     {
       "t": "2026-12-11 19:30",
       "value": 86238.92,
-      "benchmark": 95979.05
+      "benchmark": 93702.4
     },
     {
       "t": "2026-12-14 04:00",
-      "value": 86463.56,
-      "benchmark": 96301.92
+      "value": 86461.65,
+      "benchmark": 94017.61
     },
     {
       "t": "2026-12-14 04:30",
       "value": 86391.87,
-      "benchmark": 96230.02
+      "benchmark": 93947.42
     },
     {
       "t": "2026-12-14 05:00",
       "value": 85908.26,
-      "benchmark": 95794.56
+      "benchmark": 93522.28
     },
     {
       "t": "2026-12-14 05:30",
-      "value": 86039.74,
-      "benchmark": 95930.22
+      "value": 86040.4,
+      "benchmark": 93654.72
     },
     {
       "t": "2026-12-14 06:00",
       "value": 86194.38,
-      "benchmark": 96019.75
+      "benchmark": 93742.14
     },
     {
       "t": "2026-12-14 06:30",
       "value": 86250.25,
-      "benchmark": 96030.6
+      "benchmark": 93752.73
     },
     {
       "t": "2026-12-14 07:00",
-      "value": 86191.64,
-      "benchmark": 95934.29
+      "value": 86191.47,
+      "benchmark": 93658.7
     },
     {
       "t": "2026-12-14 07:30",
       "value": 86188.95,
-      "benchmark": 95968.2
+      "benchmark": 93691.81
     },
     {
       "t": "2026-12-14 08:00",
-      "value": 86048.6,
-      "benchmark": 95842.04
+      "value": 86048.45,
+      "benchmark": 93568.64
     },
     {
       "t": "2026-12-14 08:30",
       "value": 86171.07,
-      "benchmark": 96002.12
+      "benchmark": 93724.92
     },
     {
       "t": "2026-12-14 09:00",
-      "value": 86178.0,
-      "benchmark": 96029.25
+      "value": 86176.75,
+      "benchmark": 93751.41
     },
     {
       "t": "2026-12-14 09:30",
       "value": 87118.79,
-      "benchmark": 96223.24
+      "benchmark": 93940.8
     },
     {
       "t": "2026-12-14 10:00",
       "value": 87332.1,
-      "benchmark": 96339.9
+      "benchmark": 94054.69
     },
     {
       "t": "2026-12-14 10:30",
       "value": 86944.1,
-      "benchmark": 96083.51
+      "benchmark": 93804.39
     },
     {
       "t": "2026-12-14 11:00",
       "value": 86840.47,
-      "benchmark": 95969.56
+      "benchmark": 93693.13
     },
     {
       "t": "2026-12-14 11:30",
       "value": 86036.26,
-      "benchmark": 95428.28
+      "benchmark": 93164.69
     },
     {
       "t": "2026-12-14 12:00",
-      "value": 85297.78,
-      "benchmark": 94952.11
+      "value": 85297.25,
+      "benchmark": 92699.82
     },
     {
       "t": "2026-12-14 12:30",
       "value": 85436.16,
-      "benchmark": 95043.0
+      "benchmark": 92788.55
     },
     {
       "t": "2026-12-14 13:00",
       "value": 85689.43,
-      "benchmark": 95223.43
+      "benchmark": 92960.73
     },
     {
       "t": "2026-12-14 13:30",
       "value": 85822.23,
-      "benchmark": 95369.94
+      "benchmark": 93107.74
     },
     {
       "t": "2026-12-14 14:00",
       "value": 85596.89,
-      "benchmark": 95203.09
+      "benchmark": 92944.84
     },
     {
       "t": "2026-12-14 14:30",
       "value": 85699.27,
-      "benchmark": 95247.85
+      "benchmark": 92988.54
     },
     {
       "t": "2026-12-14 15:00",
       "value": 85539.83,
-      "benchmark": 95066.75
+      "benchmark": 92811.74
     },
     {
       "t": "2026-12-14 15:30",
-      "value": 84783.57,
-      "benchmark": 94607.54
+      "value": 84783.38,
+      "benchmark": 92363.42
     },
     {
       "t": "2026-12-14 16:00",
       "value": 85179.8,
-      "benchmark": 94903.27
+      "benchmark": 92652.14
     },
     {
       "t": "2026-12-14 16:30",
       "value": 85250.76,
-      "benchmark": 94961.61
+      "benchmark": 92709.09
     },
     {
       "t": "2026-12-14 17:00",
       "value": 85141.56,
-      "benchmark": 94878.86
+      "benchmark": 92628.3
     },
     {
       "t": "2026-12-14 17:30",
       "value": 84988.96,
-      "benchmark": 94832.73
+      "benchmark": 92583.27
     },
     {
       "t": "2026-12-14 18:00",
       "value": 85284.48,
-      "benchmark": 95011.8
+      "benchmark": 92758.1
     },
     {
       "t": "2026-12-14 18:30",
       "value": 85338.58,
-      "benchmark": 95007.73
+      "benchmark": 92754.12
     },
     {
       "t": "2026-12-14 19:00",
       "value": 85330.57,
-      "benchmark": 95007.73
+      "benchmark": 92754.12
     },
     {
       "t": "2026-12-15 04:00",
       "value": 85490.8,
-      "benchmark": 95249.21
+      "benchmark": 92989.87
     },
     {
       "t": "2026-12-15 04:30",
       "value": 85480.67,
-      "benchmark": 95277.68
+      "benchmark": 93017.67
     },
     {
       "t": "2026-12-15 05:00",
       "value": 85400.86,
-      "benchmark": 95094.55
+      "benchmark": 92838.88
     },
     {
       "t": "2026-12-15 05:30",
-      "value": 85346.07,
-      "benchmark": 95115.58
+      "value": 85345.77,
+      "benchmark": 92859.41
     },
     {
       "t": "2026-12-15 06:00",
       "value": 85332.26,
-      "benchmark": 95071.49
+      "benchmark": 92816.37
     },
     {
       "t": "2026-12-15 06:30",
       "value": 85391.18,
-      "benchmark": 95080.99
+      "benchmark": 92825.64
     },
     {
       "t": "2026-12-15 07:00",
       "value": 85641.96,
-      "benchmark": 95348.24
+      "benchmark": 93086.55
     },
     {
       "t": "2026-12-15 07:30",
       "value": 85841.64,
-      "benchmark": 95407.93
+      "benchmark": 93144.82
     },
     {
       "t": "2026-12-15 08:00",
       "value": 85862.82,
-      "benchmark": 95463.55
+      "benchmark": 93199.13
     },
     {
       "t": "2026-12-15 08:30",
       "value": 85684.49,
-      "benchmark": 95241.07
+      "benchmark": 92981.92
     },
     {
       "t": "2026-12-15 09:00",
       "value": 85613.83,
-      "benchmark": 95197.66
+      "benchmark": 92939.54
     },
     {
       "t": "2026-12-15 09:30",
-      "value": 85105.87,
-      "benchmark": 94651.63
+      "value": 85105.84,
+      "benchmark": 92405.14
     },
     {
       "t": "2026-12-15 10:00",
       "value": 85175.71,
-      "benchmark": 94348.43
+      "benchmark": 92110.45
     },
     {
       "t": "2026-12-15 10:30",
       "value": 84925.72,
-      "benchmark": 94083.9
+      "benchmark": 91852.2
     },
     {
       "t": "2026-12-15 11:00",
       "value": 85414.93,
-      "benchmark": 94363.35
+      "benchmark": 92125.03
     },
     {
       "t": "2026-12-15 11:30",
-      "value": 85375.16,
-      "benchmark": 94239.9
+      "value": 85375.23,
+      "benchmark": 92004.5
     },
     {
       "t": "2026-12-15 12:00",
       "value": 85152.04,
-      "benchmark": 94006.57
+      "benchmark": 91776.71
     },
     {
       "t": "2026-12-15 12:30",
       "value": 85066.01,
-      "benchmark": 93924.49
+      "benchmark": 91696.57
     },
     {
       "t": "2026-12-15 13:00",
-      "value": 85072.13,
-      "benchmark": 93984.88
+      "value": 85072.22,
+      "benchmark": 91755.54
     },
     {
       "t": "2026-12-15 13:30",
       "value": 84750.8,
-      "benchmark": 93826.14
+      "benchmark": 91600.56
     },
     {
       "t": "2026-12-15 14:00",
       "value": 85126.66,
-      "benchmark": 94111.02
+      "benchmark": 91878.68
     },
     {
       "t": "2026-12-15 14:30",
       "value": 84951.36,
-      "benchmark": 94041.16
+      "benchmark": 91810.48
     },
     {
       "t": "2026-12-15 15:00",
       "value": 84793.03,
-      "benchmark": 93910.25
+      "benchmark": 91682.67
     },
     {
       "t": "2026-12-15 15:30",
-      "value": 84102.25,
-      "benchmark": 93405.6
+      "value": 84102.32,
+      "benchmark": 91189.99
     },
     {
       "t": "2026-12-15 16:00",
-      "value": 84286.46,
-      "benchmark": 93553.14
+      "value": 84286.58,
+      "benchmark": 91334.03
     },
     {
       "t": "2026-12-15 16:30",
       "value": 84261.78,
-      "benchmark": 93493.77
+      "benchmark": 91276.07
     },
     {
       "t": "2026-12-15 17:00",
       "value": 84274.14,
-      "benchmark": 93493.96
+      "benchmark": 91276.26
     },
     {
       "t": "2026-12-15 17:30",
       "value": 84248.54,
-      "benchmark": 93503.27
+      "benchmark": 91285.35
     },
     {
       "t": "2026-12-15 18:00",
       "value": 84229.74,
-      "benchmark": 93392.03
+      "benchmark": 91176.74
     },
     {
       "t": "2026-12-15 18:30",
       "value": 83933.4,
-      "benchmark": 93291.64
+      "benchmark": 91078.74
     },
     {
       "t": "2026-12-15 19:00",
       "value": 83910.82,
-      "benchmark": 93291.64
+      "benchmark": 91078.74
     },
     {
       "t": "2026-12-15 19:30",
       "value": 83922.47,
-      "benchmark": 93291.64
+      "benchmark": 91078.74
     },
     {
       "t": "2026-12-16 04:00",
       "value": 85435.91,
-      "benchmark": 94158.5
+      "benchmark": 91925.04
     },
     {
       "t": "2026-12-16 04:30",
       "value": 85371.51,
-      "benchmark": 94073.04
+      "benchmark": 91841.6
     },
     {
       "t": "2026-12-16 05:00",
       "value": 85170.36,
-      "benchmark": 93876.33
+      "benchmark": 91649.56
     },
     {
       "t": "2026-12-16 05:30",
       "value": 85200.95,
-      "benchmark": 93876.33
+      "benchmark": 91649.56
     },
     {
       "t": "2026-12-16 06:00",
       "value": 85370.42,
-      "benchmark": 93959.09
+      "benchmark": 91730.35
     },
     {
       "t": "2026-12-16 06:30",
-      "value": 85387.19,
-      "benchmark": 93938.74
+      "value": 85386.91,
+      "benchmark": 91710.48
     },
     {
       "t": "2026-12-16 07:00",
-      "value": 85460.96,
-      "benchmark": 93991.64
+      "value": 85460.88,
+      "benchmark": 91762.13
     },
     {
       "t": "2026-12-16 07:30",
-      "value": 85770.38,
-      "benchmark": 94069.66
+      "value": 85770.3,
+      "benchmark": 91838.3
     },
     {
       "t": "2026-12-16 08:00",
       "value": 85937.55,
-      "benchmark": 94040.48
+      "benchmark": 91809.81
     },
     {
       "t": "2026-12-16 08:30",
       "value": 85999.61,
-      "benchmark": 94040.48
+      "benchmark": 91809.81
     },
     {
       "t": "2026-12-16 09:00",
-      "value": 86122.41,
-      "benchmark": 93957.73
+      "value": 86122.65,
+      "benchmark": 91729.02
     },
     {
       "t": "2026-12-16 09:30",
-      "value": 85751.22,
-      "benchmark": 93497.85
+      "value": 85751.0,
+      "benchmark": 91280.05
     },
     {
       "t": "2026-12-16 10:00",
       "value": 86022.69,
-      "benchmark": 93741.35
+      "benchmark": 91517.78
     },
     {
       "t": "2026-12-16 10:30",
-      "value": 85812.27,
-      "benchmark": 93618.58
+      "value": 85812.2,
+      "benchmark": 91397.92
     },
     {
       "t": "2026-12-16 11:00",
       "value": 85317.03,
-      "benchmark": 93428.66
+      "benchmark": 91212.5
     },
     {
       "t": "2026-12-16 11:30",
       "value": 85930.86,
-      "benchmark": 93907.53
+      "benchmark": 91680.02
     },
     {
       "t": "2026-12-16 12:00",
       "value": 85727.11,
-      "benchmark": 93869.62
+      "benchmark": 91643.0
     },
     {
       "t": "2026-12-16 12:30",
       "value": 86015.06,
-      "benchmark": 94090.69
+      "benchmark": 91858.83
     },
     {
       "t": "2026-12-16 13:00",
       "value": 85928.61,
-      "benchmark": 93986.22
+      "benchmark": 91756.84
     },
     {
       "t": "2026-12-16 13:30",
       "value": 86831.66,
-      "benchmark": 94618.39
+      "benchmark": 92373.02
     },
     {
       "t": "2026-12-16 14:00",
       "value": 86932.65,
-      "benchmark": 94611.6
+      "benchmark": 92367.39
     },
     {
       "t": "2026-12-16 14:30",
       "value": 87030.47,
-      "benchmark": 94646.88
+      "benchmark": 92401.83
     },
     {
       "t": "2026-12-16 15:00",
       "value": 87310.27,
-      "benchmark": 94705.21
+      "benchmark": 92458.78
     },
     {
       "t": "2026-12-16 15:30",
-      "value": 86890.45,
-      "benchmark": 94431.18
+      "value": 86889.56,
+      "benchmark": 92191.25
     },
     {
       "t": "2026-12-16 16:00",
       "value": 87081.35,
-      "benchmark": 94561.41
+      "benchmark": 92318.39
     },
     {
       "t": "2026-12-16 16:30",
       "value": 87106.31,
-      "benchmark": 94551.92
+      "benchmark": 92309.12
     },
     {
       "t": "2026-12-16 17:00",
       "value": 87212.85,
-      "benchmark": 94587.19
+      "benchmark": 92343.55
     },
     {
       "t": "2026-12-16 17:30",
       "value": 87224.47,
-      "benchmark": 94562.77
+      "benchmark": 92319.71
     },
     {
       "t": "2026-12-16 18:00",
       "value": 87307.65,
-      "benchmark": 94682.15
+      "benchmark": 92436.26
     },
     {
       "t": "2026-12-16 18:30",
-      "value": 87275.94,
-      "benchmark": 94649.59
+      "value": 87275.92,
+      "benchmark": 92404.48
     },
     {
       "t": "2026-12-16 19:00",
-      "value": 87264.91,
-      "benchmark": 94649.59
+      "value": 87264.88,
+      "benchmark": 92404.48
     },
     {
       "t": "2026-12-16 19:30",
-      "value": 87284.09,
-      "benchmark": 94649.59
+      "value": 87284.06,
+      "benchmark": 92404.48
     },
     {
       "t": "2026-12-17 04:00",
-      "value": 88660.77,
-      "benchmark": 95455.41
+      "value": 88661.25,
+      "benchmark": 93191.18
     },
     {
       "t": "2026-12-17 04:30",
       "value": 88804.79,
-      "benchmark": 95599.21
+      "benchmark": 93331.57
     },
     {
       "t": "2026-12-17 05:00",
-      "value": 88766.54,
-      "benchmark": 95582.97
+      "value": 88766.26,
+      "benchmark": 93315.71
     },
     {
       "t": "2026-12-17 05:30",
-      "value": 88857.35,
-      "benchmark": 95637.19
+      "value": 88858.58,
+      "benchmark": 93368.65
     },
     {
       "t": "2026-12-17 06:00",
       "value": 88730.98,
-      "benchmark": 95534.09
+      "benchmark": 93268.0
     },
     {
       "t": "2026-12-17 06:30",
       "value": 88710.22,
-      "benchmark": 95664.32
+      "benchmark": 93395.14
     },
     {
       "t": "2026-12-17 07:00",
-      "value": 88879.75,
-      "benchmark": 95658.9
+      "value": 88880.04,
+      "benchmark": 93389.84
     },
     {
       "t": "2026-12-17 07:30",
-      "value": 88850.64,
-      "benchmark": 95630.41
+      "value": 88850.43,
+      "benchmark": 93362.03
     },
     {
       "t": "2026-12-17 08:00",
       "value": 88700.38,
-      "benchmark": 95570.72
+      "benchmark": 93303.75
     },
     {
       "t": "2026-12-17 08:30",
       "value": 88584.48,
-      "benchmark": 95544.94
+      "benchmark": 93278.59
     },
     {
       "t": "2026-12-17 09:00",
-      "value": 88833.49,
-      "benchmark": 95539.52
+      "value": 88837.48,
+      "benchmark": 93273.29
     },
     {
       "t": "2026-12-17 09:30",
       "value": 89923.3,
-      "benchmark": 96429.44
+      "benchmark": 94142.11
     },
     {
       "t": "2026-12-17 10:00",
       "value": 90057.99,
-      "benchmark": 96575.96
+      "benchmark": 94285.15
     },
     {
       "t": "2026-12-17 10:30",
       "value": 90132.76,
-      "benchmark": 96615.3
+      "benchmark": 94323.56
     },
     {
       "t": "2026-12-17 11:00",
       "value": 90508.98,
-      "benchmark": 96921.89
+      "benchmark": 94622.87
     },
     {
       "t": "2026-12-17 11:30",
       "value": 90650.43,
-      "benchmark": 97084.68
+      "benchmark": 94781.81
     },
     {
       "t": "2026-12-17 12:00",
       "value": 90630.25,
-      "benchmark": 97053.47
+      "benchmark": 94751.34
     },
     {
       "t": "2026-12-17 12:30",
-      "value": 90873.53,
-      "benchmark": 97220.34
+      "value": 90873.7,
+      "benchmark": 94914.25
     },
     {
       "t": "2026-12-17 13:00",
       "value": 90967.78,
-      "benchmark": 97358.71
+      "benchmark": 95049.33
     },
     {
       "t": "2026-12-17 13:30",
       "value": 90934.93,
-      "benchmark": 97280.03
+      "benchmark": 94972.52
     },
     {
       "t": "2026-12-17 14:00",
       "value": 90724.45,
-      "benchmark": 97163.36
+      "benchmark": 94858.62
     },
     {
       "t": "2026-12-17 14:30",
       "value": 91073.58,
-      "benchmark": 97426.54
+      "benchmark": 95115.55
     },
     {
       "t": "2026-12-17 15:00",
       "value": 91197.54,
-      "benchmark": 97481.48
+      "benchmark": 95169.2
     },
     {
       "t": "2026-12-17 15:30",
-      "value": 91418.3,
-      "benchmark": 97551.35
+      "value": 91418.65,
+      "benchmark": 95237.41
     },
     {
       "t": "2026-12-17 16:00",
       "value": 90724.87,
-      "benchmark": 97433.32
+      "benchmark": 95122.18
     },
     {
       "t": "2026-12-17 16:30",
       "value": 90500.04,
-      "benchmark": 97293.59
+      "benchmark": 94985.76
     },
     {
       "t": "2026-12-17 17:00",
       "value": 90495.48,
-      "benchmark": 97294.65
+      "benchmark": 94986.8
     },
     {
       "t": "2026-12-17 17:30",
-      "value": 90596.69,
-      "benchmark": 97308.52
+      "value": 90590.97,
+      "benchmark": 95000.33
     },
     {
       "t": "2026-12-17 18:00",
       "value": 90147.86,
-      "benchmark": 97086.04
+      "benchmark": 94783.13
     },
     {
       "t": "2026-12-17 18:30",
-      "value": 90154.63,
-      "benchmark": 97042.62
+      "value": 90152.63,
+      "benchmark": 94740.75
     },
     {
       "t": "2026-12-17 19:00",
-      "value": 90163.69,
-      "benchmark": 97042.62
+      "value": 90161.69,
+      "benchmark": 94740.75
     },
     {
       "t": "2026-12-17 19:30",
-      "value": 90179.96,
-      "benchmark": 97042.62
+      "value": 90177.96,
+      "benchmark": 94740.75
     },
     {
       "t": "2026-12-18 04:00",
-      "value": 90808.02,
-      "benchmark": 97042.62
+      "value": 90805.47,
+      "benchmark": 94740.75
     },
     {
       "t": "2026-12-18 04:30",
-      "value": 90799.11,
-      "benchmark": 97012.78
+      "value": 90796.94,
+      "benchmark": 94711.61
     },
     {
       "t": "2026-12-18 05:00",
       "value": 90776.08,
-      "benchmark": 96942.24
+      "benchmark": 94642.74
     },
     {
       "t": "2026-12-18 05:30",
       "value": 90714.62,
-      "benchmark": 96947.66
+      "benchmark": 94648.04
     },
     {
       "t": "2026-12-18 06:00",
-      "value": 90743.18,
-      "benchmark": 96978.86
+      "value": 90744.0,
+      "benchmark": 94678.5
     },
     {
       "t": "2026-12-18 06:30",
-      "value": 90966.14,
-      "benchmark": 97099.6
+      "value": 90965.54,
+      "benchmark": 94796.37
     },
     {
       "t": "2026-12-18 07:00",
       "value": 91034.02,
-      "benchmark": 97122.66
+      "benchmark": 94818.89
     },
     {
       "t": "2026-12-18 07:30",
       "value": 90750.64,
-      "benchmark": 96970.72
+      "benchmark": 94670.55
     },
     {
       "t": "2026-12-18 08:00",
       "value": 90617.19,
-      "benchmark": 96928.67
+      "benchmark": 94629.49
     },
     {
       "t": "2026-12-18 08:30",
-      "value": 90614.13,
-      "benchmark": 97045.46
+      "value": 90614.82,
+      "benchmark": 94743.51
     },
     {
       "t": "2026-12-18 09:00",
-      "value": 90996.04,
-      "benchmark": 97015.49
+      "value": 91001.03,
+      "benchmark": 94714.26
     },
     {
       "t": "2026-12-18 09:30",
-      "value": 91039.25,
-      "benchmark": 97416.36
+      "value": 91038.66,
+      "benchmark": 95105.62
     },
     {
       "t": "2026-12-18 10:00",
       "value": 91333.13,
-      "benchmark": 97891.85
+      "benchmark": 95569.83
     },
     {
       "t": "2026-12-18 10:30",
-      "value": 91783.38,
-      "benchmark": 98298.83
+      "value": 91783.52,
+      "benchmark": 95967.15
     },
     {
       "t": "2026-12-18 11:00",
-      "value": 91958.8,
-      "benchmark": 98505.03
+      "value": 91958.7,
+      "benchmark": 96168.47
     },
     {
       "t": "2026-12-18 11:30",
       "value": 92307.37,
-      "benchmark": 98669.86
+      "benchmark": 96329.39
     },
     {
       "t": "2026-12-18 12:00",
       "value": 92449.47,
-      "benchmark": 98757.36
+      "benchmark": 96414.8
     },
     {
       "t": "2026-12-18 12:30",
       "value": 92152.61,
-      "benchmark": 98448.06
+      "benchmark": 96112.84
     },
     {
       "t": "2026-12-18 13:00",
       "value": 92405.73,
-      "benchmark": 98521.31
+      "benchmark": 96184.36
     },
     {
       "t": "2026-12-18 13:30",
       "value": 92563.03,
-      "benchmark": 98597.28
+      "benchmark": 96258.52
     },
     {
       "t": "2026-12-18 14:00",
       "value": 92418.8,
-      "benchmark": 98507.75
+      "benchmark": 96171.12
     },
     {
       "t": "2026-12-18 14:30",
       "value": 92548.21,
-      "benchmark": 98674.61
+      "benchmark": 96334.02
     },
     {
       "t": "2026-12-18 15:00",
       "value": 92380.91,
-      "benchmark": 98564.72
+      "benchmark": 96226.74
     },
     {
       "t": "2026-12-18 15:30",
-      "value": 92684.79,
-      "benchmark": 98666.47
+      "value": 92684.55,
+      "benchmark": 96326.07
     },
     {
       "t": "2026-12-18 16:00",
       "value": 92589.95,
-      "benchmark": 98644.76
+      "benchmark": 96304.88
     },
     {
       "t": "2026-12-18 16:30",
       "value": 92596.25,
-      "benchmark": 98665.11
+      "benchmark": 96324.75
     },
     {
       "t": "2026-12-18 17:00",
       "value": 92560.31,
-      "benchmark": 98630.52
+      "benchmark": 96290.97
     },
     {
       "t": "2026-12-18 17:30",
       "value": 92673.89,
-      "benchmark": 98671.89
+      "benchmark": 96331.37
     },
     {
       "t": "2026-12-18 18:00",
       "value": 92672.42,
-      "benchmark": 98692.24
+      "benchmark": 96351.24
     },
     {
       "t": "2026-12-18 18:30",
       "value": 92771.99,
-      "benchmark": 98787.2
+      "benchmark": 96443.94
     },
     {
       "t": "2026-12-18 19:00",
-      "value": 92772.43,
-      "benchmark": 98814.34
+      "value": 92772.49,
+      "benchmark": 96443.94
     },
     {
       "t": "2026-12-18 19:30",
-      "value": 92820.99,
-      "benchmark": 98815.56
+      "value": 92768.14,
+      "benchmark": 96443.94
     },
     {
-      "t": "2026-12-18 20:00",
-      "value": 92820.99,
-      "benchmark": 98815.56
+      "t": "2026-12-21 04:00",
+      "value": 93318.1,
+      "benchmark": 96674.39
+    },
+    {
+      "t": "2026-12-21 04:30",
+      "value": 93346.87,
+      "benchmark": 96720.46
+    },
+    {
+      "t": "2026-12-21 05:00",
+      "value": 93318.92,
+      "benchmark": 96780.35
+    },
+    {
+      "t": "2026-12-21 05:30",
+      "value": 93212.01,
+      "benchmark": 96716.77
+    },
+    {
+      "t": "2026-12-21 06:00",
+      "value": 93175.71,
+      "benchmark": 96741.94
+    },
+    {
+      "t": "2026-12-21 06:30",
+      "value": 93201.85,
+      "benchmark": 96883.65
+    },
+    {
+      "t": "2026-12-21 07:00",
+      "value": 92801.64,
+      "benchmark": 96813.02
+    },
+    {
+      "t": "2026-12-21 07:30",
+      "value": 92849.44,
+      "benchmark": 96797.56
+    },
+    {
+      "t": "2026-12-21 08:00",
+      "value": 92783.68,
+      "benchmark": 96790.94
+    },
+    {
+      "t": "2026-12-21 08:30",
+      "value": 92789.14,
+      "benchmark": 96789.62
+    },
+    {
+      "t": "2026-12-21 09:00",
+      "value": 92880.03,
+      "benchmark": 96821.4
+    },
+    {
+      "t": "2026-12-21 09:30",
+      "value": 92122.91,
+      "benchmark": 96628.04
+    },
+    {
+      "t": "2026-12-21 10:00",
+      "value": 92101.42,
+      "benchmark": 96761.8
+    },
+    {
+      "t": "2026-12-21 10:30",
+      "value": 92354.13,
+      "benchmark": 96979.01
+    },
+    {
+      "t": "2026-12-21 11:00",
+      "value": 92075.51,
+      "benchmark": 96779.02
+    },
+    {
+      "t": "2026-12-21 11:30",
+      "value": 92060.83,
+      "benchmark": 96584.33
+    },
+    {
+      "t": "2026-12-21 12:00",
+      "value": 92122.95,
+      "benchmark": 96588.3
+    },
+    {
+      "t": "2026-12-21 12:30",
+      "value": 92377.8,
+      "benchmark": 96808.16
     }
   ],
   "dividends": {
